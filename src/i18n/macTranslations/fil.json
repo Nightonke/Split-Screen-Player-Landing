@@ -1,0 +1,42 @@
+{
+  "title": "Mag-play ng maraming video sa iyong Mac",
+  "intro": "Buksan ang mga video na kinunan mula sa iba't ibang anggulo, iba't ibang pagkuha, o mga aralin sa video sa isang window. Kontrolin ang bawat video nang hiwalay o i-play ang mga ito nang magkakasama.",
+  "requirements": "macOS 12 o mas bago · Libreng i-download · May opsyonal na pagbili sa app",
+  "heroAlt": "Apat na video sa dalawang-by-dalawang Mac window na may playback toolbar sa itaas ng mga ito.",
+  "setup": "Buksan ang iyong unang dalawang video",
+  "syncTitle": "Ihambing ang parehong sandali sa dalawang pag-record",
+  "syncBody": "I-pause ang bawat clip sa sandaling hampasin ng golf club ang bola. Magtakda ng “Punto ng Sync” sa bawat video, pagkatapos ay i-play ang pares nang magkasama. Ang epekto ay nananatiling nakahanay kahit na nagsimula ang mga pag-record ng video sa iba't ibang oras. Ang “Punto ng Sync” ay nangangailangan ng VIP.",
+  "syncGuide": "Sundin ang gabay sa frame-by-frame",
+  "syncCaption": "Dalawang golf swing ang nakahanay sa impact sa Mac player.",
+  "keysTitle": "Kontrolin ang napiling video o ang buong window",
+  "keys": [
+    "Pumili ng pane",
+    "I-play o i-pause ang napiling video",
+    "Paatras o pasulong ng isang frame",
+    "I-play o i-pause ang lahat ng video"
+  ],
+  "layoutTitle": "Piliin ang layout para sa iyong footage",
+  "layoutBody": "Magsimula sa dalawang clip na magkatabi. Para manood ng higit pang mga anggulo, pumili ng isa sa 67 preset na layout o gumawa ng sarili mo. Maaari kang mag-play ng hanggang 36 na video sa isang window. Ang pagganap ng pag-playback ay depende sa iyong Mac at sa mga video file.",
+  "mixedTitle": "Panatilihin ang isang sanggunian sa tabi ng video",
+  "mixedBody": "Mag-iwan ng aralin na naglalaro habang inii-scroll mo ang mga tala nito sa susunod na pane. Maaaring magbahagi ng window ang mga video, larawan, PDF, at web page.",
+  "mixedAlt": "Nakabukas ang isang web page sa tabi ng dalawang nagpe-play na video sa Split Screen Player sa Mac.",
+  "saveTitle": "Kunin kung saan ka tumigil",
+  "saveBody": "I-save ang isang layout, mga pinagmulan nito, at mga posisyon sa pag-playback bilang isang bookmark. Bigyan ito ng pangalan para mabuksan mong muli ang parehong paghahambing sa ibang pagkakataon.",
+  "saveAlt": "Inililista ng panel ng mga bookmark ang mga naka-save na video, web, at mga workspace ng paghahambing.",
+  "hubTitle": "Mga Gabay para sa Mac, iPhone, iPad, at Android",
+  "faq": [
+    {
+      "question": "Gumagana ba sa Mac ang pagbili ng VIP iPhone o iPad ko?",
+      "answer": "Oo. Mag-sign in sa Mac App Store gamit ang parehong Apple Account na ginamit mo para bumili VIP. Buksan ang screen ng membership sa Mac app at piliin ang Ibalik ang Mga Pagbili."
+    },
+    {
+      "question": "Maaari ko bang i-save ang aking workspace nang libre?",
+      "answer": "Ang pag-save ng bookmark ay libre. Ang muling pagbubukas ng naka-save na workspace sa isang click ay nangangailangan VIP."
+    },
+    {
+      "question": "Maaari bang i-export ng Mac app ang split screen bilang isang video?",
+      "answer": "Sinusuportahan ng Mac edition ang live na pag-playback at paghahambing. Available ang split-screen na video export sa iPhone, iPad, at Android."
+    }
+  ],
+  "spaceKey": "Spacebar"
+}

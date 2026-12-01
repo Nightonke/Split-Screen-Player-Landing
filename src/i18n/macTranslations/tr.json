@@ -1,0 +1,42 @@
+{
+  "title": "Mac birden fazla video oynatın",
+  "intro": "Farklı açılardan, farklı çekimlerden çekilmiş videoları veya video derslerini tek pencerede açın. Her videoyu ayrı ayrı kontrol edin veya hepsini birlikte oynatın.",
+  "requirements": "macOS 12 veya üzeri · Ücretsiz indirme · İsteğe bağlı uygulama içi satın alımlar",
+  "heroAlt": "Üstlerinde oynatma araç çubuğunun bulunduğu ikiye iki Mac penceresindeki dört video.",
+  "setup": "İlk iki videonuzu açın",
+  "syncTitle": "İki kayıttaki aynı anı karşılaştırın",
+  "syncBody": "Golf sopasının topa vurduğu anda her klibi duraklatın. Her videoda bir “Senkron noktası” belirleyin ve ardından çifti birlikte oynatın. Video kayıtları farklı zamanlarda başlasa bile etki aynı kalır. “Senkron noktası” VIP gerektirir.",
+  "syncGuide": "Kare kare kılavuzu takip edin",
+  "syncCaption": "Mac oynatıcısında çarpma anında hizalanan iki golf vuruşu.",
+  "keysTitle": "Seçilen videoyu veya tüm pencereyi kontrol edin",
+  "keys": [
+    "Bir bölme seçin",
+    "Seçilen videoyu oynatın veya duraklatın",
+    "Bir kare geri veya ileri gitme",
+    "Tüm videoları oynatın veya duraklatın"
+  ],
+  "layoutTitle": "Çekimlerinizin düzenini seçin",
+  "layoutBody": "Yan yana iki kliple başlayın. Daha fazla açıdan izlemek için 67 önceden ayarlanmış düzenden birini seçin veya kendinizinkini oluşturun. Bir pencerede en fazla 36 videoyu oynatabilirsiniz. Oynatma performansı Mac ve video dosyalarınıza bağlıdır.",
+  "mixedTitle": "Videonun yanında bir referans bulundurun",
+  "mixedBody": "Bir sonraki bölmede notlarını kaydırırken dersi oynatın. Videolar, resimler, PDF ve web sayfaları bir pencereyi paylaşabilir.",
+  "mixedAlt": "Mac Split Screen Player oynatılan iki videonun yanında açılan bir web sayfası.",
+  "saveTitle": "Kaldığınız yerden devam edin",
+  "saveBody": "Bir düzeni, kaynaklarını ve oynatma konumlarını yer imi olarak kaydedin. Aynı karşılaştırmayı daha sonra yeniden açabilmek için ona bir ad verin.",
+  "saveAlt": "Yer işaretleri paneli kayıtlı video, web ve karşılaştırma çalışma alanlarını listeler.",
+  "hubTitle": "Mac, iPhone, iPad ve Android için kılavuzlar",
+  "faq": [
+    {
+      "question": "iPhone veya iPad VIP satın alma işlemim Mac çalışır mı?",
+      "answer": "Evet. VIP satın alırken kullandığınız Apple Account Mac App Store oturum açın. Mac uygulamasında üyelik ekranını açın ve Satın Alınanları Geri Yükle'yi seçin."
+    },
+    {
+      "question": "Çalışma alanımı ücretsiz olarak kaydedebilir miyim?",
+      "answer": "Yer imini kaydetmek ücretsizdir. Kaydedilen çalışma alanının tek tıklamayla yeniden açılması VIP gerektirir."
+    },
+    {
+      "question": "Mac uygulaması bölünmüş ekranı tek bir video olarak dışa aktarabilir mi?",
+      "answer": "Mac sürümü canlı oynatmayı ve karşılaştırmayı destekler. Bölünmüş ekranlı videoyu dışa aktarma özelliği iPhone, iPad ve Android kullanılabilir."
+    }
+  ],
+  "spaceKey": "Boşluk çubuğu"
+}

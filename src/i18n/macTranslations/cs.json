@@ -1,0 +1,42 @@
+{
+  "title": "Přehrávejte více videí na svém Mac",
+  "intro": "Otevřete videa natočená z různých úhlů pohledu, různé záběry nebo video lekce v jednom okně. Ovládejte každé video samostatně nebo je přehrávejte všechna dohromady.",
+  "requirements": "macOS 12 nebo novější · Stažení zdarma · Volitelné nákupy v aplikaci",
+  "heroAlt": "Čtyři videa v okně Mac dva na dva s panelem nástrojů pro přehrávání nad nimi.",
+  "setup": "Otevřete svá první dvě videa",
+  "syncTitle": "Porovnejte stejný okamžik ve dvou nahrávkách",
+  "syncBody": "Pozastavte každý klip v okamžiku, kdy golfová hůl udeří do míčku. V každém videu nastavte „Bod synchronizace“ a poté společně přehrajte pár. Dopad zůstává vyrovnaný, i když video záznamy začínají v různých časech. \" Bod synchronizace \" vyžaduje VIP.",
+  "syncGuide": "Postupujte podle průvodce snímek po snímku",
+  "syncCaption": "Dvě golfové švihy zarovnané při nárazu do přehrávače Mac.",
+  "keysTitle": "Ovládejte vybrané video nebo celé okno",
+  "keys": [
+    "Vyberte podokno",
+    "Přehrajte nebo pozastavte vybrané video",
+    "Krok zpět nebo vpřed o jeden snímek",
+    "Přehrajte nebo pozastavte všechna videa"
+  ],
+  "layoutTitle": "Vyberte rozvržení pro své záběry",
+  "layoutBody": "Začněte se dvěma klipy vedle sebe. Chcete-li sledovat více úhlů, vyberte si jedno ze 67 přednastavených rozvržení nebo si vytvořte vlastní. V okně můžete přehrát až 36 videí. Výkon přehrávání závisí na vašem Mac a video souborech.",
+  "mixedTitle": "Uchovávejte odkaz vedle videa",
+  "mixedBody": "Nechte lekci hrát, zatímco budete posouvat její poznámky v dalším podokně. Videa, obrázky, soubory PDF a webové stránky mohou sdílet okno.",
+  "mixedAlt": "Otevře se webová stránka vedle dvou přehrávaných videí v Split Screen Player na Mac.",
+  "saveTitle": "Pokračujte tam, kde jste skončili",
+  "saveBody": "Uložte rozvržení, jeho zdroje a pozice přehrávání jako záložku. Pojmenujte jej, abyste mohli později znovu otevřít stejné srovnání.",
+  "saveAlt": "Panel záložek obsahuje seznam uložených pracovních prostorů pro video, web a porovnání.",
+  "hubTitle": "Příručky pro Mac, iPhone, iPad a Android",
+  "faq": [
+    {
+      "question": "Funguje můj VIP nákup iPhone nebo iPad na Mac?",
+      "answer": "Ano. Přihlaste se do obchodu Mac App Store pomocí stejného Apple Account, který jste použili k nákupu VIP. Otevřete obrazovku členství v aplikaci Mac a vyberte Obnovit nákupy."
+    },
+    {
+      "question": "Mohu si svůj pracovní prostor uložit zdarma?",
+      "answer": "Uložení záložky je zdarma. Opětovné otevření uloženého pracovního prostoru jedním kliknutím vyžaduje VIP."
+    },
+    {
+      "question": "Může aplikace Mac exportovat rozdělenou obrazovku jako jedno video?",
+      "answer": "Edice Mac podporuje živé přehrávání a porovnání. Export videa na rozdělené obrazovce je k dispozici na iPhone, iPad a Android."
+    }
+  ],
+  "spaceKey": "Mezerník"
+}

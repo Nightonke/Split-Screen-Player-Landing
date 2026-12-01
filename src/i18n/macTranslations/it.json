@@ -1,0 +1,42 @@
+{
+  "title": "Riproduci più video sul tuo Mac",
+  "intro": "Apri video girati da diverse angolazioni, riprese diverse o lezioni video in un'unica finestra. Controlla ogni video separatamente o riproducili tutti insieme.",
+  "requirements": "macOS 12 o successivo · Download gratuito · Acquisti in-app facoltativi",
+  "heroAlt": "Quattro video in una finestra Mac due per due con la barra degli strumenti di riproduzione sopra di essi.",
+  "setup": "Apri i tuoi primi due video",
+  "syncTitle": "Confronta lo stesso momento in due registrazioni",
+  "syncBody": "Metti in pausa ogni clip nel momento in cui la mazza da golf colpisce la pallina. Imposta un \" Punto di sincronizzazione \" in ciascun video, quindi riproduci la coppia insieme. L'impatto rimane allineato anche quando le registrazioni video iniziano in momenti diversi. \" Punto di sincronizzazione \" richiede VIP.",
+  "syncGuide": "Segui la guida fotogramma per fotogramma",
+  "syncCaption": "Due swing da golf allineati all'impatto nel lettore Mac.",
+  "keysTitle": "Controlla il video selezionato o l'intera finestra",
+  "keys": [
+    "Seleziona un riquadro",
+    "Riproduci o metti in pausa il video selezionato",
+    "Fai un passo indietro o avanti di un fotogramma",
+    "Riproduci o metti in pausa tutti i video"
+  ],
+  "layoutTitle": "Scegli il layout per il tuo filmato",
+  "layoutBody": "Inizia con due clip affiancate. Per guardare più angolazioni, scegli uno dei 67 layout preimpostati o creane uno tuo. Puoi riprodurre fino a 36 video in una finestra. Le prestazioni di riproduzione dipendono dal tuo Mac e dai file video.",
+  "mixedTitle": "Mantieni un riferimento accanto al video",
+  "mixedBody": "Lascia una lezione in riproduzione mentre ne scorri le note nel riquadro successivo. Video, immagini, PDF e pagine Web possono condividere una finestra.",
+  "mixedAlt": "Una pagina Web aperta accanto a due video in riproduzione in Split Screen Player su Mac.",
+  "saveTitle": "Riprendi da dove avevi interrotto",
+  "saveBody": "Salva un layout, le sue origini e le posizioni di riproduzione come segnalibro. Dagli un nome in modo da poter riaprire lo stesso confronto in seguito.",
+  "saveAlt": "Il pannello dei segnalibri elenca i video salvati, il Web e gli spazi di lavoro di confronto.",
+  "hubTitle": "Guide per Mac, iPhone, iPad e Android",
+  "faq": [
+    {
+      "question": "L'acquisto VIP del mio iPhone o iPad funziona su Mac?",
+      "answer": "SÌ. Accedi al Mac App Store con lo stesso Apple Account utilizzato per acquistare VIP. Apri la schermata di iscrizione nell'app Mac e scegli Ripristina acquisti."
+    },
+    {
+      "question": "Posso salvare il mio spazio di lavoro gratuitamente?",
+      "answer": "Il salvataggio di un segnalibro è gratuito. La riapertura dell'area di lavoro salvata con un clic richiede VIP."
+    },
+    {
+      "question": "L'app Mac può esportare lo schermo diviso come un unico video?",
+      "answer": "L'edizione Mac supporta la riproduzione e il confronto dal vivo. L'esportazione di video a schermo diviso è disponibile su iPhone, iPad e Android."
+    }
+  ],
+  "spaceKey": "Barra spaziatrice"
+}

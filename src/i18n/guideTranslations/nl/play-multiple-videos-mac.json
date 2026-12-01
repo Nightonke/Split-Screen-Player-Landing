@@ -1,0 +1,96 @@
+{
+  "slug": "play-multiple-videos-mac",
+  "platform": "mac",
+  "topic": "playback",
+  "relatedFeature": "multi-video-player",
+  "relatedSlugs": [
+    "sync-videos-frame-by-frame-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Multi-video afspelen",
+  "title": "Hoe je twee of meer video's tegelijk kunt afspelen op Mac",
+  "seoTitle": "Hoe meerdere video's naast elkaar op Mac te spelen",
+  "metaDescription": "Open twee lokale video's naast elkaar op Mac, bedien ze allemaal vanaf het toetsenbord en schakel over naar een raster met vier video's. Ontdek wanneer een selectie een afspeellijst wordt.",
+  "keywords": [
+    "speel meerdere video's af op Mac",
+    "Bekijk twee video's naast elkaar",
+    "raster met vier video's"
+  ],
+  "summary": "Plaats twee camerahoeken in één Mac venster. Je kunt de referentieopname pauzeren terwijl de andere doorspeelt, één soundtrack dempen of elk deelvenster tegelijk starten en stoppen.",
+  "answer": "Druk op ⇧⌘L om een ​​lay-out met twee kolommen te kiezen. Druk op ⌘O, Command -klik op twee videobestanden en klik vervolgens op Openen. Elk krijgt zijn eigen venster. Gebruik de spatiebalk voor de geselecteerde video en ⌘Return voor alle video's.",
+  "steps": [
+    {
+      "title": "Kies twee ruiten naast elkaar",
+      "description": "Open Split Screen Player en druk op Shift-Command-L ( ⇧⌘L ). Druk in de lay-outkiezer op 2 om te filteren op aantal vensters. Kies de tweede miniatuur in de eerste rij, degene met twee gelijke kolommen.",
+      "image": {
+        "src": "/images/mac/layout-picker.webp",
+        "width": 1080,
+        "height": 545,
+        "alt": "De Mac -lay-outkiezer met een opstelling met twee kolommen beschikbaar",
+        "caption": "De verticale scheidingslijn in de miniatuur geeft elke video een eigen kolom."
+      }
+    },
+    {
+      "title": "Open beide bestanden voor de werkruimte",
+      "description": "Druk op ⌘O. Houd in de macOS bestandskiezer Command ingedrukt terwijl u op de twee videobestanden klikt en klik vervolgens op Openen. Met twee clips en twee vensters wordt aan elke kant één video weergegeven.",
+      "detail": "Om slechts één hoek te vervangen, beweegt u de aanwijzer over dat deelvenster, drukt u op ⇧⌘O en selecteert u één bestand. Als u via deze paneelspecifieke opdracht meerdere video's selecteert, wordt er een afspeellijst voor dat paneel gemaakt.",
+      "image": {
+        "src": "/images/mac/file-picker.webp",
+        "width": 1056,
+        "height": 672,
+        "alt": "Swing A.mov en Swing B.mov samen geselecteerd in de macOS bestandskiezer",
+        "caption": "Open de kiezer met ⌘O als u meerdere vensters wilt vullen."
+      }
+    },
+    {
+      "title": "Beheers één hoek of beide",
+      "description": "Beweeg de aanwijzer over een video of druk op 1 of 2 om het bijbehorende deelvenster te selecteren. Als de gekoppelde bedieningselementen zijn uitgeschakeld, wordt de video met de spatiebalk gepauzeerd of hervat. Druk op M boven de hoek die je wilt dempen, zodat je alleen de andere soundtrack hoort.",
+      "detail": "Druk op ⌘Return om alle video's te pauzeren, als deze worden afgespeeld. Druk er nogmaals op zodra ze allemaal zijn gepauzeerd om ze samen te starten."
+    },
+    {
+      "title": "Voeg nog twee hoeken toe aan een raster",
+      "description": "Open de lay-outkiezer opnieuw met ⇧⌘L, druk op 4 en kies het twee-bij-twee-raster. Verplaats de aanwijzer naar elk leeg venster en gebruik ⇧⌘O om één nieuwe clip tegelijk toe te voegen.",
+      "image": {
+        "src": "/images/mac/four-videos.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Vier video's gerangschikt in een raster van twee bij twee in één Mac venster",
+        "caption": "Elk deelvenster in het raster heeft zijn eigen video en bedieningselementen."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Zorg voor een opstelling die u vaak gebruikt",
+    "featuresIntro": "Een beoordeling vanuit vier hoeken en een wachtrij met opnames maken gebruik van verschillende delen van dezelfde werkruimte.",
+    "features": [
+      {
+        "title": "Houd een wachtrij in één venster",
+        "description": "Houd een referentie aan de linkerkant. Open aan de rechterkant verschillende opnames met ⇧⌘O. Gebruik ⌘← of ⌘→ in dat venster om tussen opnames te schakelen terwijl de referentie op zijn plaats blijft."
+      },
+      {
+        "title": "Sla de werkruimte op",
+        "description": "Klik op de ster ' Favoriet ' in de werkbalk om de video's en hun lay-out op te slaan. Een favoriet opslaan is gratis. Voor het herstellen vanuit de “Favorietenlijst” is VIP vereist."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Waarom worden mijn twee video's na elkaar afgespeeld?",
+        "answer": "Ze delen de afspeellijst van één paneel. Selecteer een lay-out met twee vensters en open beide bestanden opnieuw met ⌘O vanuit de werkruimte. U kunt ook in elk leeg venster één bestand openen."
+      },
+      {
+        "question": "Hoe kom ik terug naar dezelfde actie vanuit twee hoeken?",
+        "answer": "Als de video-opnamen op verschillende tijdstippen zijn gestart, kies dan een zichtbare gebeurtenis in beide clips en stel in elke clip een “Syncpunt” in. De Mac -synchronisatiegids toont de stappen."
+      },
+      {
+        "question": "Hoe kan ik alle Mac -sneltoetsen zien?",
+        "answer": "Druk op ⌘/ om “Sneltoetsen” te openen. Zoek naar de actie die je nodig hebt, zoals volume, lay-out of alles afspelen/pauzeren."
+      }
+    ],
+    "closingTitle": "Probeer het met twee clips van je Mac",
+    "closingDescription": "Begin met een referentie en een andere hoek. Voeg meer deelvensters toe wanneer u ze nodig hebt."
+  },
+  "_translation": {
+    "sourceDigest": "a6123e515e68d7d31210754d3dbdc7688c05145048c3806b76e5aa26e8ade96f",
+    "method": "machine-assisted"
+  }
+}

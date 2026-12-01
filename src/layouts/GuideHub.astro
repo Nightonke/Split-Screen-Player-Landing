@@ -3,10 +3,12 @@ import { landingContent } from "@/i18n/content";
 import { pageChrome } from "@/i18n/chrome";
 import { getGuideHub, getGuideEntry } from "@/i18n/guideHub";
 import { featureSlugs, marketingContent } from "@/i18n/marketing";
-import { localizedPath, type Locale } from "@/i18n/locales";
+import { isGuideLocale, localizedPath, type Locale } from "@/i18n/locales";
 import type { LanguageLink } from "@/types/content";
 import { getGuides } from "@/i18n/guideCatalog";
 import { getGuideNavigation, getGuideTopic } from "@/i18n/guideNavigation";
+import { macEntryCopy } from "@/i18n/macEntryCopy";
+import { getMacPageCopy } from "@/i18n/macPage";
 import PlatformDownloads from "../components/guides/PlatformDownloads.astro";
 import GuideFilter from "../components/guides/GuideFilter.astro";
 import Layout from "./Layout.astro";
@@ -20,9 +22,10 @@ const { locale, languageLinks } = Astro.props;
 const content = landingContent[locale];
 const guides = getGuideHub(locale);
 const navigation = getGuideNavigation(locale);
+const hubTitle = getMacPageCopy(locale).hubTitle;
 const pages = getGuides(locale);
 const entry = pages.length ? undefined : getGuideEntry(locale);
-const englishLibrary = pages.length > 0 && pages.length < getGuides("en-US").length ? getGuideEntry(locale) : undefined;
+const englishLibrary = pages.length > 0 && !isGuideLocale(locale) ? getGuideEntry(locale) : undefined;
 const marketing = marketingContent[locale];
 const chrome = pageChrome[locale];
 const homeHref = localizedPath(locale);
@@ -33,7 +36,7 @@ const structuredData = [
 	{
 		"@context": "https://schema.org",
 		"@type": "CollectionPage",
-		name: navigation.title,
+		name: hubTitle,
 		description: entry?.description ?? navigation.description,
 		url: new URL(guidesHref, siteURL).href,
 		inLanguage: content.htmlLang,
@@ -60,7 +63,7 @@ const structuredData = [
 ---
 
 <Layout
-	title={navigation.title}
+	title={hubTitle}
 	description={entry?.description ?? navigation.description}
 	lang={content.htmlLang}
 	alternates={languageLinks}
@@ -69,7 +72,7 @@ const structuredData = [
 	privacyHref={localizedPath(locale, "privacy")}
 	termsHref={localizedPath(locale, "terms")}
 	labels={content.labels}
-	ogImageAlt={`${content.shortName} — ${navigation.title}`}
+	ogImageAlt={`${content.shortName} — ${hubTitle}`}
 	structuredData={structuredData}
 >
 	<main id="main-content" class="detail-main guide-hub">
@@ -81,7 +84,7 @@ const structuredData = [
 
 			<section class="guide-hub-hero">
 				<p class="eyebrow">{guides.hub.eyebrow}</p>
-				<h1 class="display-title">{navigation.title}</h1>
+				<h1 class="display-title">{hubTitle}</h1>
 				<p class="detail-intro">{entry?.description ?? navigation.description}</p>
 			</section>
 
@@ -98,7 +101,7 @@ const structuredData = [
 			{pages.length > 0 && <>
 			<div class="guide-filters" role="search" aria-label={navigation.label}>
 				<label class="guide-filter-search">{navigation.search}<input type="search" data-guide-search autocomplete="off" /></label>
-				<GuideFilter name="platform" label={navigation.platformLabel} options={[{ value: "all", label: navigation.allPlatforms }, { value: "ios", label: "iPhone / iPad" }, { value: "android", label: "Android" }]} />
+				<GuideFilter name="platform" label={navigation.platformLabel} options={[{ value: "all", label: navigation.allPlatforms }, { value: "ios", label: "iPhone / iPad" }, { value: "android", label: "Android" }, { value: "mac", label: "Mac" }]} />
 				<GuideFilter name="topic" label={navigation.topic} options={[{ value: "all", label: navigation.allTopics }, ...navigation.topics.map(topic => ({ value: topic.id, label: topic.label }))]} />
 			</div>
 			<p class="guide-count" aria-live="polite" data-guide-count data-template={navigation.count}>{navigation.count.replace("{count}", String(pages.length))}</p>
@@ -135,7 +138,7 @@ const structuredData = [
 			<div class="site-shell closing-panel" data-reveal>
 				<p class="eyebrow">{content.shortName}</p>
 				<h2 class="section-title">{chrome.guideHubClosingTitle}</h2>
-				<p class="section-lede">{content.description}</p>
+				<p class="section-lede">{macEntryCopy[locale].description}</p>
 				<PlatformDownloads locale={locale} />
 			</div>
 		</section>

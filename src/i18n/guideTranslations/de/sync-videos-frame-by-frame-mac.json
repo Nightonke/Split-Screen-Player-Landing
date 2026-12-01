@@ -1,0 +1,91 @@
+{
+  "slug": "sync-videos-frame-by-frame-mac",
+  "platform": "mac",
+  "topic": "comparison",
+  "relatedFeature": "video-sync-comparison",
+  "relatedSlugs": [
+    "play-multiple-videos-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Videovergleich",
+  "title": "So synchronisieren Sie zwei Videos und vergleichen sie Bild für Bild auf Mac",
+  "seoTitle": "Synchronisieren Sie zwei Videos mit unterschiedlichen Startzeiten auf Mac",
+  "metaDescription": "Richten Sie zwei Mac -Videoaufnahmen am selben sichtbaren Ereignis aus, sehen Sie sich das Timing in der Vorschau an und gehen Sie dann Bild für Bild durch die synchronisierten Winkel.",
+  "keywords": [
+    "Synchronisieren Sie zwei Videos Mac",
+    "Vergleichen Sie Videos Bild für Bild",
+    "Synchronisierungspunkte"
+  ],
+  "summary": "Zwei Aufnahmen können denselben Golfschwung zeigen, selbst wenn die Kameras im Sekundenabstand starteten. Verwenden Sie in jedem Clip den Zeitpunkt des Ballkontakts als Referenz und überprüfen Sie dann die Bilder auf beiden Seiten.",
+  "answer": "Öffnen Sie zwei lokale Videos nebeneinander, verwenden Sie „Sync-Punkt“ in jedem Video, um dasselbe Ereignis zu markieren, und wenden Sie „Synchronisierte Wiedergabe“ an. Gehen Sie im Arbeitsbereich mit ⌥← und ⌥→ vorwärts oder rückwärts, während die Gruppe ausgerichtet ist.",
+  "note": "„Sync-Punkt“ erfordert VIP. Verwenden Sie zwei lokale Clips, die der Systemplayer abspielen kann, z. B. H.264 MP4 oder MOV Aufnahmen.",
+  "steps": [
+    {
+      "title": "Suchen Sie ein Ereignis, das Sie in beiden Clips sehen können",
+      "description": "Wählen Sie mit ⇧⌘L ein zweispaltiges Layout und öffnen Sie Ihre beiden Videoaufnahmen mit ⌘O. Suchen Sie in beiden Ansichten nach einem kurzen, unverwechselbaren Ereignis. Probieren Sie für einen Schwung das erste Bild aus, in dem sich der Ball bewegt."
+    },
+    {
+      "title": "Markieren Sie den Referenzrahmen jeder Videoaufnahme",
+      "description": "Klicken Sie in der oberen Symbolleiste auf „Sync-Punkt“, um „Synchronisationsgruppen“ zu öffnen. Wenn das Steuerelement fehlt, öffnen Sie „Mehr“, wählen Sie „Symbolleiste anpassen“ und fügen Sie „Sync-Punkt“ hinzu. Jede Videoaufnahme verfügt über eine eigene Zeile und einen eigenen Schieberegler.",
+      "detail": "Ziehen Sie den ersten Schieberegler in der Nähe des Kontakts und klicken Sie dann auf − 1 Frame oder + 1 Frame, bis Sie das genaue Bild gefunden haben. Wiederholen Sie den Vorgang für die zweite Aufnahme. Die Zeit kann unterschiedlich sein, selbst wenn das Bild dasselbe Ereignis zeigt.",
+      "image": {
+        "src": "/images/mac/sync-points.webp",
+        "width": 1060,
+        "height": 680,
+        "alt": "Das Mac -Panel „Synchronisationsgruppen“ mit einem separaten Vorschau- und Synchronisierungspunkt für jede Golfaufnahme",
+        "caption": "Legen Sie die Referenz für jede Videoaufnahme auf einer eigenen Zeitleiste fest."
+      }
+    },
+    {
+      "title": "Sehen Sie sich den Ansatz und die Umsetzung in einer Vorschau an",
+      "description": "Klicken Sie auf „Ausrichtung vorab ansehen“, um die Clips um ihre Synchronisierungspunkte herum abzuspielen. Beobachten Sie, wie sich der Golfschläger dem Ball nähert. Wenn eine Seite den Aufprall bereits hinter sich hat, wenn die andere ihn erreicht, stoppen Sie die Vorschau und passen Sie diese Zeile um einen Frame an.",
+      "detail": "Wenn das Ereignis ansteht, aktivieren Sie „Synchronisierte Wiedergabe“ und klicken Sie auf „Anwenden“, um zum Arbeitsbereich zurückzukehren."
+    },
+    {
+      "title": "Überprüfen Sie benachbarte Frames",
+      "description": "Halten Sie die Videos bei der Aktion an und wählen Sie einen Bereich aus. Drücken Sie Option – Pfeil nach links ( ⌥← ), um einen Frame zurückzugehen, oder Option – Pfeil nach rechts ( ⌥→ ), um vorwärts zu gehen. Das ausgewählte Video legt den Schritt fest und sein synchronisierter Partner folgt mit dem gespeicherten Offset.",
+      "detail": "Lesen Sie das Bild auf jeder Seite. Überprüfen Sie bei einem Golfschwung die Position des Golfschlägers kurz vor dem Kontakt und die Bewegung des Balls im nächsten Frame.",
+      "image": {
+        "src": "/images/mac/synced-swings.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Zwei Golfschwungaufnahmen nebeneinander in entsprechenden Phasen der Bewegung",
+        "caption": "Die Videos behalten ihre ursprünglichen Zeitstempel, während ihre Synchronisierungspunkte die Aktion ausrichten."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Erinnern Sie sich noch einmal an den entscheidenden Moment",
+    "featuresIntro": "Halten Sie eine Referenz bereit, die Sie in beiden Blickwinkeln identifizieren können. Ein Zeitstempel allein reicht selten aus, um die Aktion wiederzuerkennen.",
+    "features": [
+      {
+        "title": "Wählen Sie eine zweite Referenz für eine andere Bewegung",
+        "description": "Fügen Sie unter „Synchronisationsgruppen“ eine weitere Gruppe hinzu und legen Sie Punkte für ein anderes Ereignis fest, beispielsweise die Spitze des Rückschwungs. Wechseln Sie die Gruppen, um zur früheren Ausrichtung zurückzukehren."
+      },
+      {
+        "title": "Überprüfen Sie unabhängige Takes",
+        "description": "Wenn Sie zwei unterschiedliche Leistungen vergleichen, richten Sie sich nach dem Ereignis, das Sie untersuchen. Ein schnellerer zweiter Schwung kann sein Ziel früher erreichen, selbst nachdem beide Schläge aufeinander abgestimmt sind."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Müssen die beiden Zeitstempel übereinstimmen?",
+        "answer": "Sie können unterschiedlich sein. Wenn sich der Ball in einer Aufnahme mit 2.4 Sekunden und in der anderen 5.1 Sekunden bewegt, verwenden Sie diese entsprechenden Zeiten. Die Gruppe behält den 2.7 -Sekunden-Versatz."
+      },
+      {
+        "question": "Warum überspringt die Pfeiltaste mehrere Sekunden?",
+        "answer": "Der linke und der rechte Pfeil verwenden Ihr Sprungintervall. Halten Sie die Option gedrückt, während Sie den Pfeil für ein einzelnes Bild drücken. Verwenden Sie im Bereich „Synchronisationsgruppen“ die Schaltflächen −1 Frame“ und +1 Frame“."
+      },
+      {
+        "question": "Warum ist „Sync-Punkt“ für eine meiner Dateien nicht verfügbar?",
+        "answer": "Warten Sie, bis beide Videos in separate Bereiche geladen sind. Für die Präzisionssynchronisierung sind zwei Videos erforderlich, die vom Systemplayer verarbeitet werden. Dateien, die den alternativen Decoder benötigen, und in eine Webseite eingebettete Videos fallen nicht in diesen Workflow."
+      }
+    ],
+    "closingTitle": "Vergleichen Sie die gleiche Bewegung aus zwei Kamerawinkeln",
+    "closingDescription": "Öffnen Sie ein Paar lokaler Aufnahmen und wählen Sie einen Moment aus, der in beiden sichtbar ist."
+  },
+  "_translation": {
+    "sourceDigest": "9bf15578db101bc723f2eb19094b2089f616c2cb1524aaacac03617f6121872b",
+    "method": "machine-assisted"
+  }
+}

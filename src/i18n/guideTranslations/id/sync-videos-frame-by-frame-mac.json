@@ -1,0 +1,91 @@
+{
+  "slug": "sync-videos-frame-by-frame-mac",
+  "platform": "mac",
+  "topic": "comparison",
+  "relatedFeature": "video-sync-comparison",
+  "relatedSlugs": [
+    "play-multiple-videos-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Perbandingan video",
+  "title": "Cara menyinkronkan dua video dan membandingkannya bingkai demi bingkai di Mac",
+  "seoTitle": "Sinkronkan Dua Video dengan Waktu Mulai Berbeda di Mac",
+  "metaDescription": "Sejajarkan dua rekaman video Mac pada peristiwa yang terlihat sama, pratinjau waktunya, lalu telusuri sudut yang disinkronkan satu per satu bingkai.",
+  "keywords": [
+    "menyinkronkan dua video Mac",
+    "bandingkan video bingkai demi bingkai",
+    "titik sinkronisasi"
+  ],
+  "summary": "Dua rekaman dapat menampilkan ayunan golf yang sama meskipun kamera memulainya dengan jarak beberapa detik. Gunakan momen kontak bola sebagai referensi di setiap klip, lalu periksa bingkai di kedua sisi.",
+  "answer": "Buka dua video lokal secara berdampingan, gunakan “Titik Sinkron” di setiap video untuk menandai acara yang sama dan terapkan “Pemutaran tersinkron”. Di ruang kerja, ⌥← dan ⌥→ melangkah mundur atau maju dengan kelompok sejajar.",
+  "note": "“Titik Sinkron” memerlukan VIP. Gunakan dua klip lokal yang dapat diputar oleh pemutar sistem, seperti rekaman H.264 MP4 atau MOV.",
+  "steps": [
+    {
+      "title": "Temukan acara yang dapat Anda lihat di kedua klip",
+      "description": "Pilih tata letak dua kolom dengan ⇧⌘L dan buka dua rekaman video Anda dengan ⌘O. Carilah peristiwa singkat dan jelas di kedua tampilan. Untuk melakukan ayunan, cobalah frame pertama di mana bola bergerak."
+    },
+    {
+      "title": "Tandai bingkai referensi setiap rekaman video",
+      "description": "Klik “Titik Sinkron” di toolbar atas untuk membuka “Grup sinkronisasi”. Jika kontrolnya hilang, buka Lainnya, pilih “Sesuaikan Bilah Alat”, dan tambahkan “Titik Sinkron”. Setiap rekaman video memiliki baris dan penggesernya sendiri.",
+      "detail": "Seret penggeser pertama di dekat kontak, lalu klik − 1 Bingkai atau + 1 Bingkai hingga Anda menemukan gambar yang tepat. Ulangi untuk rekaman kedua. Waktunya bisa berbeda meskipun gambarnya menunjukkan peristiwa yang sama.",
+      "image": {
+        "src": "/images/mac/sync-points.webp",
+        "width": 1060,
+        "height": 680,
+        "alt": "Panel “Grup sinkronisasi” Mac dengan pratinjau terpisah dan titik sinkronisasi untuk setiap rekaman golf",
+        "caption": "Atur referensi setiap rekaman video pada timeline-nya masing-masing."
+      }
+    },
+    {
+      "title": "Pratinjau pendekatan dan tindak lanjutnya",
+      "description": "Klik “Pratinjau penyelarasan” untuk memutar klip di sekitar titik sinkronisasinya. Saksikan klub golf mendekati bola. Jika satu sisi sudah melewati benturan saat sisi lainnya mencapainya, hentikan pratinjau dan sesuaikan baris demi bingkai.",
+      "detail": "Saat acara sudah sesuai, aktifkan “Pemutaran tersinkron” dan klik “Terapkan” untuk kembali ke ruang kerja."
+    },
+    {
+      "title": "Periksa bingkai yang berdekatan",
+      "description": "Jeda video saat aksi dan pilih satu panel. Tekan Option –Panah Kiri ( ⌥← ) untuk mundur ke bingkai atau Option –Panah Kanan ( ⌥→ ) untuk maju. Video yang dipilih menetapkan langkah dan mitra tersinkronisasi mengikuti offset yang disimpan.",
+      "detail": "Baca gambar di setiap sisi. Untuk ayunan golf, periksa posisi tongkat golf sesaat sebelum kontak dan pergerakan bola pada frame berikutnya.",
+      "image": {
+        "src": "/images/mac/synced-swings.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Dua rekaman ayunan golf berdampingan pada tahapan gerakan yang sesuai",
+        "caption": "Video mempertahankan stempel waktu aslinya sementara titik sinkronisasi menyelaraskan tindakan."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Tinjau kembali momen yang penting",
+    "featuresIntro": "Simpan referensi yang dapat Anda identifikasi dari kedua sudut. Stempel waktu saja tidak cukup untuk mengenali tindakan tersebut lagi.",
+    "features": [
+      {
+        "title": "Pilih referensi kedua untuk gerakan lain",
+        "description": "Di “Grup sinkronisasi”, tambahkan grup lain dan tetapkan titik untuk event berbeda, seperti puncak ayunan ke belakang. Ganti grup untuk kembali ke perataan sebelumnya."
+      },
+      {
+        "title": "Tinjau pengambilan independen",
+        "description": "Saat membandingkan dua pertunjukan berbeda, selaraskan peristiwa yang sedang Anda pelajari. Ayunan kedua yang lebih cepat mungkin mencapai garis akhir lebih cepat bahkan setelah kedua tumbukan sejajar."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Apakah kedua stempel waktu tersebut harus cocok?",
+        "answer": "Mereka bisa berbeda. Jika bola bergerak dalam waktu 2.4 detik pada satu rekaman dan 5.1 detik pada rekaman lainnya, gunakan waktu tersebut masing-masing. Grup mempertahankan offset 2.7 detik."
+      },
+      {
+        "question": "Mengapa tombol panah melompati beberapa detik?",
+        "answer": "Panah Kiri dan Kanan menggunakan interval lompatan Anda. Tahan tombol Option sambil menekan panah untuk satu frame. Di panel “Grup sinkronisasi”, gunakan tombol −1 Bingkai dan +1 Bingkai."
+      },
+      {
+        "question": "Mengapa “Titik Sinkron” tidak tersedia untuk salah satu file saya?",
+        "answer": "Tunggu hingga kedua video dimuat ke panel terpisah. Sinkronisasi presisi memerlukan dua video yang ditangani oleh pemutar sistem. File yang memerlukan dekoder alternatif dan video yang disematkan di halaman web berada di luar alur kerja ini."
+      }
+    ],
+    "closingTitle": "Bandingkan gerakan yang sama dari dua sudut kamera",
+    "closingDescription": "Buka sepasang rekaman lokal dan pilih momen yang terlihat di keduanya."
+  },
+  "_translation": {
+    "sourceDigest": "9bf15578db101bc723f2eb19094b2089f616c2cb1524aaacac03617f6121872b",
+    "method": "machine-assisted"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "play-multiple-videos-mac",
+  "platform": "mac",
+  "topic": "playback",
+  "relatedFeature": "multi-video-player",
+  "relatedSlugs": [
+    "sync-videos-frame-by-frame-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Pag-play ng maraming video",
+  "title": "Paano mag-play ng dalawa o higit pang mga video nang sabay-sabay sa Mac",
+  "seoTitle": "Paano Magpatugtog ng Maramihang Mga Video Magkatabi sa Mac",
+  "metaDescription": "Magbukas ng dalawang lokal na video nang magkatabi sa Mac, kontrolin ang bawat isa mula sa keyboard, at lumipat sa isang grid na may apat na video. Alamin kung kailan naging playlist ang isang seleksyon.",
+  "keywords": [
+    "mag-play ng maraming video sa Mac",
+    "manood ng dalawang video na magkatabi",
+    "apat na video grid"
+  ],
+  "summary": "Maglagay ng dalawang anggulo ng camera sa isang Mac window. Maaari mong i-pause ang reference shot habang ang isa ay patuloy na nagpe-play, i-mute ang isang soundtrack, o simulan at ihinto ang bawat pane nang magkasama.",
+  "answer": "Pindutin ang ⇧⌘L upang pumili ng layout na may dalawang hanay. Pindutin ang ⌘O, Command -click ang dalawang video file, pagkatapos ay i-click ang Buksan. Ang bawat isa ay nakakakuha ng sarili nitong pane. Gamitin ang spacebar para sa napiling video at ⌘Return para sa lahat ng video.",
+  "steps": [
+    {
+      "title": "Pumili ng dalawang pane na magkatabi",
+      "description": "Buksan ang Split Screen Player at pindutin Shift-Command-L ( ⇧⌘L ). Sa tagapili ng layout, pindutin 2 upang i-filter ayon sa bilang ng pane. Piliin ang pangalawang thumbnail sa unang row, ang isa na may dalawang magkaparehong column.",
+      "image": {
+        "src": "/images/mac/layout-picker.webp",
+        "width": 1080,
+        "height": 545,
+        "alt": "Ang tagapili ng layout Mac na may available na dalawang-column arrangement",
+        "caption": "Ang vertical divider sa thumbnail ay nagbibigay sa bawat video ng sarili nitong column."
+      }
+    },
+    {
+      "title": "Buksan ang parehong mga file para sa workspace",
+      "description": "Pindutin ⌘O. Sa macOS file picker, pindutin nang matagal Command habang nagki-click sa dalawang video file, pagkatapos ay i-click ang Buksan. Sa dalawang clip at dalawang pane, isang video ang lalabas sa bawat panig.",
+      "detail": "Upang palitan ang isang anggulo lang, ilipat ang pointer sa ibabaw ng pane na iyon, pindutin ⇧⌘O, at pumili ng isang file. Ang pagpili ng ilang video sa pamamagitan ng command na partikular sa pane na ito ay gumagawa ng playlist para sa pane na iyon.",
+      "image": {
+        "src": "/images/mac/file-picker.webp",
+        "width": 1056,
+        "height": 672,
+        "alt": "Swing A.mov at Swing B.mov ay napili nang magkasama sa macOS file picker",
+        "caption": "Buksan ang picker gamit ang ⌘O kapag gusto mong punan ang ilang mga pane."
+      }
+    },
+    {
+      "title": "Kontrolin ang isang anggulo o pareho",
+      "description": "Ilipat ang pointer sa isang video o pindutin ang 1 o 2 upang piliin ang pane nito. Kapag naka-off ang mga naka-link na kontrol, ipo-pause o ipagpapatuloy ng spacebar ang video na iyon. Pindutin ang M sa ibabaw ng anggulong gusto mong i-mute para marinig mo lang ang ibang soundtrack.",
+      "detail": "Pindutin ang ⌘Return upang i-pause ang lahat ng video kung mayroon mang nagpe-play. Pindutin itong muli sa sandaling ma-pause ang lahat upang simulan ang mga ito nang sama-sama."
+    },
+    {
+      "title": "Magdagdag ng dalawa pang anggulo sa isang grid",
+      "description": "Buksan muli ang tagapili ng layout gamit ang ⇧⌘L, pindutin 4, at piliin ang two-by-two grid. Ilipat ang pointer sa bawat walang laman na pane at gamitin ⇧⌘O upang magdagdag ng isang bagong clip sa bawat pagkakataon.",
+      "image": {
+        "src": "/images/mac/four-videos.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Apat na video ang nakaayos sa isang two-by-two grid sa isang Mac window",
+        "caption": "Ang bawat pane sa grid ay may sariling video at mga kontrol."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Panatilihin ang isang setup na madalas mong ginagamit",
+    "featuresIntro": "Ang isang apat na anggulo na pagsusuri at isang pila ng mga tumatagal ay gumagamit ng iba't ibang bahagi ng parehong workspace.",
+    "features": [
+      {
+        "title": "Panatilihin ang isang queue sa isang pane",
+        "description": "Panatilihin ang isang sanggunian sa kaliwa. Sa kanan, magbukas ng ilang take gamit ang ⇧⌘O. Gamitin ⌘← o ⌘→ sa pane na iyon upang magpalipat-lipat sa pagitan ng mga take habang nananatili ang reference sa lugar."
+      },
+      {
+        "title": "I-save ang workspace",
+        "description": "I-click ang star na \" Paborito \" sa toolbar upang i-save ang mga video at ang kanilang layout. Ang pag-save ng paborito ay libre. Ang pagpapanumbalik nito mula sa \" Listahan ng mga Paborito \" ay nangangailangan VIP."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Bakit magkasunod na nagpe-play ang dalawang video ko?",
+        "answer": "Ibinabahagi nila ang playlist ng isang pane. Pumili ng two-pane na layout at muling buksan ang parehong file gamit ang ⌘O mula sa workspace. Maaari ka ring magbukas ng isang file sa bawat walang laman na pane."
+      },
+      {
+        "question": "Paano ako babalik sa parehong aksyon sa dalawang anggulo?",
+        "answer": "Kung nagsimula ang mga pag-record ng video sa magkaibang oras, pumili ng nakikitang kaganapan sa parehong mga clip at magtakda ng \" Punto ng Sync \" sa bawat isa. Ipinapakita ng gabay sa pag-synchronize Mac ang mga hakbang."
+      },
+      {
+        "question": "Paano ko makikita ang lahat ng Mac keyboard shortcut?",
+        "answer": "Pindutin ang ⌘/ upang buksan ang “Mga Keyboard Shortcut”. Hanapin ang aksyon na kailangan mo, gaya ng volume, layout, o play/pause lahat."
+      }
+    ],
+    "closingTitle": "Subukan ito gamit ang dalawang clip mula sa iyong Mac",
+    "closingDescription": "Magsimula sa isang sanggunian at isa pang anggulo. Magdagdag ng higit pang mga pane kapag kailangan mo ang mga ito."
+  },
+  "_translation": {
+    "sourceDigest": "a6123e515e68d7d31210754d3dbdc7688c05145048c3806b76e5aa26e8ade96f",
+    "method": "machine-assisted"
+  }
+}

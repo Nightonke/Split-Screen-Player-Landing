@@ -1,0 +1,91 @@
+{
+  "slug": "sync-videos-frame-by-frame-mac",
+  "platform": "mac",
+  "topic": "comparison",
+  "relatedFeature": "video-sync-comparison",
+  "relatedSlugs": [
+    "play-multiple-videos-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Comparação de vídeos",
+  "title": "Como sincronizar dois vídeos e compará-los quadro a quadro no Mac",
+  "seoTitle": "Sincronize dois vídeos com horários de início diferentes no Mac",
+  "metaDescription": "Alinhe duas gravações de vídeo Mac no mesmo evento visível, visualize o tempo e percorra os ângulos sincronizados, um fotograma de cada vez.",
+  "keywords": [
+    "sincronizar dois vídeos Mac",
+    "comparar vídeos quadro a quadro",
+    "pontos de sincronização"
+  ],
+  "summary": "Duas gravações podem mostrar a mesma tacada de golfe, mesmo que as câmaras comecem com segundos de diferença. Utilize o instante do contacto da bola como referência em cada clipe e, em seguida, inspecione as molduras de cada lado.",
+  "answer": "Abra dois vídeos locais lado a lado, utilize “Ponto de sincronização” em cada vídeo para marcar o mesmo evento e aplique “Reprodução sincronizada”. Na área de trabalho, ⌥← e ⌥→ dão um passo atrás ou em frente com o grupo alinhado.",
+  "note": "“Ponto de sincronização” requer VIP. Utilize dois clipes locais que o leitor do sistema possa reproduzir, como gravações H.264 MP4 ou MOV.",
+  "steps": [
+    {
+      "title": "Encontre um evento que possa ver nos dois clips",
+      "description": "Escolha um esquema de duas colunas com ⇧⌘L e abra as suas duas gravações de vídeo com ⌘O. Procure um evento curto e inconfundível em ambas as visualizações. Para um swing, experimente o primeiro fotograma em que a bola se move."
+    },
+    {
+      "title": "Marque o quadro de referência de cada gravação de vídeo",
+      "description": "Clique em “Ponto de sincronização” na barra de ferramentas superior para abrir “Grupos de sincronização”. Se o controlo estiver em falta, abra Mais, escolha “Personalizar barra de ferramentas” e adicione “Ponto de sincronização”. Cada gravação de vídeo tem a sua própria linha e deslizador.",
+      "detail": "Arraste o primeiro controlo deslizante junto ao contacto e clique em − 1 fotograma ou + 1 fotograma até encontrar a imagem exata. Repita para a segunda gravação. O seu horário pode ser diferente mesmo quando a imagem mostra o mesmo evento.",
+      "image": {
+        "src": "/images/mac/sync-points.webp",
+        "width": 1060,
+        "height": 680,
+        "alt": "O painel “Grupos de sincronização” Mac com uma visualização separada e um ponto de sincronização para cada gravação de golfe",
+        "caption": "Defina a referência para cada gravação de vídeo na sua própria linha de tempo."
+      }
+    },
+    {
+      "title": "Visualize a abordagem e o seguimento",
+      "description": "Clique em “Pré-visualização do alinhamento” para reproduzir os clipes em torno dos seus pontos de sincronização. Observe o taco de golfe a aproximar-se da bola. Se um dos lados já tiver passado o impacto quando o outro o atingir, interrompa a visualização e ajuste essa linha num fotograma.",
+      "detail": "Quando o evento estiver alinhado, ative “Reprodução sincronizada” e clique em “Aplicar” para voltar ao ambiente de trabalho."
+    },
+    {
+      "title": "Inspecione os quadros vizinhos",
+      "description": "Faça uma pausa nos vídeos na ação e selecione um painel. Prima Option –Seta para a esquerda ( ⌥← ) para retroceder um fotograma ou Option –Seta para a direita ( ⌥→ ) para avançar. O vídeo selecionado define o passo e o seu parceiro sincronizado segue no deslocamento guardado.",
+      "detail": "Leia a imagem de cada lado. Para uma tacada de golfe, verifique a posição do taco de golfe imediatamente antes do contacto e o movimento da bola no quadro seguinte.",
+      "image": {
+        "src": "/images/mac/synced-swings.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Duas gravações de swing de golfe lado a lado em fases correspondentes do movimento",
+        "caption": "Os vídeos mantêm os seus carimbos de data/hora originais enquanto os seus pontos de sincronização alinham a ação."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Revisite o momento que importa",
+    "featuresIntro": "Mantenha uma referência que consiga identificar em ambos os ângulos. Um carimbo de data e hora por si só raramente é suficiente para reconhecer a ação novamente.",
+    "features": [
+      {
+        "title": "Escolha uma segunda referência para outro movimento",
+        "description": "Em “Grupos de sincronização”, adicione outro grupo e defina pontos para um evento diferente, como o topo do backswing. Troque de grupo para voltar ao alinhamento anterior."
+      },
+      {
+        "title": "Reveja tomadas independentes",
+        "description": "Ao comparar dois desempenhos diferentes, alinhe o evento que está a estudar. Um segundo golpe mais rápido pode chegar ao fim mais cedo, mesmo depois de ambos os impactos se alinharem."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Os dois carimbos de data/hora têm de corresponder?",
+        "answer": "Podem ser diferentes. Se a bola se deslocar 2.4 segundos numa gravação e 5.1 segundos na outra, utilize esses respectivos tempos. O grupo mantém o deslocamento 2.7 segundos."
+      },
+      {
+        "question": "Porque é que a tecla de seta salta vários segundos?",
+        "answer": "As setas para a esquerda e para a direita utilizam o intervalo de salto. Segure a tecla Option enquanto pressiona a seta para um único fotograma. No painel “Grupos de sincronização”, utilize os botões −1 Frame e +1 Frame."
+      },
+      {
+        "question": "Porque é que o “Ponto de sincronização” não está disponível para um dos meus ficheiros?",
+        "answer": "Aguarde até que os dois vídeos sejam carregados em painéis separados. A sincronização precisa precisa de dois vídeos geridos pelo leitor do sistema. Os ficheiros que necessitam do descodificador alternativo e dos vídeos incorporados numa página Web estão fora deste fluxo de trabalho."
+      }
+    ],
+    "closingTitle": "Compare o mesmo movimento de dois ângulos de câmara",
+    "closingDescription": "Abra um par de gravações locais e escolha um momento que seja visível em ambas."
+  },
+  "_translation": {
+    "sourceDigest": "9bf15578db101bc723f2eb19094b2089f616c2cb1524aaacac03617f6121872b",
+    "method": "machine-assisted"
+  }
+}

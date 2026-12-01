@@ -2,7 +2,7 @@
 	"name": "split-screen-player-landing",
 	"version": "1.0.0",
 	"private": true,
-	"description": "Multilingual landing page for Split Screen Player, an iOS and Android multi-video player with sync and export.",
+	"description": "Multilingual landing page for Split Screen Player, a multi-video player for Mac, iPhone, iPad, and Android.",
 	"author": "Nightonke",
 	"license": "MIT",
 	"repository": {

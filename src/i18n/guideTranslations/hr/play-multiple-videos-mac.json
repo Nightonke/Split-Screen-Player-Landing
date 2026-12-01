@@ -1,0 +1,96 @@
+{
+  "slug": "play-multiple-videos-mac",
+  "platform": "mac",
+  "topic": "playback",
+  "relatedFeature": "multi-video-player",
+  "relatedSlugs": [
+    "sync-videos-frame-by-frame-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Reprodukcija više videozapisa",
+  "title": "Kako reproducirati dva ili više videa odjednom na Mac",
+  "seoTitle": "Kako reproducirati više videozapisa jedan pored drugog na Mac",
+  "metaDescription": "Otvorite dva lokalna videozapisa jedan pored drugog na Mac, kontrolirajte svaki s tipkovnice i prebacite se na mrežu od četiri videozapisa. Saznajte kada odabir postaje popis za reprodukciju.",
+  "keywords": [
+    "reproducirajte više videozapisa na Mac",
+    "gledajte dva videa jedan pored drugog",
+    "rešetka s četiri videa"
+  ],
+  "summary": "Stavite dva kuta kamere u jedan Mac prozor. Možete pauzirati referentnu snimku dok se druga nastavlja reproducirati, utišati jedan zvučni zapis ili pokrenuti i zaustaviti svako okno zajedno.",
+  "answer": "Pritisnite ⇧⌘L za odabir izgleda u dva stupca. Pritisnite ⌘O, Command -kliknite dvije videodatoteke, zatim kliknite Otvori. Svaki dobiva svoje okno. Koristite razmaknicu za odabrani videozapis i ⌘Return za sve videozapise.",
+  "steps": [
+    {
+      "title": "Odaberite dva okna jedno pored drugog",
+      "description": "Otvorite Split Screen Player i pritisnite Shift-Command-L ( ⇧⌘L ). U alatu za odabir izgleda pritisnite 2 za filtriranje prema broju okna. Odaberite drugu sličicu u prvom redu, onu s dva jednaka stupca.",
+      "image": {
+        "src": "/images/mac/layout-picker.webp",
+        "width": 1080,
+        "height": 545,
+        "alt": "Dostupan alat za odabir izgleda Mac s rasporedom u dva stupca",
+        "caption": "Okomiti razdjelnik u minijaturi svakom videozapisu daje vlastiti stupac."
+      }
+    },
+    {
+      "title": "Otvorite obje datoteke za radni prostor",
+      "description": "Pritisnite ⌘O. U alatu za odabir datoteka macOS držite Command dok klikate dvije videodatoteke, zatim kliknite Otvori. Uz dva isječka i dva okna, sa svake strane pojavljuje se po jedan video.",
+      "detail": "Da biste zamijenili samo jedan kut, pomaknite pokazivač iznad tog okna, pritisnite ⇧⌘O i odaberite jednu datoteku. Odabir nekoliko videozapisa putem ove naredbe specifične za okno stvara popis za reprodukciju za to okno.",
+      "image": {
+        "src": "/images/mac/file-picker.webp",
+        "width": 1056,
+        "height": 672,
+        "alt": "Swing A.mov i Swing B.mov odabrani zajedno u alatu za odabir datoteka macOS",
+        "caption": "Otvorite birač s ⌘O kada želite ispuniti nekoliko okna."
+      }
+    },
+    {
+      "title": "Kontrolirajte jedan kut ili oba",
+      "description": "Pomaknite pokazivač iznad videozapisa ili pritisnite 1 ili 2 za odabir njegovog okna. Kad su povezane kontrole isključene, razmaknica pauzira ili nastavlja taj videozapis. Pritisnite M iznad kuta koji želite isključiti tako da čujete samo drugi zvučni zapis.",
+      "detail": "Pritisnite ⌘Return za pauziranje svih videozapisa ako se neki reproduciraju. Pritisnite ga ponovno kada su svi pauzirani da biste ih pokrenuli zajedno."
+    },
+    {
+      "title": "Dodajte još dva kuta u mrežu",
+      "description": "Ponovno otvorite birač izgleda pomoću ⇧⌘L, pritisnite 4 i odaberite mrežu dva puta dva. Pomaknite pokazivač u svako prazno okno i koristite ⇧⌘O za dodavanje jednog po jednog novog isječka.",
+      "image": {
+        "src": "/images/mac/four-videos.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Četiri videozapisa raspoređena u rešetku dva puta dva u jednom Mac prozoru",
+        "caption": "Svako okno u mreži ima vlastiti video i kontrole."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Zadržite postavku koju često koristite",
+    "featuresIntro": "Pregled iz četiri kuta i niz snimaka koriste različite dijelove istog radnog prostora.",
+    "features": [
+      {
+        "title": "Držite red čekanja u jednom oknu",
+        "description": "Zadržite referencu na lijevoj strani. S desne strane otvorite nekoliko snimaka pomoću ⇧⌘O. Koristite ⌘← ili ⌘→ u tom oknu za prebacivanje između snimaka dok referenca ostaje na mjestu."
+      },
+      {
+        "title": "Sačuvajte radni prostor",
+        "description": "Pritisnite zvjezdicu “Omiljeno” na alatnoj traci da biste spremili videozapise i njihov izgled. Spremanje favorita je besplatno. Vraćanje s \" Popis favorita \" zahtijeva VIP."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Zašto se moja dva videa reproduciraju jedan za drugim?",
+        "answer": "Dijele popis za reprodukciju jednog okna. Odaberite raspored s dva okna i ponovno otvorite obje datoteke s ⌘O iz radnog prostora. Također možete otvoriti jednu datoteku u svakom praznom oknu."
+      },
+      {
+        "question": "Kako se mogu vratiti na istu radnju iz dva kuta?",
+        "answer": "Ako su videosnimke započele u različito vrijeme, odaberite vidljivi događaj u oba isječka i postavite “Točka sinkronizacije” u svakom. Vodič za sinkronizaciju Mac prikazuje korake."
+      },
+      {
+        "question": "Kako mogu vidjeti sve Mac tipkovničke prečace?",
+        "answer": "Pritisnite ⌘/ za otvaranje “Tipkovnički prečaci”. Potražite radnju koja vam je potrebna, kao što je glasnoća, raspored ili reproduciraj/pauziraj sve."
+      }
+    ],
+    "closingTitle": "Isprobajte s dva isječka s vašeg Mac",
+    "closingDescription": "Počnite s referencom i jednim drugim kutom. Dodajte više okna kada ih trebate."
+  },
+  "_translation": {
+    "sourceDigest": "a6123e515e68d7d31210754d3dbdc7688c05145048c3806b76e5aa26e8ade96f",
+    "method": "machine-assisted"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Lisez plusieurs vidéos sur votre Mac",
+  "intro": "Ouvrez des vidéos filmées sous différents angles, différentes prises ou des leçons vidéo dans une seule fenêtre. Contrôlez chaque vidéo séparément ou lisez-les toutes ensemble.",
+  "requirements": "macOS 12 ou version ultérieure · Téléchargement gratuit · Achats intégrés facultatifs",
+  "heroAlt": "Quatre vidéos dans une fenêtre Mac deux par deux avec la barre d'outils de lecture au-dessus d'elles.",
+  "setup": "Ouvrez vos deux premières vidéos",
+  "syncTitle": "Comparez le même moment dans deux enregistrements",
+  "syncBody": "Mettez chaque vidéo en pause au moment où le club de golf touche la balle. Placez un point de synchronisation dans chaque vidéo, puis lancez la lecture des deux. Les impacts restent alignés, même si les enregistrements ont commencé à des moments différents. Cette fonction nécessite VIP.",
+  "syncGuide": "Suivez le guide image par image",
+  "syncCaption": "Deux swings de golf alignés à l'impact dans le lecteur Mac.",
+  "keysTitle": "Pilotez la vidéo sélectionnée ou toutes les vidéos au clavier",
+  "keys": [
+    "Sélectionnez un volet",
+    "Lire ou mettre en pause la vidéo sélectionnée",
+    "Reculer ou avancer d’une image",
+    "Lire ou mettre en pause toutes les vidéos"
+  ],
+  "layoutTitle": "Choisissez une disposition adaptée à vos vidéos",
+  "layoutBody": "Commencez avec deux clips côte à côte. Pour regarder plus d'angles, choisissez l'une des 67 dispositions prédéfinies ou créez la vôtre. Vous pouvez lire jusqu'à 36 vidéos dans une fenêtre. Les performances de lecture dépendent de votre Mac et des fichiers vidéo.",
+  "mixedTitle": "Gardez une référence à côté de la vidéo",
+  "mixedBody": "Laissez une leçon jouer pendant que vous faites défiler ses notes dans le volet suivant. Les vidéos, images, PDF et pages Web peuvent partager une fenêtre.",
+  "mixedAlt": "Une page Web ouverte à côté de deux vidéos en cours de lecture dans Split Screen Player sur Mac.",
+  "saveTitle": "Reprenez là où vous vous étiez arrêté",
+  "saveBody": "Enregistrez une mise en page, ses sources et ses positions de lecture sous forme de signet. Donnez-lui un nom afin de pouvoir rouvrir la même comparaison plus tard.",
+  "saveAlt": "Le panneau de favoris répertorie les espaces de travail vidéo, Web et de comparaison enregistrés.",
+  "hubTitle": "Guides pour Mac, iPhone, iPad et Android",
+  "faq": [
+    {
+      "question": "Mon achat VIP iPhone ou iPad fonctionne-t-il sur Mac?",
+      "answer": "Oui. Connectez-vous au Mac App Store avec le même Apple Account que vous avez utilisé pour acheter VIP. Ouvrez l'écran d'adhésion dans l'application Mac et choisissez Restaurer les achats."
+    },
+    {
+      "question": "Puis-je sauvegarder mon espace de travail gratuitement?",
+      "answer": "L'enregistrement d'un signet est gratuit. La réouverture de l'espace de travail enregistré en un clic nécessite VIP."
+    },
+    {
+      "question": "L’application Mac peut-elle exporter l’écran partagé en une seule vidéo ?",
+      "answer": "L'édition Mac prend en charge la lecture et la comparaison en direct. L'exportation vidéo en écran partagé est disponible sur iPhone, iPad et Android."
+    }
+  ],
+  "spaceKey": "Barre d'espace"
+}

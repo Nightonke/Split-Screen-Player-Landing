@@ -1,0 +1,42 @@
+{
+  "title": "Reprodueix diversos vídeos al teu Mac",
+  "intro": "Obriu vídeos filmats des de diferents angles, diferents preses o lliçons de vídeo en una finestra. Controla cada vídeo per separat o reprodueix-los tots junts.",
+  "requirements": "macOS 12 o posterior · Descàrrega gratuïta · Compres opcionals dins de l’app",
+  "heroAlt": "Quatre vídeos en una finestra Mac de dos en dos amb la barra d'eines de reproducció a sobre.",
+  "setup": "Obre els teus dos primers vídeos",
+  "syncTitle": "Compareu el mateix moment en dues gravacions",
+  "syncBody": "Posa en pausa cada clip en el moment que el pal de golf colpeja la pilota. Establiu un \" Punt de sincronització \" a cada vídeo i, a continuació, reproduïu la parella junts. L'impacte es manté alineat fins i tot quan les gravacions de vídeo comencen en diferents moments. \" Punt de sincronització \" requereix VIP.",
+  "syncGuide": "Seguiu la guia fotograma a fotograma",
+  "syncCaption": "Dos swings de golf alineats a l'impacte al reproductor Mac.",
+  "keysTitle": "Controla el vídeo seleccionat o tota la finestra",
+  "keys": [
+    "Seleccioneu un panell",
+    "Reprodueix o posa en pausa el vídeo seleccionat",
+    "Passeu enrere o endavant un fotograma",
+    "Reprodueix o posa en pausa tots els vídeos"
+  ],
+  "layoutTitle": "Trieu el disseny del vostre metratge",
+  "layoutBody": "Comenceu amb dos clips un al costat de l'altre. Per veure més angles, tria un dels 67 dissenys preestablerts o crea el teu propi. Pots reproduir fins a 36 vídeos en una finestra. El rendiment de la reproducció depèn del vostre Mac i dels fitxers de vídeo.",
+  "mixedTitle": "Guardeu una referència al costat del vídeo",
+  "mixedBody": "Deixeu reproduir una lliçó mentre desplaceu les notes al panell següent. Els vídeos, les imatges, PDF i les pàgines web poden compartir una finestra.",
+  "mixedAlt": "Una pàgina web oberta al costat de dos vídeos que es reprodueixen a Split Screen Player al Mac.",
+  "saveTitle": "Reprèn on ho vas deixar",
+  "saveBody": "Desa un disseny, les seves fonts i les posicions de reproducció com a marcador. Posa-li un nom perquè puguis tornar a obrir la mateixa comparació més tard.",
+  "saveAlt": "El tauler d'adreces d'interès enumera els espais de treball de vídeo, web i comparació desats.",
+  "hubTitle": "Guies per Mac, iPhone, iPad i Android",
+  "faq": [
+    {
+      "question": "La meva compra VIP iPhone o iPad funciona a Mac?",
+      "answer": "Sí. Inicieu la sessió a la Mac App Store amb el mateix Apple Account que vau utilitzar per comprar VIP. Obriu la pantalla de subscripció a l'aplicació per a Mac i seleccioneu Restaura compres."
+    },
+    {
+      "question": "Puc desar el meu espai de treball de forma gratuïta?",
+      "answer": "Desar un marcador és gratuït. Reobrir l'espai de treball desat amb un sol clic requereix VIP."
+    },
+    {
+      "question": "L'aplicació Mac pot exportar la pantalla dividida com un sol vídeo?",
+      "answer": "L'edició Mac admet la reproducció en directe i la comparació. L'exportació de vídeo en pantalla dividida està disponible a iPhone, iPad i Android."
+    }
+  ],
+  "spaceKey": "Barra espaiadora"
+}

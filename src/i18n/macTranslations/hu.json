@@ -1,0 +1,42 @@
+{
+  "title": "Több videó lejátszása a Mac",
+  "intro": "Különböző szögekből, különböző felvételekből vagy videoleckékből készült videókat nyithat meg egy ablakban. Vezérelje az egyes videókat külön, vagy játssza le őket együtt.",
+  "requirements": "macOS 12 vagy újabb · Ingyenes letöltés · Opcionális alkalmazáson belüli vásárlások",
+  "heroAlt": "Négy videó egy két-két Mac ablakban, felettük a lejátszási eszköztárral.",
+  "setup": "Nyisd meg az első két videódat",
+  "syncTitle": "Hasonlítsa össze ugyanazt a pillanatot két felvételen",
+  "syncBody": "Szüneteltessen minden klipet abban a pillanatban, amikor a golfütő eltalálja a labdát. Állítson be egy „Szinkronpont” minden videóban, majd játssza le együtt a párt. A hatás akkor is igaz marad, ha a videofelvételek különböző időpontokban kezdődnek. A „Szinkronpont” VIP igényel.",
+  "syncGuide": "Kövesse a képkockánkénti útmutatót",
+  "syncCaption": "Két golflenge ütközéskor egy vonalban van a Mac lejátszóban.",
+  "keysTitle": "Irányítsd a kiválasztott videót vagy az egész ablakot",
+  "keys": [
+    "Válasszon ki egy ablaktáblát",
+    "A kiválasztott videó lejátszása vagy szüneteltetése",
+    "Lépjen hátra vagy előre egy képkockával",
+    "Az összes videó lejátszása vagy szüneteltetése"
+  ],
+  "layoutTitle": "Válassza ki a felvétel elrendezését",
+  "layoutBody": "Kezdje két egymás melletti klipszel. Ha több szögből szeretne nézni, válassza ki a 67 előre beállított elrendezés egyikét, vagy készítse el sajátját. Akár 36 videót is lejátszhat egy ablakban. A lejátszási teljesítmény Mac számítógépétől és a videofájloktól függ.",
+  "mixedTitle": "Tartson hivatkozást a videó mellett",
+  "mixedBody": "Hagyja el a leckét, miközben görgeti a jegyzeteit a következő ablaktáblában. A videók, képek, PDF -ek és weboldalak megoszthatnak egy ablakot.",
+  "mixedAlt": "Egy weboldal nyílik meg két lejátszott videó mellett Split Screen Player alkalmazásban Mac rendszeren.",
+  "saveTitle": "Folytasd ott, ahol abbahagytad",
+  "saveBody": "Mentse el az elrendezést, a forrásait és a lejátszási pozíciókat könyvjelzőként. Adjon neki nevet, hogy később újra meg tudja nyitni ugyanazt az összehasonlítást.",
+  "saveAlt": "A könyvjelzők panel felsorolja a mentett video-, web- és összehasonlító munkaterületeket.",
+  "hubTitle": "Útmutatók Mac, iPhone, iPad és Android",
+  "faq": [
+    {
+      "question": "Működik iPhone vagy iPad VIP vásárlása Mac?",
+      "answer": "Igen. Jelentkezzen be a Mac App Store ugyanazzal az Apple Account, amellyel VIP vásárolta. Nyissa meg a tagsági képernyőt a Mac alkalmazásban, és válassza a Vásárlások visszaállítása lehetőséget."
+    },
+    {
+      "question": "Elmenthetem a munkaterületemet ingyen?",
+      "answer": "A könyvjelző mentése ingyenes. A mentett munkaterület egy kattintással történő újranyitásához VIP van szükség."
+    },
+    {
+      "question": "A Mac alkalmazás exportálhatja az osztott képernyőt egyetlen videóként?",
+      "answer": "A Mac kiadás támogatja az élő lejátszást és az összehasonlítást. Az osztott képernyős videóexportálás elérhető iPhone, iPad és Android készülékeken."
+    }
+  ],
+  "spaceKey": "Szóköz"
+}

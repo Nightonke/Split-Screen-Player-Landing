@@ -1,0 +1,42 @@
+{
+  "title": "Mehrere Videos gleichzeitig auf dem Mac abspielen",
+  "intro": "Vergleichen Sie verschiedene Kamerawinkel oder Takes, oder öffnen Sie mehrere Lernvideos in einem Fenster. Jedes Video lässt sich einzeln steuern. Sie können auch alle Videos gemeinsam starten und anhalten.",
+  "requirements": "macOS 12 oder höher · Kostenloser Download · In-App-Käufe möglich",
+  "heroAlt": "Vier Videos in einem zwei mal zwei großen Mac Fenster mit der Wiedergabesymbolleiste darüber.",
+  "setup": "Die ersten beiden Videos öffnen",
+  "syncTitle": "Vergleichen Sie denselben Moment in zwei Aufnahmen",
+  "syncBody": "Halten Sie beide Videos dort an, wo der Golfschläger den Ball trifft. Setzen Sie für jedes Video einen Sync-Punkt und spielen Sie beide zusammen ab. So sehen Sie den Treffmoment gleichzeitig, auch wenn die Aufnahmen zu unterschiedlichen Zeiten begonnen haben. Für Sync-Punkte ist VIP erforderlich.",
+  "syncGuide": "Befolgen Sie die Bild-für-Bild-Anleitung",
+  "syncCaption": "Zwei beim Aufprall ausgerichtete Golfschwünge im Mac Player.",
+  "keysTitle": "Steuern Sie das ausgewählte Video oder das gesamte Fenster",
+  "keys": [
+    "Wählen Sie einen Bereich aus",
+    "Spielen Sie das ausgewählte Video ab oder pausieren Sie es",
+    "Gehen Sie einen Frame zurück oder vorwärts",
+    "Alle Videos abspielen oder anhalten"
+  ],
+  "layoutTitle": "Das passende Layout für Ihre Videos wählen",
+  "layoutBody": "Beginnen Sie mit zwei Clips nebeneinander. Um weitere Blickwinkel anzuzeigen, wählen Sie eines der 67 voreingestellten Layouts oder erstellen Sie Ihr eigenes. Sie können bis zu 36 Videos in einem Fenster abspielen. Die Wiedergabeleistung hängt von Ihrem Mac und den Videodateien ab.",
+  "mixedTitle": "Bewahren Sie neben dem Video eine Referenz auf",
+  "mixedBody": "Lassen Sie eine Lektion laufen, während Sie durch die Notizen im nächsten Bereich scrollen. Videos, Bilder, PDF und Webseiten können ein Fenster teilen.",
+  "mixedAlt": "Eine Webseite wird neben zwei abgespielten Videos im Split Screen Player auf Mac geöffnet.",
+  "saveTitle": "Machen Sie dort weiter, wo Sie aufgehört haben",
+  "saveBody": "Speichern Sie ein Layout, seine Quellen und Wiedergabepositionen als Lesezeichen. Geben Sie ihm einen Namen, damit Sie denselben Vergleich später erneut öffnen können.",
+  "saveAlt": "Im Lesezeichenbereich werden gespeicherte Video-, Web- und Vergleichsarbeitsbereiche aufgelistet.",
+  "hubTitle": "Anleitungen für Mac, iPhone, iPad und Android",
+  "faq": [
+    {
+      "question": "Funktioniert mein iPhone oder iPad VIP Kauf auf Mac?",
+      "answer": "Ja. Melden Sie sich mit demselben Apple Account beim Mac App Store an, mit dem Sie VIP gekauft haben. Öffnen Sie den Mitgliedschaftsbildschirm in der Mac App und wählen Sie „Käufe wiederherstellen“."
+    },
+    {
+      "question": "Kann ich meinen Arbeitsbereich kostenlos speichern?",
+      "answer": "Das Speichern eines Lesezeichens ist kostenlos. Für das erneute Öffnen des gespeicherten Arbeitsbereichs mit einem Klick ist VIP erforderlich."
+    },
+    {
+      "question": "Kann die Mac App den geteilten Bildschirm als ein Video exportieren?",
+      "answer": "Die Mac Edition unterstützt Live-Wiedergabe und -Vergleich. Der Videoexport mit geteiltem Bildschirm ist auf iPhone, iPad und Android verfügbar."
+    }
+  ],
+  "spaceKey": "Leertaste"
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "sync-videos-frame-by-frame-mac",
+  "platform": "mac",
+  "topic": "comparison",
+  "relatedFeature": "video-sync-comparison",
+  "relatedSlugs": [
+    "play-multiple-videos-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Porównanie wideo",
+  "title": "Jak zsynchronizować dwa filmy i porównać je klatka po klatce na Mac",
+  "seoTitle": "Synchronizuj dwa filmy z różnymi czasami rozpoczęcia na Mac",
+  "metaDescription": "Dopasuj dwa nagrania wideo Mac do tego samego widocznego zdarzenia, wyświetl podgląd synchronizacji, a następnie przeglądaj zsynchronizowane kąty, klatka po klatce.",
+  "keywords": [
+    "zsynchronizuj dwa filmy Mac",
+    "porównuj filmy klatka po klatce",
+    "punkty synchronizacji"
+  ],
+  "summary": "Dwa nagrania mogą pokazać to samo uderzenie golfa, nawet jeśli kamery rozpoczęły pracę w odstępie kilku sekund. Wykorzystaj moment kontaktu piłki jako punkt odniesienia w każdym klipie, a następnie sprawdź ramy po obu stronach.",
+  "answer": "Otwórz dwa lokalne filmy obok siebie, użyj „Punkt synchronizacji” w każdym filmie, aby oznaczyć to samo wydarzenie i zastosuj „Zsynchronizowane odtwarzanie”. W obszarze roboczym ⌥← i ⌥→ wykonaj krok do tyłu lub do przodu, gdy grupa jest wyrównana.",
+  "note": "„Punkt synchronizacji” wymaga VIP. Użyj dwóch lokalnych klipów, które odtwarzacz systemowy może odtworzyć, np. nagrań H.264 MP4 lub MOV.",
+  "steps": [
+    {
+      "title": "Znajdź wydarzenie, które widzisz w obu klipach",
+      "description": "Wybierz układ dwukolumnowy za pomocą ⇧⌘L i otwórz swoje dwa nagrania wideo za pomocą ⌘O. Poszukaj krótkiego, jednoznacznego zdarzenia w obu widokach. Aby wykonać zamach, wypróbuj pierwszą klatkę, w której porusza się piłka."
+    },
+    {
+      "title": "Zaznacz klatkę odniesienia każdego nagrania wideo",
+      "description": "Kliknij „Punkt synchronizacji” na górnym pasku narzędzi, aby otworzyć „Grupy synchronizacji”. Jeśli brakuje elementu sterującego, otwórz Więcej, wybierz „Dostosuj pasek narzędzi” i dodaj „Punkt synchronizacji”. Każde nagranie wideo ma swój własny wiersz i suwak.",
+      "detail": "Przeciągnij pierwszy suwak w pobliżu kontaktu, a następnie kliknij – 1 klatkę lub + 1 klatkę, aż znajdziesz dokładny obraz. Powtórz dla drugiego nagrania. Jego czas może być inny, nawet jeśli zdjęcie przedstawia to samo wydarzenie.",
+      "image": {
+        "src": "/images/mac/sync-points.webp",
+        "width": 1060,
+        "height": 680,
+        "alt": "Panel Mac „Grupy synchronizacji” z oddzielnym punktem podglądu i synchronizacji dla każdego nagrania golfowego",
+        "caption": "Ustaw odniesienie dla każdego nagrania wideo na własnej osi czasu."
+      }
+    },
+    {
+      "title": "Przejrzyj podejście i kontynuację",
+      "description": "Kliknij „Podgląd wyrównania”, aby odtworzyć klipy wokół ich punktów synchronizacji. Obserwuj, jak klub golfowy zbliża się do piłki. Jeśli jedna strona jest już poza uderzeniem, gdy druga do niego dociera, zatrzymaj podgląd i dostosuj ten rząd o klatkę.",
+      "detail": "Kiedy zdarzenie się pojawi, włącz „Zsynchronizowane odtwarzanie” i kliknij „Zastosuj”, aby powrócić do obszaru roboczego."
+    },
+    {
+      "title": "Sprawdź sąsiednie ramki",
+      "description": "Zatrzymaj filmy w akcji i wybierz jedno okienko. Naciśnij Option – Strzałka w lewo ( ⌥← ), aby cofnąć się o klatkę lub Option Strzałka w prawo ( ⌥→ ), aby przejść do przodu. Wybrany film ustawia krok, a jego zsynchronizowany partner podąża z zapisanym przesunięciem.",
+      "detail": "Przeczytaj obrazek po obu stronach. W przypadku zamachu golfowego sprawdź położenie kija golfowego tuż przed kontaktem i ruch piłki w następnej klatce.",
+      "image": {
+        "src": "/images/mac/synced-swings.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Dwa nagrania zamachów golfowych obok siebie na odpowiednich etapach ruchu",
+        "caption": "Filmy zachowują swoje oryginalne znaczniki czasu, a punkty synchronizacji dopasowują akcję."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Wróć do ważnego momentu",
+    "featuresIntro": "Zachowaj odniesienie, które możesz zidentyfikować pod obydwoma kątami. Sam znacznik czasu rzadko wystarczy, aby ponownie rozpoznać akcję.",
+    "features": [
+      {
+        "title": "Wybierz drugie odniesienie dla innego ruchu",
+        "description": "W „Grupy synchronizacji” dodaj kolejną grupę i ustaw punkty dla innego zdarzenia, np. szczytu backswingu. Zmień grupy, aby powrócić do wcześniejszego wyrównania."
+      },
+      {
+        "title": "Przejrzyj niezależne ujęcia",
+        "description": "Porównując dwa różne występy, dopasuj wydarzenie, którego się uczysz. Szybszy drugi zamach może zakończyć się wcześniej, nawet po zrównaniu się obu uderzeń."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Czy te dwa znaczniki czasu muszą się zgadzać?",
+        "answer": "Mogą się różnić. Jeśli piłka porusza się z prędkością 2.4 sekundy w jednym zapisie i 5.1 sekundy w drugim, zastosuj te czasy. Grupa utrzymuje przesunięcie 2.7 sekundy."
+      },
+      {
+        "question": "Dlaczego klawisz strzałki przeskakuje kilka sekund?",
+        "answer": "Strzałki w lewo i w prawo wykorzystują interwał pomijania. Przytrzymaj klawisz Option, naciskając strzałkę, aby wyświetlić pojedynczą klatkę. W panelu „Grupy synchronizacji” użyj przycisków −1 Frame i +1 Frame."
+      },
+      {
+        "question": "Dlaczego „Punkt synchronizacji” jest niedostępny dla jednego z moich plików?",
+        "answer": "Poczekaj, aż oba filmy zostaną załadowane do oddzielnych okienek. Precyzyjna synchronizacja wymaga obsługi dwóch filmów przez odtwarzacz systemowy. Pliki wymagające alternatywnego dekodera i filmy osadzone na stronie internetowej nie są objęte tym przepływem pracy."
+      }
+    ],
+    "closingTitle": "Porównaj ten sam ruch pod dwoma kątami kamery",
+    "closingDescription": "Otwórz parę lokalnych nagrań i wybierz moment widoczny w obu."
+  },
+  "_translation": {
+    "sourceDigest": "9bf15578db101bc723f2eb19094b2089f616c2cb1524aaacac03617f6121872b",
+    "method": "machine-assisted"
+  }
+}

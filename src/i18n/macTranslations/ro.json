@@ -1,0 +1,42 @@
+{
+  "title": "Redați mai multe videoclipuri pe Mac",
+  "intro": "Deschideți videoclipuri filmate din unghiuri diferite, imagini diferite sau lecții video într-o singură fereastră. Controlați fiecare videoclip separat sau redați-le pe toate împreună.",
+  "requirements": "macOS 12 sau o versiune ulterioară · Descărcare gratuită · Achiziții opționale în aplicație",
+  "heroAlt": "Patru videoclipuri într-o fereastră Mac de două câte două cu bara de instrumente de redare deasupra lor.",
+  "setup": "Deschide primele două videoclipuri",
+  "syncTitle": "Comparați același moment în două înregistrări",
+  "syncBody": "Întrerupeți fiecare clip în momentul în care crosa de golf lovește mingea. Setați un „Punct de sincronizare” în fiecare videoclip, apoi redați perechea împreună. Impactul rămâne aliniat chiar și atunci când înregistrările video încep la momente diferite. „Punct de sincronizare” necesită VIP.",
+  "syncGuide": "Urmați ghidul cadru cu cadru",
+  "syncCaption": "Două leagăne de golf aliniate la impact în playerul Mac.",
+  "keysTitle": "Controlați videoclipul selectat sau întreaga fereastră",
+  "keys": [
+    "Selectați un panou",
+    "Redați sau întrerupeți videoclipul selectat",
+    "Faceți un pas înapoi sau înainte cu un cadru",
+    "Redați sau întrerupeți toate videoclipurile"
+  ],
+  "layoutTitle": "Alegeți aspectul pentru filmarea dvs",
+  "layoutBody": "Începeți cu două cleme una lângă alta. Pentru a viziona mai multe unghiuri, alegeți una dintre cele 67 de aspecte prestabilite sau creați-vă propria. Puteți reda până la 36 de videoclipuri într-o fereastră. Performanța redării depinde de Mac dvs. și de fișierele video.",
+  "mixedTitle": "Păstrați o referință lângă videoclip",
+  "mixedBody": "Lăsați o lecție în curs în timp ce derulați notele ei în panoul următor. Videoclipurile, imaginile, PDF -urile și paginile web pot partaja o fereastră.",
+  "mixedAlt": "O pagină web deschisă lângă două videoclipuri redate în Split Screen Player pe Mac.",
+  "saveTitle": "Reluați de unde ați rămas",
+  "saveBody": "Salvați un aspect, sursele sale și pozițiile de redare ca marcaj. Dați-i un nume, astfel încât să puteți redeschide aceeași comparație mai târziu.",
+  "saveAlt": "Panoul de marcaje listează spațiile de lucru video salvate, web și comparații.",
+  "hubTitle": "Ghiduri pentru Mac, iPhone, iPad și Android",
+  "faq": [
+    {
+      "question": "Achiziția mea VIP iPhone sau iPad funcționează pe Mac?",
+      "answer": "Da. Conectați-vă la Mac App Store cu același Apple Account pe care l-ați folosit pentru a cumpăra VIP. Deschideți ecranul de membru în aplicația Mac și alegeți Restaurare achiziții."
+    },
+    {
+      "question": "Îmi pot salva spațiul de lucru gratuit?",
+      "answer": "Salvarea unui marcaj este gratuită. Redeschiderea spațiului de lucru salvat cu un singur clic necesită VIP."
+    },
+    {
+      "question": "Aplicația Mac poate exporta ecranul divizat ca un singur videoclip?",
+      "answer": "Ediția Mac acceptă redarea live și compararea. Exportul video pe ecran împărțit este disponibil pe iPhone, iPad și Android."
+    }
+  ],
+  "spaceKey": "Bara de spațiu"
+}

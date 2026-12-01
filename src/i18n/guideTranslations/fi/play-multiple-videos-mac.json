@@ -1,0 +1,96 @@
+{
+  "slug": "play-multiple-videos-mac",
+  "platform": "mac",
+  "topic": "playback",
+  "relatedFeature": "multi-video-player",
+  "relatedSlugs": [
+    "sync-videos-frame-by-frame-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Usean videon toisto",
+  "title": "Kahden tai useamman videon toistaminen kerralla Mac",
+  "seoTitle": "Kuinka toistaa useita videoita vierekkäin Mac",
+  "metaDescription": "Avaa kaksi paikallista videota vierekkäin Mac, ohjaa kutakin näppäimistöltä ja vaihda neljän videon ruudukkoon. Opi, milloin valinnasta tulee soittolista.",
+  "keywords": [
+    "toistaa useita videoita Mac",
+    "katso kaksi videota vierekkäin",
+    "neljän videon ruudukko"
+  ],
+  "summary": "Laita kaksi kamerakulmaa yhteen Mac ikkunaan. Voit keskeyttää vertailukuvan toisen toiston aikana, mykistää yhden ääniraidan tai aloittaa ja pysäyttää jokaisen ruudun yhdessä.",
+  "answer": "Paina ⇧⌘L valitaksesi kaksisarakkeen asettelun. Paina ⌘O, Command - napsauta kahta videotiedostoa ja napsauta sitten Avaa. Jokainen saa oman ruudun. Käytä välilyöntiä valitulle videolle ja ⌘Return kaikille videoille.",
+  "steps": [
+    {
+      "title": "Valitse kaksi ruutua vierekkäin",
+      "description": "Avaa Split Screen Player ja paina Shift-Command-L ( ⇧⌘L ). Suodata ruutujen määrän mukaan painamalla asetteluvalitsimessa 2. Valitse ensimmäiseltä riviltä toinen pikkukuva, jossa on kaksi yhtäläistä saraketta.",
+      "image": {
+        "src": "/images/mac/layout-picker.webp",
+        "width": 1080,
+        "height": 545,
+        "alt": "Mac -asetteluvalitsin, jossa on kaksisarainen järjestely",
+        "caption": "Pikkukuvan pystyjakaja antaa jokaiselle videolle oman sarakkeen."
+      }
+    },
+    {
+      "title": "Avaa molemmat työtilan tiedostot",
+      "description": "Paina ⌘O. Pidä macOS -tiedostovalitsimessa Command painettuna samalla, kun napsautat kahta videotiedostoa, ja napsauta sitten Avaa. Kahdella leikeellä ja kahdella ruudulla yksi video näkyy kummallakin puolella.",
+      "detail": "Jos haluat korvata vain yhden kulman, siirrä osoitin kyseisen ruudun päälle, paina ⇧⌘O ja valitse yksi tiedosto. Useiden videoiden valitseminen tällä ruutukohtaisella komennolla luo soittolistan kyseiselle ruudulle.",
+      "image": {
+        "src": "/images/mac/file-picker.webp",
+        "width": 1056,
+        "height": 672,
+        "alt": "Swing A.mov ja Swing B.mov valittu yhdessä macOS -tiedostovalitsimessa",
+        "caption": "Avaa poiminta ⌘O, kun haluat täyttää useita ruutuja."
+      }
+    },
+    {
+      "title": "Ohjaa yhtä kulmaa tai molempia",
+      "description": "Siirrä osoitin videon päälle tai valitse sen ruutu painamalla 1 tai 2. Kun linkitetyt säätimet ovat pois päältä, välilyönti keskeyttää videon tai jatkaa sitä. Paina M sen kulman kohdalla, jonka haluat mykistää, jotta kuulet vain toisen ääniraidan.",
+      "detail": "Paina ⌘Return keskeyttääksesi kaikki videot, jos niitä toistetaan. Paina sitä uudelleen, kun kaikki on keskeytetty aloittaaksesi ne yhdessä."
+    },
+    {
+      "title": "Lisää kaksi kulmaa ruudukkoon",
+      "description": "Avaa asetteluvalitsin uudelleen näppäimellä ⇧⌘L, paina 4 ja valitse kaksi kertaa kaksi ruudukko. Siirrä osoitin jokaiseen tyhjään ruutuun ja lisää yksi uusi leike kerrallaan painamalla ⇧⌘O.",
+      "image": {
+        "src": "/images/mac/four-videos.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Neljä videota kaksi kertaa kahdessa ruudukossa yhdessä Mac ikkunassa",
+        "caption": "Jokaisella ruudukon ruudulla on oma video ja säätimet."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Säilytä asetukset, joita käytät usein",
+    "featuresIntro": "Neljän kulman tarkastelu ja otosjono käyttävät saman työtilan eri osia.",
+    "features": [
+      {
+        "title": "Pidä jono yhdessä ruudussa",
+        "description": "Pidä viite vasemmalla. Avaa oikealla useita otoksia painamalla ⇧⌘O. Käytä ⌘← tai ⌘→ kyseisessä ruudussa vaihtaaksesi otosta viittauksen pysyessä paikallaan."
+      },
+      {
+        "title": "Tallenna työtila",
+        "description": "Napsauta työkalupalkin \" Suosikki \" -tähteä tallentaaksesi videot ja niiden asettelun. Suosikin tallentaminen on ilmaista. Sen palauttaminen \" Suosikit \" vaatii VIP."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Miksi kaksi videoni toistetaan peräkkäin?",
+        "answer": "He jakavat yhden ruudun soittolistan. Valitse kaksiruutuinen asettelu ja avaa molemmat tiedostot uudelleen ⌘O lla työtilasta. Voit myös avata yksittäisen tiedoston jokaisessa tyhjässä ruudussa."
+      },
+      {
+        "question": "Kuinka pääsen takaisin samaan toimintoon kahdesta kulmasta?",
+        "answer": "Jos videonauhoitukset alkoivat eri aikoina, valitse molemmista leikkeistä näkyvä tapahtuma ja aseta kuhunkin \" Synkronointipiste \" -kohta. Mac synkronointiopas näyttää vaiheet."
+      },
+      {
+        "question": "Kuinka näen kaikki Mac pikanäppäimet?",
+        "answer": "Paina ⌘/ avataksesi \" Pikanäppäimet \". Etsi tarvitsemasi toiminto, kuten äänenvoimakkuus, asettelu tai toista/tauko kaikki."
+      }
+    ],
+    "closingTitle": "Kokeile sitä kahdella Mac leikkeellä",
+    "closingDescription": "Aloita referenssistä ja yhdestä muusta kulmasta. Lisää ruutuja tarvittaessa."
+  },
+  "_translation": {
+    "sourceDigest": "a6123e515e68d7d31210754d3dbdc7688c05145048c3806b76e5aa26e8ade96f",
+    "method": "machine-assisted"
+  }
+}

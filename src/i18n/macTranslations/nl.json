@@ -1,0 +1,42 @@
+{
+  "title": "Speel meerdere video's af op uw Mac",
+  "intro": "Open video's gefilmd vanuit verschillende hoeken, verschillende opnames of videolessen in één venster. Bedien elke video afzonderlijk of speel ze allemaal samen.",
+  "requirements": "macOS 12 of hoger · Gratis te downloaden · Optionele in-appaankopen",
+  "heroAlt": "Vier video's in een Mac venster van twee bij twee, met de afspeelwerkbalk erboven.",
+  "setup": "Open je eerste twee video's",
+  "syncTitle": "Vergelijk hetzelfde moment in twee opnames",
+  "syncBody": "Pauzeer elke clip op het moment dat de golfclub de bal slaat. Stel een “Syncpunt” in voor elke video en speel het paar vervolgens samen af. De impact blijft gelijk, zelfs als de video-opnames op verschillende tijdstippen starten. “Syncpunt” vereist VIP.",
+  "syncGuide": "Volg de frame-voor-frame-gids",
+  "syncCaption": "Twee golfswings uitgelijnd bij impact in de Mac -speler.",
+  "keysTitle": "Bedien de geselecteerde video of het hele venster",
+  "keys": [
+    "Selecteer een deelvenster",
+    "Speel of pauzeer de geselecteerde video",
+    "Ga één frame achteruit of vooruit",
+    "Speel of pauzeer alle video's"
+  ],
+  "layoutTitle": "Kies de lay-out voor uw beeldmateriaal",
+  "layoutBody": "Begin met twee clips naast elkaar. Als u meer hoeken wilt bekijken, kiest u een van de 67 vooraf ingestelde lay-outs of maakt u uw eigen lay-out. Je kunt maximaal 36 video's in een venster afspelen. De afspeelprestaties zijn afhankelijk van uw Mac en de videobestanden.",
+  "mixedTitle": "Bewaar een referentie naast de video",
+  "mixedBody": "Laat een les spelen terwijl u door de noten bladert in het volgende venster. Video's, afbeeldingen, PDF 's en webpagina's kunnen een venster delen.",
+  "mixedAlt": "Er wordt een webpagina geopend naast twee video's die worden afgespeeld in Split Screen Player op Mac.",
+  "saveTitle": "Ga verder waar je was gebleven",
+  "saveBody": "Sla een lay-out, de bronnen en afspeelposities op als bladwijzer. Geef het een naam, zodat je dezelfde vergelijking later opnieuw kunt openen.",
+  "saveAlt": "In het bladwijzerpaneel worden de opgeslagen video-, web- en vergelijkingswerkruimten weergegeven.",
+  "hubTitle": "Gidsen voor Mac, iPhone, iPad en Android",
+  "faq": [
+    {
+      "question": "Werkt mijn iPhone of iPad VIP aankoop op Mac?",
+      "answer": "Ja. Log in bij de Mac App Store met hetzelfde Apple Account waarmee je VIP hebt gekocht. Open het lidmaatschapsscherm in de Mac app en kies Aankopen herstellen."
+    },
+    {
+      "question": "Kan ik mijn werkplek gratis opslaan?",
+      "answer": "Het opslaan van een bladwijzer is gratis. Voor het opnieuw openen van de opgeslagen werkruimte met één klik is VIP vereist."
+    },
+    {
+      "question": "Kan de Mac app het gesplitste scherm als één video exporteren?",
+      "answer": "De Mac editie ondersteunt live afspelen en vergelijking. Video-export op gesplitst scherm is beschikbaar op iPhone, iPad en Android."
+    }
+  ],
+  "spaceKey": "Spatiebalk"
+}

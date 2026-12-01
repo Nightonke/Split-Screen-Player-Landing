@@ -1,0 +1,91 @@
+{
+  "slug": "sync-videos-frame-by-frame-mac",
+  "platform": "mac",
+  "topic": "comparison",
+  "relatedFeature": "video-sync-comparison",
+  "relatedSlugs": [
+    "play-multiple-videos-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Video usporedba",
+  "title": "Kako sinkronizirati dva videa i usporediti ih kadar po kadar na Mac",
+  "seoTitle": "Sinkronizirajte dva videozapisa s različitim vremenima početka na Mac",
+  "metaDescription": "Poravnajte dvije Mac video snimke na istom vidljivom događaju, pregledajte vrijeme, zatim prođite kroz sinkronizirane kutove jedan po jedan kadar.",
+  "keywords": [
+    "sinkronizacija dva videa Mac",
+    "usporedite videozapise kadar po kadar",
+    "točke sinkronizacije"
+  ],
+  "summary": "Dvije snimke mogu prikazati isti zamah golfa čak i ako su kamere krenule u razmaku od nekoliko sekundi. Koristite trenutak kontakta s loptom kao referencu u svakom isječku, a zatim pregledajte okvire s obje strane.",
+  "answer": "Otvorite dva lokalna videozapisa jedan pored drugog, upotrijebite “Točka sinkronizacije” u svakom videozapisu da označite isti događaj i primijenite “Sinkronizirana reprodukcija”. U radnom prostoru, ⌥← i ⌥→ korak naprijed ili unatrag dok je grupa poravnata.",
+  "note": "“Točka sinkronizacije” zahtijeva VIP. Koristite dva lokalna isječka koje player sustava može reproducirati, kao što su H.264 MP4 ili MOV snimke.",
+  "steps": [
+    {
+      "title": "Pronađite događaj koji možete vidjeti u oba isječka",
+      "description": "Odaberite raspored u dva stupca pomoću ⇧⌘L i otvorite svoje dvije video snimke pomoću ⌘O. Potražite kratak, nepogrešiv događaj u oba prikaza. Za zamah pokušajte prvi okvir u kojem se lopta kreće."
+    },
+    {
+      "title": "Označite referentni okvir svake video snimke",
+      "description": "Pritisnite “Točka sinkronizacije” na gornjoj alatnoj traci da biste otvorili “Grupe sinkronizacije”. Ako kontrola nedostaje, otvorite More, odaberite “Prilagodite alatnu traku” i dodajte “Točka sinkronizacije”. Svaka video snimka ima svoj red i klizač.",
+      "detail": "Povucite prvi klizač blizu kontakta, zatim kliknite − 1 okvir ili + 1 okvir dok ne pronađete točnu sliku. Ponovite za drugu snimku. Njegovo vrijeme može biti različito čak i kada slika prikazuje isti događaj.",
+      "image": {
+        "src": "/images/mac/sync-points.webp",
+        "width": 1060,
+        "height": 680,
+        "alt": "Mac ploča “Grupe sinkronizacije” s zasebnim pregledom i točkom sinkronizacije za svaku snimku golfa",
+        "caption": "Postavite referencu za svaku video snimku na vlastitoj vremenskoj traci."
+      }
+    },
+    {
+      "title": "Pregledajte pristup i nastavak",
+      "description": "Kliknite \" Pregled poravnanja \" za reprodukciju isječaka oko njihovih točaka sinkronizacije. Gledajte kako palica za golf prilazi lopti. Ako je jedna strana već prošla udar kad je druga dosegne, zaustavite pregled i prilagodite taj red za okvir.",
+      "detail": "Kada se događaj poreda, uključite “Sinkronizirana reprodukcija” i kliknite “Primijeni” za povratak na radni prostor."
+    },
+    {
+      "title": "Pregledajte susjedne okvire",
+      "description": "Pauzirajte videozapise na radnji i odaberite jedno okno. Pritisnite Option –Strelica ulijevo ( ⌥← ) da biste se vratili za okvir ili Option –Strelica udesno ( ⌥→ ) za korak naprijed. Odabrani videozapis postavlja korak i njegov sinkronizirani partner slijedi na spremljenom odmaku.",
+      "detail": "Pročitajte sliku sa svake strane. Za zamah golfa, provjerite položaj golf palice neposredno prije kontakta i kretanje loptice na sljedećem kadru.",
+      "image": {
+        "src": "/images/mac/synced-swings.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Dvije snimke zamaha u golfu jedna pored druge u odgovarajućim fazama kretanja",
+        "caption": "Video zapisi zadržavaju svoje izvorne vremenske oznake dok njihove točke sinkronizacije usklađuju radnju."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Posjetite trenutak koji je bitan",
+    "featuresIntro": "Zadržite referencu koju možete identificirati u oba kuta. Sama vremenska oznaka rijetko je dovoljna za ponovno prepoznavanje radnje.",
+    "features": [
+      {
+        "title": "Odaberite drugu referencu za drugi pokret",
+        "description": "U “Grupe sinkronizacije” dodajte drugu grupu i postavite točke za drugačiji događaj, kao što je gornji dio zamaha unatrag. Promijenite grupe za povratak na prethodno poravnanje."
+      },
+      {
+        "title": "Pregledajte neovisne snimke",
+        "description": "Kada uspoređujete dvije različite izvedbe, uskladite događaj koji proučavate. Brži drugi zamah može prije doći do cilja čak i nakon što se oba udarca poklope."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Moraju li se dvije vremenske oznake podudarati?",
+        "answer": "Mogu se razlikovati. Ako se loptica kreće 2.4 sekunde u jednoj snimci i 5.1 sekundu u drugoj, koristite ta vremena. Grupa zadržava zaostatak 2.7 sekundi."
+      },
+      {
+        "question": "Zašto tipka sa strelicom preskače nekoliko sekundi?",
+        "answer": "Lijeva i desna strelica koriste vaš interval preskakanja. Držite tipku Option dok pritišćete strelicu za jedan okvir. Na ploči \" Grupe sinkronizacije \" upotrijebite njegove gumbe −1 okvir i +1 okvir."
+      },
+      {
+        "question": "Zašto je “Točka sinkronizacije” nedostupan za jednu od mojih datoteka?",
+        "answer": "Pričekajte da se oba videozapisa učitaju u odvojena okna. Za preciznu sinkronizaciju potrebna su dva videozapisa kojima upravlja player sustava. Datoteke koje trebaju alternativni dekoder i videozapisi ugrađeni u web stranicu izvan su ovog tijeka rada."
+      }
+    ],
+    "closingTitle": "Usporedite isti pokret iz dva kuta kamere",
+    "closingDescription": "Otvorite par lokalnih snimki i odaberite trenutak koji je vidljiv na objema."
+  },
+  "_translation": {
+    "sourceDigest": "9bf15578db101bc723f2eb19094b2089f616c2cb1524aaacac03617f6121872b",
+    "method": "machine-assisted"
+  }
+}

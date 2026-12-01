@@ -1,0 +1,96 @@
+{
+  "slug": "play-multiple-videos-mac",
+  "platform": "mac",
+  "topic": "playback",
+  "relatedFeature": "multi-video-player",
+  "relatedSlugs": [
+    "sync-videos-frame-by-frame-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Multi-videouppspelning",
+  "title": "Hur man spelar upp två eller flera videor samtidigt på Mac",
+  "seoTitle": "Hur man spelar flera videor sida vid sida på Mac",
+  "metaDescription": "Öppna två lokala videor sida vid sida på Mac, styr var och en från tangentbordet och växla till ett rutnät med fyra videor. Lär dig när ett urval blir en spellista.",
+  "keywords": [
+    "spela upp flera videor på Mac",
+    "titta på två videor sida vid sida",
+    "fyra videorutnät"
+  ],
+  "summary": "Placera två kameravinklar i ett Mac fönster. Du kan pausa referensbilden medan den andra fortsätter att spela, stänga av ett ljudspår eller starta och stoppa varje ruta samtidigt.",
+  "answer": "Tryck på ⇧⌘L för att välja en layout med två kolumner. Tryck på ⌘O, Command klicka på två videofiler och klicka sedan på Öppna. Var och en får sin egen ruta. Använd mellanslagstangenten för den valda videon och ⌘Return för alla videor.",
+  "steps": [
+    {
+      "title": "Välj två rutor sida vid sida",
+      "description": "Öppna Split Screen Player och tryck Shift-Command-L ( ⇧⌘L ). I layoutväljaren trycker du på 2 för att filtrera efter antal fönster. Välj den andra miniatyrbilden i den första raden, den med två lika stora kolumner.",
+      "image": {
+        "src": "/images/mac/layout-picker.webp",
+        "width": 1080,
+        "height": 545,
+        "alt": "Mac -layoutväljaren med ett arrangemang med två kolumner tillgängligt",
+        "caption": "Den vertikala avdelaren i miniatyrbilden ger varje video en egen kolumn."
+      }
+    },
+    {
+      "title": "Öppna båda filerna för arbetsytan",
+      "description": "Tryck på ⌘O. I macOS -filväljaren, håll ned Command medan du klickar på de två videofilerna och klicka sedan på Öppna. Med två klipp och två rutor visas en video på varje sida.",
+      "detail": "För att ersätta bara en vinkel, flytta pekaren över rutan, tryck på ⇧⌘O och välj en fil. Om du väljer flera videor med det här panelspecifika kommandot skapas en spellista för den panelen.",
+      "image": {
+        "src": "/images/mac/file-picker.webp",
+        "width": 1056,
+        "height": 672,
+        "alt": "Swing A.mov och Swing B.mov valda tillsammans i macOS -filväljaren",
+        "caption": "Öppna väljaren med ⌘O när du vill fylla flera rutor."
+      }
+    },
+    {
+      "title": "Kontrollera en vinkel eller båda",
+      "description": "Flytta pekaren över en video eller tryck på 1 eller 2 för att välja dess ruta. Med länkade kontroller avstängda pausar eller återupptar mellanslagstangenten den videon. Tryck på M över vinkeln du vill stänga av så att du bara hör det andra ljudspåret.",
+      "detail": "Tryck på ⌘Return för att pausa alla videor om några spelas upp. Tryck på den igen när alla är pausade för att starta dem tillsammans."
+    },
+    {
+      "title": "Lägg till ytterligare två vinklar i ett rutnät",
+      "description": "Öppna layoutväljaren igen med ⇧⌘L, tryck på 4 och välj rutnätet två och två. Flytta pekaren till varje tom ruta och använd ⇧⌘O för att lägga till ett nytt klipp åt gången.",
+      "image": {
+        "src": "/images/mac/four-videos.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Fyra videor arrangerade i ett två-och-två-rutnät i ett Mac fönster",
+        "caption": "Varje ruta i rutnätet har sin egen video och kontroller."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Behåll en inställning du använder ofta",
+    "featuresIntro": "En granskning i fyra vinklar och en kö av tagningar använder olika delar av samma arbetsyta.",
+    "features": [
+      {
+        "title": "Håll en kö i en ruta",
+        "description": "Håll en referens till vänster. Till höger öppnar du flera tag med ⇧⌘O. Använd ⌘← eller ⌘→ i det fönstret för att växla mellan tagningar medan referensen förblir på plats."
+      },
+      {
+        "title": "Spara arbetsytan",
+        "description": "Klicka på \" Favorit \"-stjärnan i verktygsfältet för att spara videorna och deras layout. Att spara en favorit är gratis. För att återställa den från \" Favoritlista \" krävs VIP."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Varför spelas mina två videor upp efter varandra?",
+        "answer": "De delar ena rutans spellista. Välj en layout med två paneler och öppna båda filerna igen med ⌘O från arbetsytan. Du kan också öppna en enskild fil i varje tom ruta."
+      },
+      {
+        "question": "Hur kommer jag tillbaka till samma åtgärd i två vinklar?",
+        "answer": "Om videoinspelningarna startade vid olika tidpunkter, välj en synlig händelse i båda klippen och ställ in en \" Synkpunkt \" i varje. Mac synkroniseringsguiden visar stegen."
+      },
+      {
+        "question": "Hur kan jag se alla Mac -tangentbordsgenvägar?",
+        "answer": "Tryck på ⌘/ för att öppna \" Kortkommandon \". Sök efter den åtgärd du behöver, som volym, layout eller spela upp/pausa allt."
+      }
+    ],
+    "closingTitle": "Prova med två klipp från din Mac",
+    "closingDescription": "Börja med en referens och en annan vinkel. Lägg till fler rutor när du behöver dem."
+  },
+  "_translation": {
+    "sourceDigest": "a6123e515e68d7d31210754d3dbdc7688c05145048c3806b76e5aa26e8ade96f",
+    "method": "machine-assisted"
+  }
+}

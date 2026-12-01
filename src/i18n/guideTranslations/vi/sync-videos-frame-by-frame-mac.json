@@ -1,0 +1,91 @@
+{
+  "slug": "sync-videos-frame-by-frame-mac",
+  "platform": "mac",
+  "topic": "comparison",
+  "relatedFeature": "video-sync-comparison",
+  "relatedSlugs": [
+    "play-multiple-videos-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · So sánh video",
+  "title": "Cách đồng bộ hai video và so sánh chúng từng khung hình trên Mac",
+  "seoTitle": "Đồng bộ hóa hai video với thời gian bắt đầu khác nhau trên Mac",
+  "metaDescription": "Căn chỉnh hai bản ghi video Mac tại cùng một sự kiện hiển thị, xem trước thời gian, sau đó duyệt qua các góc được đồng bộ hóa từng khung hình một.",
+  "keywords": [
+    "đồng bộ hai video Mac",
+    "so sánh video từng khung hình",
+    "điểm đồng bộ"
+  ],
+  "summary": "Hai bản ghi có thể hiển thị cùng một cú đánh gôn ngay cả khi các camera bắt đầu cách nhau vài giây. Sử dụng thời điểm tiếp xúc bóng làm tham chiếu trong mỗi clip, sau đó kiểm tra các khung ở hai bên.",
+  "answer": "Mở hai video cục bộ cạnh nhau, sử dụng “Điểm đồng bộ” trong mỗi video để đánh dấu cùng một sự kiện và áp dụng “Phát đồng bộ”. Trong không gian làm việc, ⌥← và ⌥→ lùi lại hoặc tiến tới khi nhóm được căn chỉnh.",
+  "note": "“Điểm đồng bộ” yêu cầu VIP. Sử dụng hai clip cục bộ mà trình phát hệ thống có thể phát, chẳng hạn như bản ghi H.264 MP4 hoặc MOV.",
+  "steps": [
+    {
+      "title": "Tìm một sự kiện bạn có thể thấy trong cả hai clip",
+      "description": "Chọn bố cục hai cột với ⇧⌘L và mở hai bản ghi video của bạn bằng ⌘O. Tìm kiếm một sự kiện ngắn, không thể nhầm lẫn trong cả hai chế độ xem. Đối với cú xoay người, hãy thử khung hình đầu tiên mà bóng di chuyển."
+    },
+    {
+      "title": "Đánh dấu khung tham chiếu của mỗi bản ghi video",
+      "description": "Nhấp vào “Điểm đồng bộ” trên thanh công cụ trên cùng để mở “Nhóm đồng bộ”. Nếu điều khiển bị thiếu, hãy mở Thêm, chọn “Tùy chỉnh Thanh công cụ” và thêm “Điểm đồng bộ”. Mỗi bản ghi video có hàng và thanh trượt riêng.",
+      "detail": "Kéo thanh trượt đầu tiên gần liên hệ, sau đó nhấp vào − 1 Khung hoặc + 1 Khung cho đến khi bạn tìm thấy hình ảnh chính xác. Lặp lại cho lần ghi thứ hai. Thời gian của nó có thể khác ngay cả khi hình ảnh hiển thị cùng một sự kiện.",
+      "image": {
+        "src": "/images/mac/sync-points.webp",
+        "width": 1060,
+        "height": 680,
+        "alt": "Bảng điều khiển “Nhóm đồng bộ” Mac với điểm xem trước và đồng bộ hóa riêng biệt cho mỗi bản ghi gôn",
+        "caption": "Đặt tham chiếu cho mỗi lần quay video trên dòng thời gian riêng."
+      }
+    },
+    {
+      "title": "Xem trước cách tiếp cận và thực hiện theo",
+      "description": "Nhấp vào “Xem trước căn chỉnh” để phát các clip xung quanh các điểm đồng bộ hóa của chúng. Xem câu lạc bộ golf tiếp cận quả bóng. Nếu một bên đã qua tác động khi bên kia chạm tới nó, hãy dừng xem trước và điều chỉnh hàng đó theo khung.",
+      "detail": "Khi sự kiện diễn ra, hãy bật “Phát đồng bộ” và nhấp vào “Áp dụng” để quay lại không gian làm việc."
+    },
+    {
+      "title": "Kiểm tra các khung lân cận",
+      "description": "Tạm dừng video khi hành động và chọn một khung. Nhấn Option –Mũi tên trái ( ⌥← ) để lùi một khung hoặc Option –Mũi tên phải ( ⌥→ ) để lùi về phía trước. Video đã chọn sẽ thiết lập bước và đối tác được đồng bộ hóa của nó sẽ tuân theo phần bù đã lưu.",
+      "detail": "Đọc hình ảnh ở mỗi bên. Đối với một cú đánh gôn, hãy kiểm tra vị trí của gậy gôn ngay trước khi tiếp xúc và chuyển động của quả bóng ở khung tiếp theo.",
+      "image": {
+        "src": "/images/mac/synced-swings.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Hai bản ghi cú đánh gôn cạnh nhau ở các giai đoạn chuyển động tương ứng",
+        "caption": "Các video giữ dấu thời gian ban đầu trong khi các điểm đồng bộ hóa của chúng căn chỉnh hành động."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Xem lại khoảnh khắc quan trọng",
+    "featuresIntro": "Giữ một tài liệu tham khảo bạn có thể xác định ở cả hai góc độ. Chỉ dấu thời gian hiếm khi đủ để nhận ra hành động đó một lần nữa.",
+    "features": [
+      {
+        "title": "Chọn tham chiếu thứ hai cho chuyển động khác",
+        "description": "Trong “Nhóm đồng bộ”, thêm một nhóm khác và đặt điểm cho một sự kiện khác, chẳng hạn như đỉnh của cú vung vợt sau. Chuyển nhóm để quay lại căn chỉnh trước đó."
+      },
+      {
+        "title": "Đánh giá độc lập",
+        "description": "Khi so sánh hai màn trình diễn khác nhau, hãy căn chỉnh sự kiện bạn đang nghiên cứu. Cú xoay thứ hai nhanh hơn có thể kết thúc sớm hơn ngay cả khi cả hai lần va chạm đều thẳng hàng."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Hai dấu thời gian có phải khớp nhau không?",
+        "answer": "Họ có thể khác nhau. Nếu quả bóng di chuyển với tốc độ 2.4 giây trong một lần ghi và 5.1 giây trong lần ghi kia, hãy sử dụng thời gian tương ứng đó. Nhóm giữ độ lệch 2.7 giây."
+      },
+      {
+        "question": "Tại sao phím mũi tên bỏ qua vài giây?",
+        "answer": "Mũi tên trái và phải sử dụng khoảng thời gian bỏ qua của bạn. Giữ phím Option trong khi nhấn mũi tên cho một khung hình. Trong bảng “Nhóm đồng bộ”, hãy sử dụng các nút Khung −1 và +1 Khung."
+      },
+      {
+        "question": "Tại sao “Điểm đồng bộ” không khả dụng cho một trong các tệp của tôi?",
+        "answer": "Đợi cả hai video tải vào các khung riêng biệt. Đồng bộ hóa chính xác cần có hai video do trình phát hệ thống xử lý. Các tệp cần bộ giải mã thay thế và video được nhúng trong trang web nằm ngoài quy trình làm việc này."
+      }
+    ],
+    "closingTitle": "So sánh chuyển động giống nhau từ hai góc camera",
+    "closingDescription": "Mở một cặp bản ghi cục bộ và chọn khoảnh khắc hiển thị trong cả hai."
+  },
+  "_translation": {
+    "sourceDigest": "9bf15578db101bc723f2eb19094b2089f616c2cb1524aaacac03617f6121872b",
+    "method": "machine-assisted"
+  }
+}

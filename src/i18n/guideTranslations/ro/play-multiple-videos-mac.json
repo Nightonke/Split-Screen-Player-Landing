@@ -1,0 +1,96 @@
+{
+  "slug": "play-multiple-videos-mac",
+  "platform": "mac",
+  "topic": "playback",
+  "relatedFeature": "multi-video-player",
+  "relatedSlugs": [
+    "sync-videos-frame-by-frame-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Redare multi-video",
+  "title": "Cum să redați două sau mai multe videoclipuri simultan pe Mac",
+  "seoTitle": "Cum să redați mai multe videoclipuri unul lângă altul pe Mac",
+  "metaDescription": "Deschide două videoclipuri locale una lângă alta pe Mac, controlează-le pe fiecare de la tastatură și comută la o grilă cu patru videoclipuri. Aflați când o selecție devine o listă de redare.",
+  "keywords": [
+    "redați mai multe videoclipuri pe Mac",
+    "vizionați două videoclipuri una lângă alta",
+    "grilă cu patru videoclipuri"
+  ],
+  "summary": "Pune două unghiuri de cameră într-o fereastră Mac. Puteți întrerupe fotografia de referință în timp ce cealaltă continuă redarea, puteți opri o coloană sonoră sau puteți începe și opri fiecare panou împreună.",
+  "answer": "Apăsați ⇧⌘L pentru a alege un aspect cu două coloane. Apăsați ⌘O, Command - faceți clic pe două fișiere video, apoi faceți clic pe Deschidere. Fiecare are propriul panou. Folosiți bara de spațiu pentru videoclipul selectat și ⌘Return pentru toate videoclipurile.",
+  "steps": [
+    {
+      "title": "Alegeți două panouri unul lângă altul",
+      "description": "Deschideți Split Screen Player și apăsați Shift-Command-L ( ⇧⌘L ). În selectorul de aspect, apăsați 2 pentru a filtra după numărul de panouri. Alegeți a doua miniatură din primul rând, cea cu două coloane egale.",
+      "image": {
+        "src": "/images/mac/layout-picker.webp",
+        "width": 1080,
+        "height": 545,
+        "alt": "Selectorul de aspect Mac cu un aranjament pe două coloane disponibil",
+        "caption": "Divizorul vertical din miniatură oferă fiecărui videoclip propria sa coloană."
+      }
+    },
+    {
+      "title": "Deschideți ambele fișiere pentru spațiul de lucru",
+      "description": "Apăsați ⌘O. În selectorul de fișiere macOS, țineți apăsat Command în timp ce faceți clic pe cele două fișiere video, apoi faceți clic pe Deschidere. Cu două clipuri și două panouri, un videoclip apare pe fiecare parte.",
+      "detail": "Pentru a înlocui doar un unghi, deplasați indicatorul peste panoul respectiv, apăsați ⇧⌘O și selectați un fișier. Selectarea mai multor videoclipuri prin această comandă specifică panoului creează o listă de redare pentru acel panou.",
+      "image": {
+        "src": "/images/mac/file-picker.webp",
+        "width": 1056,
+        "height": 672,
+        "alt": "Swing A.mov și Swing B.mov selectate împreună în selectorul de fișiere macOS",
+        "caption": "Deschideți selectorul cu ⌘O când doriți să umpleți mai multe panouri."
+      }
+    },
+    {
+      "title": "Controlați un unghi sau ambele",
+      "description": "Deplasați cursorul peste un videoclip sau apăsați 1 sau 2 pentru a selecta panoul acestuia. Cu comenzile conectate dezactivate, bara de spațiu întrerupe sau reia videoclipul respectiv. Apăsați M peste unghiul pe care doriți să îl dezactivați, astfel încât să auziți doar cealaltă coloană sonoră.",
+      "detail": "Apăsați ⌘Return pentru a întrerupe toate videoclipurile, dacă sunt redate. Apăsați-l din nou după ce toate sunt întrerupte pentru a le porni împreună."
+    },
+    {
+      "title": "Adăugați încă două unghiuri într-o grilă",
+      "description": "Deschideți din nou selectorul de aspect cu ⇧⌘L, apăsați 4 și alegeți grila două câte două. Mutați indicatorul în fiecare panou gol și utilizați ⇧⌘O pentru a adăuga câte un clip nou.",
+      "image": {
+        "src": "/images/mac/four-videos.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Patru videoclipuri aranjate într-o grilă două câte două într-o fereastră Mac",
+        "caption": "Fiecare panou din grilă are propriile sale videoclipuri și controale."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Păstrați o configurație pe care o utilizați des",
+    "featuresIntro": "O revizuire în patru unghiuri și o coadă de reprize folosesc părți diferite ale aceluiași spațiu de lucru.",
+    "features": [
+      {
+        "title": "Păstrați o coadă într-un singur panou",
+        "description": "Păstrați o referință în stânga. În dreapta, deschideți mai multe reprize cu ⇧⌘O. Folosiți ⌘← sau ⌘→ în acel panou pentru a comuta între preluari în timp ce referința rămâne pe loc."
+      },
+      {
+        "title": "Salvați spațiul de lucru",
+        "description": "Faceți clic pe steaua „Favorit” din bara de instrumente pentru a salva videoclipurile și aspectul acestora. Salvarea unui favorit este gratuită. Restaurarea din „Lista de favorite” necesită VIP."
+      }
+    ],
+    "faq": [
+      {
+        "question": "De ce se redă cele două videoclipuri ale mele unul după altul?",
+        "answer": "Ei partajează lista de redare a unui panou. Selectați un aspect cu două panouri și redeschideți ambele fișiere cu ⌘O din spațiul de lucru. De asemenea, puteți deschide un singur fișier în fiecare panou gol."
+      },
+      {
+        "question": "Cum revin la aceeași acțiune din două unghiuri?",
+        "answer": "Dacă înregistrările video au început la momente diferite, alegeți un eveniment vizibil în ambele clipuri și setați un „Punct de sincronizare” în fiecare. Ghidul de sincronizare Mac arată pașii."
+      },
+      {
+        "question": "Cum pot vedea toate comenzile rapide de la tastatură Mac?",
+        "answer": "Apăsați ⌘/ pentru a deschide „Comenzi rapide de la tastatură”. Căutați acțiunea de care aveți nevoie, cum ar fi volumul, aspectul sau redarea/pauză pe toate."
+      }
+    ],
+    "closingTitle": "Încercați-l cu două clipuri de pe Mac",
+    "closingDescription": "Începeți cu o referință și un alt unghi. Adăugați mai multe panouri când aveți nevoie de ele."
+  },
+  "_translation": {
+    "sourceDigest": "a6123e515e68d7d31210754d3dbdc7688c05145048c3806b76e5aa26e8ade96f",
+    "method": "machine-assisted"
+  }
+}

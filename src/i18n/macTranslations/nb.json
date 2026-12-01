@@ -1,0 +1,42 @@
+{
+  "title": "Spill av flere videoer på din Mac",
+  "intro": "Åpne videoer filmet fra forskjellige vinkler, forskjellige opptak eller videoleksjoner i ett vindu. Kontroller hver video separat eller spill dem alle sammen.",
+  "requirements": "macOS 12 eller nyere · Gratis nedlasting · Valgfrie kjøp i appen",
+  "heroAlt": "Fire videoer i et to-og-to Mac -vindu med avspillingsverktøylinjen over dem.",
+  "setup": "Åpne de to første videoene dine",
+  "syncTitle": "Sammenlign det samme øyeblikket i to opptak",
+  "syncBody": "Sett hvert klipp på pause i det øyeblikket golfkøllen slår ballen. Angi et \" Synkpunkt \" i hver video, og spill deretter paret sammen. Påvirkningen forblir på linje selv når videoopptakene starter på forskjellige tidspunkter. \" Synkpunkt \" krever VIP.",
+  "syncGuide": "Følg veiledningen bilde for ramme",
+  "syncCaption": "To golfsvinger på linje ved støt i Mac spilleren.",
+  "keysTitle": "Kontroller den valgte videoen eller hele vinduet",
+  "keys": [
+    "Velg en rute",
+    "Spill av eller sett den valgte videoen på pause",
+    "Gå tilbake eller frem én ramme",
+    "Spill av eller sett alle videoer på pause"
+  ],
+  "layoutTitle": "Velg layout for opptakene dine",
+  "layoutBody": "Start med to klips ved siden av hverandre. For å se flere vinkler, velg en av de 67 forhåndsinnstilte layoutene eller lag dine egne. Du kan spille av opptil 36 videoer i et vindu. Avspillingsytelsen avhenger av Mac og videofilene.",
+  "mixedTitle": "Hold en referanse ved siden av videoen",
+  "mixedBody": "La en leksjon spille mens du blar i notatene i den neste ruten. Videoer, bilder, PDF er og nettsider kan dele et vindu.",
+  "mixedAlt": "En nettside åpnes ved siden av to avspillingsvideoer i Split Screen Player på Mac.",
+  "saveTitle": "Fortsett der du slapp",
+  "saveBody": "Lagre et oppsett, dets kilder og avspillingsposisjoner som et bokmerke. Gi den et navn slik at du kan gjenåpne den samme sammenligningen senere.",
+  "saveAlt": "Bokmerkepanelet viser lagrede video-, web- og sammenligningsarbeidsområder.",
+  "hubTitle": "Veiledninger for Mac, iPhone, iPad og Android",
+  "faq": [
+    {
+      "question": "Fungerer VIP -kjøpet mitt på iPhone eller iPad på Mac?",
+      "answer": "Ja. Logg på Mac App Store med den samme Apple Account du brukte til å kjøpe VIP. Åpne medlemsskjermbildet i Mac -appen og velg Gjenopprett kjøp."
+    },
+    {
+      "question": "Kan jeg lagre arbeidsområdet mitt gratis?",
+      "answer": "Det er gratis å lagre et bokmerke. Å åpne det lagrede arbeidsområdet på nytt med ett klikk krever VIP."
+    },
+    {
+      "question": "Kan Mac appen eksportere den delte skjermen som én video?",
+      "answer": "Mac utgaven støtter direkteavspilling og sammenligning. Videoeksport på delt skjerm er tilgjengelig på iPhone, iPad og Android."
+    }
+  ],
+  "spaceKey": "Mellomromstasten"
+}

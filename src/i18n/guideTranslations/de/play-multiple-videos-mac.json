@@ -1,0 +1,96 @@
+{
+  "slug": "play-multiple-videos-mac",
+  "platform": "mac",
+  "topic": "playback",
+  "relatedFeature": "multi-video-player",
+  "relatedSlugs": [
+    "sync-videos-frame-by-frame-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Multi-Video-Wiedergabe",
+  "title": "So spielen Sie zwei oder mehr Videos gleichzeitig auf Mac ab",
+  "seoTitle": "So spielen Sie mehrere Videos nebeneinander auf Mac ab",
+  "metaDescription": "Öffnen Sie zwei lokale Videos nebeneinander auf Mac, steuern Sie jedes einzelne über die Tastatur und wechseln Sie zu einem Raster mit vier Videos. Erfahren Sie, wann aus einer Auswahl eine Playlist wird.",
+  "keywords": [
+    "Spielen Sie mehrere Videos auf Mac ab",
+    "Sehen Sie sich zwei Videos nebeneinander an",
+    "Vier-Video-Raster"
+  ],
+  "summary": "Platzieren Sie zwei Kamerawinkel in einem Mac Fenster. Sie können die Referenzaufnahme anhalten, während die andere weiter abgespielt wird, einen Soundtrack stummschalten oder alle Fenster gleichzeitig starten und stoppen.",
+  "answer": "Drücken Sie ⇧⌘L um ein zweispaltiges Layout auszuwählen. Drücken Sie ⌘O, klicken Sie Command auf zwei Videodateien und klicken Sie dann auf Öffnen. Jeder erhält seinen eigenen Bereich. Benutzen Sie die Leertaste für das ausgewählte Video und ⌘Return für alle Videos.",
+  "steps": [
+    {
+      "title": "Wählen Sie zwei Fenster nebeneinander",
+      "description": "Öffnen Sie Split Screen Player und drücken Sie Shift-Command-L ( ⇧⌘L ). Drücken Sie in der Layoutauswahl 2, um nach Fensteranzahl zu filtern. Wählen Sie das zweite Miniaturbild in der ersten Zeile aus, das mit zwei gleichen Spalten.",
+      "image": {
+        "src": "/images/mac/layout-picker.webp",
+        "width": 1080,
+        "height": 545,
+        "alt": "Der Mac -Layout-Picker mit zweispaltiger Anordnung verfügbar",
+        "caption": "Durch die vertikale Trennlinie im Miniaturbild erhält jedes Video eine eigene Spalte."
+      }
+    },
+    {
+      "title": "Öffnen Sie beide Dateien für den Arbeitsbereich",
+      "description": "Drücken Sie ⌘O. Halten Sie in der macOS Dateiauswahl Command gedrückt, während Sie auf die beiden Videodateien klicken, und klicken Sie dann auf „Öffnen“. Bei zwei Clips und zwei Fenstern erscheint auf jeder Seite ein Video.",
+      "detail": "Um nur einen Winkel zu ersetzen, bewegen Sie den Mauszeiger über diesen Bereich, drücken Sie ⇧⌘O und wählen Sie eine Datei aus. Durch die Auswahl mehrerer Videos über diesen bereichsspezifischen Befehl wird eine Wiedergabeliste für diesen Bereich erstellt.",
+      "image": {
+        "src": "/images/mac/file-picker.webp",
+        "width": 1056,
+        "height": 672,
+        "alt": "Swing A.mov und Swing B.mov gemeinsam in der macOS -Dateiauswahl ausgewählt",
+        "caption": "Öffnen Sie den Picker mit ⌘O wenn Sie mehrere Bereiche füllen möchten."
+      }
+    },
+    {
+      "title": "Steuern Sie einen Winkel oder beide",
+      "description": "Bewegen Sie den Mauszeiger über ein Video oder drücken Sie 1 oder 2, um dessen Bereich auszuwählen. Wenn die verknüpften Steuerelemente deaktiviert sind, wird das Video mit der Leertaste angehalten oder fortgesetzt. Drücken Sie M über dem Winkel, den Sie stummschalten möchten, damit Sie nur den anderen Soundtrack hören.",
+      "detail": "Drücken Sie ⌘Return, um alle Videos anzuhalten, falls welche abgespielt werden. Drücken Sie die Taste erneut, sobald alle pausiert sind, um sie gemeinsam zu starten."
+    },
+    {
+      "title": "Fügen Sie zwei weitere Winkel in einem Raster hinzu",
+      "description": "Öffnen Sie die Layoutauswahl erneut mit ⇧⌘L, drücken Sie 4 und wählen Sie das Zwei-mal-Zwei-Raster aus. Bewegen Sie den Zeiger in jeden leeren Bereich und verwenden Sie ⇧⌘O um jeweils einen neuen Clip hinzuzufügen.",
+      "image": {
+        "src": "/images/mac/four-videos.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Vier Videos, angeordnet in einem Zwei-mal-Zwei-Raster in einem Mac Fenster",
+        "caption": "Jeder Bereich im Raster verfügt über ein eigenes Video und eigene Steuerelemente."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Behalten Sie ein Setup bei, das Sie häufig verwenden",
+    "featuresIntro": "Eine Überprüfung aus vier Blickwinkeln und eine Warteschlange mit Takes nutzen verschiedene Teile desselben Arbeitsbereichs.",
+    "features": [
+      {
+        "title": "Behalten Sie eine Warteschlange in einem Bereich",
+        "description": "Behalten Sie eine Referenz auf der linken Seite bei. Öffnen Sie rechts mehrere Takes mit ⇧⌘O. Verwenden Sie ⌘← oder ⌘→ in diesem Bereich, um zwischen den Aufnahmen zu wechseln, während die Referenz an Ort und Stelle bleibt."
+      },
+      {
+        "title": "Speichern Sie den Arbeitsbereich",
+        "description": "Klicken Sie in der Symbolleiste auf den Stern „Favorit“, um die Videos und ihr Layout zu speichern. Das Speichern eines Favoriten ist kostenlos. Für die Wiederherstellung aus der „Favoritenliste“ ist VIP erforderlich."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Warum werden meine beiden Videos nacheinander abgespielt?",
+        "answer": "Sie teilen sich die Playlist eines Bereichs. Wählen Sie ein Layout mit zwei Fenstern und öffnen Sie beide Dateien erneut mit ⌘O im Arbeitsbereich. Sie können in jedem leeren Bereich auch eine einzelne Datei öffnen."
+      },
+      {
+        "question": "Wie komme ich aus zwei Blickwinkeln zur gleichen Aktion zurück?",
+        "answer": "Wenn die Videoaufnahmen zu unterschiedlichen Zeiten begonnen haben, wählen Sie in beiden Clips ein sichtbares Ereignis aus und legen Sie jeweils einen „Sync-Punkt“ fest. Die Mac Synchronisierungsanleitung zeigt die Schritte."
+      },
+      {
+        "question": "Wie kann ich alle Mac -Tastaturkürzel sehen?",
+        "answer": "Drücken Sie ⌘/ um „Tastaturkürzel“ zu öffnen. Suchen Sie nach der Aktion, die Sie benötigen, z. B. Lautstärke, Layout oder „Alles abspielen/anhalten“."
+      }
+    ],
+    "closingTitle": "Probieren Sie es mit zwei Clips von Ihrem Mac aus",
+    "closingDescription": "Beginnen Sie mit einer Referenz und einem anderen Blickwinkel. Fügen Sie bei Bedarf weitere Fenster hinzu."
+  },
+  "_translation": {
+    "sourceDigest": "a6123e515e68d7d31210754d3dbdc7688c05145048c3806b76e5aa26e8ade96f",
+    "method": "machine-assisted"
+  }
+}

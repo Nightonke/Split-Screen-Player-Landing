@@ -1,0 +1,96 @@
+{
+  "slug": "play-multiple-videos-mac",
+  "platform": "mac",
+  "topic": "playback",
+  "relatedFeature": "multi-video-player",
+  "relatedSlugs": [
+    "sync-videos-frame-by-frame-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Çoklu video oynatma",
+  "title": "Mac aynı anda iki veya daha fazla video nasıl oynatılır",
+  "seoTitle": "Mac Birden Fazla Video Yan Yana Nasıl Oynatılır",
+  "metaDescription": "Mac iki yerel videoyu yan yana açın, her birini klavyeden kontrol edin ve dört videolu ızgaraya geçin. Bir seçimin ne zaman çalma listesine dönüştüğünü öğrenin.",
+  "keywords": [
+    "Mac birden fazla video oynatma",
+    "iki videoyu yan yana izle",
+    "dört video ızgarası"
+  ],
+  "summary": "İki kamera açısını tek bir Mac penceresine yerleştirin. Diğeri oynatılmaya devam ederken referans çekimini duraklatabilir, bir müziği kapatabilir veya her bölmeyi birlikte başlatıp durdurabilirsiniz.",
+  "answer": "İki sütunlu bir düzen seçmek için ⇧⌘L tuşuna basın. ⌘O tuşuna basın, Command basıp iki video dosyasını tıklayın, ardından Aç'ı tıklayın. Her biri kendi bölmesini alır. Seçilen video için boşluk çubuğunu kullanın ve tüm videolar için ⌘Return kullanın.",
+  "steps": [
+    {
+      "title": "Yan yana iki bölme seçin",
+      "description": "Split Screen Player açın ve Shift-Command-L ( ⇧⌘L ) tuşlarına basın. Düzen seçicide bölme sayısına göre filtrelemek için 2 basın. İlk satırdaki iki eşit sütunlu ikinci küçük resmi seçin.",
+      "image": {
+        "src": "/images/mac/layout-picker.webp",
+        "width": 1080,
+        "height": 545,
+        "alt": "İki sütunlu düzenlemeye sahip Mac düzen seçicisi mevcuttur",
+        "caption": "Küçük resimdeki dikey ayırıcı, her videoya kendi sütununu verir."
+      }
+    },
+    {
+      "title": "Çalışma alanı için her iki dosyayı da açın",
+      "description": "⌘O tuşuna basın. macOS dosya seçicide iki video dosyasına tıklarken Command basılı tutun ve ardından Aç'a tıklayın. İki klip ve iki bölmeyle her iki tarafta bir video görünür.",
+      "detail": "Yalnızca bir açıyı değiştirmek için işaretçiyi o bölmenin üzerine getirin, ⇧⌘O tuşuna basın ve bir dosya seçin. Bu bölmeye özel komut aracılığıyla birkaç video seçmek, o bölme için bir oynatma listesi oluşturur.",
+      "image": {
+        "src": "/images/mac/file-picker.webp",
+        "width": 1056,
+        "height": 672,
+        "alt": "macOS dosya seçicide Swing A.mov ve Swing B.mov birlikte seçildi",
+        "caption": "Birkaç bölmeyi doldurmak istediğinizde seçiciyi ⌘O ile açın."
+      }
+    },
+    {
+      "title": "Bir açıyı veya her ikisini de kontrol edin",
+      "description": "İşaretçiyi bir videonun üzerine getirin veya bölmesini seçmek için 1 veya 2 tuşuna basın. Bağlantılı kontroller kapalıyken boşluk çubuğu videoyu duraklatır veya devam ettirir. Yalnızca diğer müziği duymak için, susturmak istediğiniz açının üzerinde M tuşuna basın.",
+      "detail": "Oynatılıyorsa tüm videoları duraklatmak için ⌘Return tuşuna basın. Hepsini bir arada başlatmak için duraklatıldığında tekrar basın."
+    },
+    {
+      "title": "Izgaraya iki açı daha ekleyin",
+      "description": "⇧⌘L ile düzen seçiciyi tekrar açın, 4 tuşuna basın ve ikiye iki ızgarayı seçin. İşaretçiyi her boş bölmeye taşıyın ve her seferinde yeni bir klip eklemek için ⇧⌘O kullanın.",
+      "image": {
+        "src": "/images/mac/four-videos.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Tek bir Mac penceresinde ikiye iki şeklinde düzenlenmiş dört video",
+        "caption": "Izgaradaki her bölmenin kendi videosu ve kontrolleri vardır."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Sık kullandığınız bir kurulumu koruyun",
+    "featuresIntro": "Dört açılı bir inceleme ve bir çekim sırası, aynı çalışma alanının farklı bölümlerini kullanır.",
+    "features": [
+      {
+        "title": "Sırayı tek bölmede tutun",
+        "description": "Sol tarafta bir referans bulundurun. Sağda ⇧⌘O ile birkaç çekim açın. Referans yerinde kalırken çekimler arasında geçiş yapmak için bu bölmede ⌘← veya ⌘→ tuşunu kullanın."
+      },
+      {
+        "title": "Çalışma alanını kaydedin",
+        "description": "Videoları ve düzenlerini kaydetmek için araç çubuğundaki “Favori” yıldızını tıklayın. Favoriyi kaydetmek ücretsizdir. “Sık Kullanılanlar Listesi” geri yüklemek VIP gerektirir."
+      }
+    ],
+    "faq": [
+      {
+        "question": "İki videom neden arka arkaya oynatılıyor?",
+        "answer": "Bir bölmenin çalma listesini paylaşırlar. İki bölmeli bir düzen seçin ve her iki dosyayı da çalışma alanından ⌘O ile yeniden açın. Ayrıca her boş bölmede tek bir dosya açabilirsiniz."
+      },
+      {
+        "question": "İki açıdan aynı eyleme nasıl geri dönebilirim?",
+        "answer": "Video kayıtları farklı zamanlarda başladıysa, her iki klipte de görünür bir olay seçin ve her birinde bir \" Senkron noktası \" ayarlayın. Mac senkronizasyon kılavuzu adımları gösterir."
+      },
+      {
+        "question": "Tüm Mac klavye kısayollarını nasıl görebilirim?",
+        "answer": "“Klavye Kısayolları”nı açmak için ⌘/ tuşuna basın. Ses seviyesi, düzen veya tümünü oynat/duraklat gibi ihtiyacınız olan eylemi arayın."
+      }
+    ],
+    "closingTitle": "Mac iki kliple deneyin",
+    "closingDescription": "Bir referans ve başka bir açıyla başlayın. İhtiyacınız olduğunda daha fazla bölme ekleyin."
+  },
+  "_translation": {
+    "sourceDigest": "a6123e515e68d7d31210754d3dbdc7688c05145048c3806b76e5aa26e8ade96f",
+    "method": "machine-assisted"
+  }
+}

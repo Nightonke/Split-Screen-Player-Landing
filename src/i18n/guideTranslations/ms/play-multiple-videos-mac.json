@@ -1,0 +1,96 @@
+{
+  "slug": "play-multiple-videos-mac",
+  "platform": "mac",
+  "topic": "playback",
+  "relatedFeature": "multi-video-player",
+  "relatedSlugs": [
+    "sync-videos-frame-by-frame-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Main balik berbilang video",
+  "title": "Cara memainkan dua atau lebih video serentak pada Mac",
+  "seoTitle": "Cara Memainkan Berbilang Video Bersebelahan pada Mac",
+  "metaDescription": "Buka dua video tempatan sebelah menyebelah pada Mac, kawal setiap satu daripada papan kekunci dan tukar kepada grid empat video. Ketahui apabila pilihan menjadi senarai main.",
+  "keywords": [
+    "mainkan berbilang video pada Mac",
+    "tonton dua video sebelah menyebelah",
+    "grid empat video"
+  ],
+  "summary": "Letakkan dua sudut kamera dalam satu tetingkap Mac. Anda boleh menjeda tangkapan rujukan sementara yang lain terus bermain, meredam satu runut bunyi atau memulakan dan menghentikan setiap anak tetingkap bersama-sama.",
+  "answer": "Tekan ⇧⌘L untuk memilih reka letak dua lajur. Tekan ⌘O, Command -klik dua fail video, kemudian klik Buka. Masing-masing mendapat anak tetingkap sendiri. Gunakan bar ruang untuk video yang dipilih dan ⌘Return untuk semua video.",
+  "steps": [
+    {
+      "title": "Pilih dua anak tetingkap bersebelahan",
+      "description": "Buka Split Screen Player dan tekan Shift-Command-L ( ⇧⌘L ). Dalam pemilih reka letak, tekan 2 untuk menapis mengikut kiraan anak tetingkap. Pilih lakaran kecil kedua dalam baris pertama, lajur dengan dua lajur yang sama.",
+      "image": {
+        "src": "/images/mac/layout-picker.webp",
+        "width": 1080,
+        "height": 545,
+        "alt": "Pemilih susun atur Mac dengan susunan dua lajur tersedia",
+        "caption": "Pembahagi menegak dalam lakaran kecil memberikan setiap video lajurnya sendiri."
+      }
+    },
+    {
+      "title": "Buka kedua-dua fail untuk ruang kerja",
+      "description": "Tekan ⌘O. Dalam pemilih fail macOS, tahan Command sambil mengklik dua fail video, kemudian klik Buka. Dengan dua klip dan dua anak tetingkap, satu video muncul pada setiap sisi.",
+      "detail": "Untuk menggantikan hanya satu sudut, gerakkan penuding ke atas anak tetingkap itu, tekan ⇧⌘O, dan pilih satu fail. Memilih beberapa video melalui arahan khusus anak tetingkap ini menjadikan senarai main untuk anak tetingkap itu.",
+      "image": {
+        "src": "/images/mac/file-picker.webp",
+        "width": 1056,
+        "height": 672,
+        "alt": "Swing A.mov dan Swing B.mov dipilih bersama dalam pemilih fail macOS",
+        "caption": "Buka pemilih dengan ⌘O apabila anda ingin mengisi beberapa anak tetingkap."
+      }
+    },
+    {
+      "title": "Kawal satu sudut atau kedua-duanya",
+      "description": "Gerakkan penuding ke atas video atau tekan 1 atau 2 untuk memilih anak tetingkapnya. Dengan kawalan terpaut dimatikan, bar ruang menjeda atau menyambung semula video itu. Tekan M pada sudut yang anda mahu redamkan supaya anda hanya mendengar runut bunyi yang lain.",
+      "detail": "Tekan ⌘Return untuk menjeda semua video jika ada yang sedang dimainkan. Tekan sekali lagi setelah semua dijeda untuk memulakannya bersama-sama."
+    },
+    {
+      "title": "Tambah dua lagi sudut dalam grid",
+      "description": "Buka pemilih reka letak sekali lagi dengan ⇧⌘L, tekan 4 dan pilih grid dua demi dua. Gerakkan penuding ke dalam setiap anak tetingkap kosong dan gunakan ⇧⌘O untuk menambah satu klip baharu pada satu masa.",
+      "image": {
+        "src": "/images/mac/four-videos.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Empat video disusun dalam grid dua demi dua dalam satu tetingkap Mac",
+        "caption": "Setiap anak tetingkap dalam grid mempunyai video dan kawalannya sendiri."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Simpan persediaan yang sering anda gunakan",
+    "featuresIntro": "Semakan empat sudut dan baris gilir mengambil menggunakan bahagian yang berbeza dari ruang kerja yang sama.",
+    "features": [
+      {
+        "title": "Simpan baris gilir dalam satu anak tetingkap",
+        "description": "Simpan rujukan di sebelah kiri. Di sebelah kanan, buka beberapa pengambilan dengan ⇧⌘O. Gunakan ⌘← atau ⌘→ dalam anak tetingkap itu untuk bertukar antara mengambil sementara rujukan kekal di tempatnya."
+      },
+      {
+        "title": "Simpan ruang kerja",
+        "description": "Klik bintang \" Kegemaran \" dalam bar alat untuk menyimpan video dan reka letaknya. Menyimpan kegemaran adalah percuma. Memulihkannya daripada \" Senarai Kegemaran \" memerlukan VIP."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Mengapa dua video saya dimainkan satu demi satu?",
+        "answer": "Mereka berkongsi satu senarai main anak tetingkap. Pilih reka letak dua anak tetingkap dan buka semula kedua-dua fail dengan ⌘O daripada ruang kerja. Anda juga boleh membuka satu fail dalam setiap anak tetingkap kosong."
+      },
+      {
+        "question": "Bagaimanakah saya boleh kembali kepada tindakan yang sama merentasi dua sudut?",
+        "answer": "Jika rakaman video bermula pada masa yang berbeza, pilih acara yang boleh dilihat dalam kedua-dua klip dan tetapkan \" Titik Penyegerakan \" dalam setiap klip. Panduan penyegerakan Mac menunjukkan langkah-langkahnya."
+      },
+      {
+        "question": "Bagaimanakah saya boleh melihat semua pintasan papan kekunci Mac?",
+        "answer": "Tekan ⌘/ untuk membuka “Pintasan Papan Kekunci”. Cari tindakan yang anda perlukan, seperti kelantangan, reka letak atau main/jeda semua."
+      }
+    ],
+    "closingTitle": "Cuba dengan dua klip daripada Mac anda",
+    "closingDescription": "Mulakan dengan rujukan dan satu sudut lain. Tambahkan lebih banyak anak tetingkap apabila anda memerlukannya."
+  },
+  "_translation": {
+    "sourceDigest": "a6123e515e68d7d31210754d3dbdc7688c05145048c3806b76e5aa26e8ade96f",
+    "method": "machine-assisted"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "play-multiple-videos-mac",
+  "platform": "mac",
+  "topic": "playback",
+  "relatedFeature": "multi-video-player",
+  "relatedSlugs": [
+    "sync-videos-frame-by-frame-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Több videó lejátszás",
+  "title": "Két vagy több videó lejátszása egyszerre Mac",
+  "seoTitle": "Több videó lejátszása egymás mellett Mac",
+  "metaDescription": "Nyisson meg két helyi videót egymás mellett Mac, vezérelje mindegyiket a billentyűzetről, és váltson négyvideós rácsra. Megtudhatja, mikor válik egy kiválasztott elem lejátszási listává.",
+  "keywords": [
+    "több videó lejátszása Mac",
+    "nézzen meg két videót egymás mellett",
+    "négy videós rács"
+  ],
+  "summary": "Helyezzen két kameraállást egy Mac ablakba. Megállíthatja a referenciafelvételt, amíg a másik lejátszása folytatódik, elnémíthatja az egyik hangsávot, vagy elindíthatja és leállíthatja az összes panelt együtt.",
+  "answer": "Nyomja meg ⇧⌘L a kétoszlopos elrendezés kiválasztásához. Nyomja meg ⌘O, Command - kattintson két videofájlra, majd kattintson a Megnyitás gombra. Mindegyik saját ablaktáblát kap. Használja a szóköz billentyűt a kiválasztott videóhoz, és ⌘Return az összes videóhoz.",
+  "steps": [
+    {
+      "title": "Válasszon két ablaktáblát egymás mellett",
+      "description": "Nyissa meg Split Screen Player, és nyomja meg Shift-Command-L ( ⇧⌘L ) billentyűket. Az elrendezésválasztóban nyomja meg 2 az ablaktáblák száma szerinti szűréshez. Válassza ki az első sor második bélyegképét, azt, amelyik két egyenlő oszloppal rendelkezik.",
+      "image": {
+        "src": "/images/mac/layout-picker.webp",
+        "width": 1080,
+        "height": 545,
+        "alt": "A Mac elrendezésválasztó két oszlopos elrendezéssel elérhető",
+        "caption": "A miniatűr függőleges elválasztója minden videónak külön oszlopot ad."
+      }
+    },
+    {
+      "title": "Nyissa meg mindkét fájlt a munkaterülethez",
+      "description": "Nyomja meg ⌘O. A macOS fájlválasztóban tartsa lenyomva Command, miközben a két videofájlra kattint, majd kattintson a Megnyitás gombra. Két klip és két ablaktábla esetén mindkét oldalon egy-egy videó jelenik meg.",
+      "detail": "Ha csak egy szöget szeretne lecserélni, vigye a mutatót az adott ablaktáblára, nyomja meg ⇧⌘O, és válasszon ki egy fájlt. Ha több videót választ ki ezzel a panelspecifikus paranccsal, az adott panelhez lejátszási lista jön létre.",
+      "image": {
+        "src": "/images/mac/file-picker.webp",
+        "width": 1056,
+        "height": 672,
+        "alt": "Swing A.mov és Swing B.mov együtt vannak kiválasztva a macOS fájlválasztóban",
+        "caption": "Nyissa meg a kiválasztót ⌘O gombbal, ha több ablaktáblát szeretne kitölteni."
+      }
+    },
+    {
+      "title": "Irányítsd az egyik szöget vagy mindkettőt",
+      "description": "Vigye a mutatót egy videó fölé, vagy nyomja meg 1 vagy 2 gombot a panel kiválasztásához. A kapcsolt vezérlők kikapcsolásával a szóköz billentyű szünetelteti vagy folytatja a videót. Nyomja meg M a némítani kívánt szög felett, hogy csak a másik hangsávot hallja.",
+      "detail": "Nyomja meg ⌘Return az összes videó lejátszásának szüneteltetéséhez. Nyomja meg újra, ha az összes szüneteltette, hogy együtt indítsa el őket."
+    },
+    {
+      "title": "Adjon hozzá két további szöget egy rácshoz",
+      "description": "Nyissa meg újra az elrendezésválasztót ⇧⌘L gombbal, nyomja meg 4, és válassza ki a kettős rácsot. Vigye a mutatót az egyes üres ablaktáblákba, és használja ⇧⌘O egy-egy új klip hozzáadásához.",
+      "image": {
+        "src": "/images/mac/four-videos.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Négy videó két-két rácsban elrendezve egy Mac ablakban",
+        "caption": "A rács minden egyes panelje saját videóval és vezérlőkkel rendelkezik."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Tartsa meg a gyakran használt beállítást",
+    "featuresIntro": "A négyszögű áttekintés és a felvételek sora ugyanazon munkaterület különböző részeit használja.",
+    "features": [
+      {
+        "title": "Tartson egy sort az egyik ablaktáblában",
+        "description": "Tartson hivatkozást a bal oldalon. A jobb oldalon nyisson meg néhány felvételt ⇧⌘O gombbal. Használja ⌘← vagy ⌘→ az adott ablaktáblában a felvételek közötti váltáshoz, amíg a referencia a helyén marad."
+      },
+      {
+        "title": "Mentse el a munkaterületet",
+        "description": "Kattintson a „Kedvenc” csillagra az eszköztáron a videók és elrendezésük mentéséhez. A kedvenc mentése ingyenes. A „Kedvencek listája” való visszaállításához VIP van szükség."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Miért megy a két videóm egymás után?",
+        "answer": "Egy panel lejátszási listáján osztoznak. Válasszon ki egy kétablakos elrendezést, és nyissa meg újra mindkét fájlt ⌘O gombbal a munkaterületről. Minden üres ablaktáblában egyetlen fájlt is megnyithat."
+      },
+      {
+        "question": "Hogyan térhetek vissza ugyanahhoz a művelethez két szögből?",
+        "answer": "Ha a videofelvételek különböző időpontokban kezdődtek, válasszon ki egy látható eseményt mindkét klipben, és állítson be mindegyikben egy „Szinkronpont”. A Mac szinkronizálási útmutatója bemutatja a lépéseket."
+      },
+      {
+        "question": "Hogyan láthatom a Mac összes billentyűparancsát?",
+        "answer": "Nyomja meg ⌘/ gombot a „Billentyűparancsok” megnyitásához. Keresse meg a szükséges műveletet, például a hangerőt, az elrendezést vagy az összes lejátszását/szüneteltetését."
+      }
+    ],
+    "closingTitle": "Próbáld ki két klippel Mac gépedről",
+    "closingDescription": "Kezdje egy referencia és egy másik szöggel. Adjon hozzá további ablaktáblákat, amikor szüksége van rájuk."
+  },
+  "_translation": {
+    "sourceDigest": "a6123e515e68d7d31210754d3dbdc7688c05145048c3806b76e5aa26e8ade96f",
+    "method": "machine-assisted"
+  }
+}

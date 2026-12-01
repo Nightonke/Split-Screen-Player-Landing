@@ -1,0 +1,91 @@
+{
+  "slug": "sync-videos-frame-by-frame-mac",
+  "platform": "mac",
+  "topic": "comparison",
+  "relatedFeature": "video-sync-comparison",
+  "relatedSlugs": [
+    "play-multiple-videos-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Video karşılaştırması",
+  "title": "Mac iki videoyu senkronize etme ve bunları kare kare karşılaştırma",
+  "seoTitle": "Mac Farklı Başlangıç ​​Zamanlarına Sahip İki Videoyu Senkronize Etme",
+  "metaDescription": "İki Mac video kaydını aynı görünür olayda hizalayın, zamanlamanın ön izlemesini yapın, ardından senkronize edilmiş açılar arasında her seferinde bir kare adım atın.",
+  "keywords": [
+    "iki videoyu senkronize et Mac",
+    "videoları kare kare karşılaştır",
+    "senkronizasyon noktaları"
+  ],
+  "summary": "Kameralar birkaç saniye arayla başlasa bile iki kayıt aynı golf vuruşunu gösterebilir. Her klipte topun temas anını referans olarak kullanın, ardından her iki taraftaki çerçeveleri inceleyin.",
+  "answer": "İki yerel videoyu yan yana açın, her videoda aynı olayı işaretlemek için “Senkron noktası”nı kullanın ve “Senkronize oynatma”yı uygulayın. Çalışma alanında, ⌥← ve ⌥→ grup hizalanmış halde ileri veya geri adım atar.",
+  "note": "“Senkron noktası” VIP gerektirir. H.264 MP4 veya MOV kayıtları gibi, sistem oynatıcısının oynatabileceği iki yerel klip kullanın.",
+  "steps": [
+    {
+      "title": "Her iki klipte de görebileceğiniz bir etkinlik bulun",
+      "description": "⇧⌘L ile iki sütunlu bir düzen seçin ve iki video kaydınızı ⌘O ile açın. Her iki görünümde de kısa ve belirgin bir olay arayın. Salınmak için topun hareket ettiği ilk kareyi deneyin."
+    },
+    {
+      "title": "Her video kaydının referans çerçevesini işaretleyin",
+      "description": "“Senkronizasyon grupları”i açmak için üst araç çubuğundaki “Senkron noktası”na tıklayın. Denetim eksikse Diğer'i açın, \" Araç Çubuğunu Özelleştir \" seçeneğini seçin ve \" Senkron noktası \" ekleyin. Her video kaydının kendi satırı ve kaydırıcısı vardır.",
+      "detail": "İlk kaydırıcıyı temasın yakınına sürükleyin, ardından tam görüntüyü bulana kadar − 1 Çerçeve veya + 1 Çerçeve'ye tıklayın. İkinci kayıt için tekrarlayın. Resim aynı olayı gösterse bile zamanı farklı olabilir.",
+      "image": {
+        "src": "/images/mac/sync-points.webp",
+        "width": 1060,
+        "height": 680,
+        "alt": "Her golf kaydı için ayrı bir önizleme ve senkronizasyon noktasına sahip Mac “Senkronizasyon grupları” paneli",
+        "caption": "Her video kaydının referansını kendi zaman çizelgesinde ayarlayın."
+      }
+    },
+    {
+      "title": "Yaklaşımı ve takibi önizleyin",
+      "description": "Klipleri senkronizasyon noktaları etrafında oynatmak için “Hizalamayı önizle”ye tıklayın. Golf sopasının topa yaklaşmasını izleyin. Bir taraf darbeyi çoktan geçmişse, diğeri ona ulaştığında önizlemeyi durdurun ve o satırı bir kare ayarlayın.",
+      "detail": "Olay sıralandığında, “Senkronize oynatma”yı açın ve çalışma alanına dönmek için “Uygula”ya tıklayın."
+    },
+    {
+      "title": "Komşu çerçeveleri inceleyin",
+      "description": "Aksiyon sırasında videoları duraklatın ve bir bölme seçin. Bir kareyi geri almak için Option –Sol Ok ( ⌥← ) tuşuna basın veya ileri gitmek için Option –Sağ Ok ( ⌥→ ) tuşuna basın. Seçilen video adımı belirler ve senkronize edilmiş ortağı kaydedilen ofset seviyesinde takip eder.",
+      "detail": "Her iki taraftaki resmi okuyun. Golf vuruşu için, temastan hemen önce golf sopasının konumunu ve bir sonraki karede topun hareketini kontrol edin.",
+      "image": {
+        "src": "/images/mac/synced-swings.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Hareketin ilgili aşamalarında yan yana iki golf vuruşu kaydı",
+        "caption": "Senkronizasyon noktaları eylemi hizalarken videolar orijinal zaman damgalarını korur."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Önemli olan anı tekrar ziyaret edin",
+    "featuresIntro": "Her iki açıdan da tanımlayabileceğiniz bir referans tutun. Tek başına bir zaman damgası, eylemi yeniden tanımak için nadiren yeterlidir.",
+    "features": [
+      {
+        "title": "Başka bir hareket için ikinci bir referans seçin",
+        "description": "\" Senkronizasyon grupları \" bölümünde başka bir grup ekleyin ve farklı bir etkinlik için (geri dönüşün tepesi gibi) noktalar ayarlayın. Önceki hizalamaya dönmek için grupları değiştirin."
+      },
+      {
+        "title": "Bağımsız çekimleri inceleyin",
+        "description": "İki farklı performansı karşılaştırırken, incelediğiniz olayı hizalayın. Daha hızlı bir ikinci salınım, her iki çarpışma aynı hizaya geldikten sonra bile bitiş noktasına daha erken ulaşabilir."
+      }
+    ],
+    "faq": [
+      {
+        "question": "İki zaman damgasının eşleşmesi gerekiyor mu?",
+        "answer": "Farklı olabilirler. Top bir kayıtta 2.4 saniyede, diğerinde ise 5.1 saniyede hareket ediyorsa ilgili süreleri kullanın. Grup 2.7 saniyelik farkı koruyor."
+      },
+      {
+        "question": "Ok tuşu neden birkaç saniye atlıyor?",
+        "answer": "Sol ve Sağ Ok, atlama aralığınızı kullanır. Tek bir kare için oka basarken Option tuşunu basılı tutun. “Senkronizasyon grupları” panelinde −1 Kare ve +1 Kare düğmelerini kullanın."
+      },
+      {
+        "question": "Dosyalarımdan biri için \" Senkron noktası \" neden kullanılamıyor?",
+        "answer": "Her iki videonun da ayrı bölmelere yüklenmesini bekleyin. Hassas senkronizasyon, sistem oynatıcısı tarafından işlenen iki videoya ihtiyaç duyar. Alternatif kod çözücüye ihtiyaç duyan dosyalar ve bir web sayfasına katıştırılmış videolar bu iş akışının dışındadır."
+      }
+    ],
+    "closingTitle": "Aynı hareketi iki kamera açısından karşılaştırın",
+    "closingDescription": "Bir çift yerel kayıt açın ve her ikisinde de görünen bir anı seçin."
+  },
+  "_translation": {
+    "sourceDigest": "9bf15578db101bc723f2eb19094b2089f616c2cb1524aaacac03617f6121872b",
+    "method": "machine-assisted"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "play-multiple-videos-mac",
+  "platform": "mac",
+  "topic": "playback",
+  "relatedFeature": "multi-video-player",
+  "relatedSlugs": [
+    "sync-videos-frame-by-frame-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Riproduzione multi-video",
+  "title": "Come riprodurre due o più video contemporaneamente su Mac",
+  "seoTitle": "Come riprodurre più video affiancati su Mac",
+  "metaDescription": "Apri due video locali affiancati su Mac, controllali ciascuno dalla tastiera e passa a una griglia di quattro video. Scopri quando una selezione diventa una playlist.",
+  "keywords": [
+    "riprodurre più video su Mac",
+    "guarda due video uno accanto all'altro",
+    "griglia di quattro video"
+  ],
+  "summary": "Metti due angolazioni della telecamera in una finestra Mac. Puoi mettere in pausa la ripresa di riferimento mentre l'altra continua a essere riprodotta, disattivare una colonna sonora o avviare e interrompere contemporaneamente tutti i riquadri.",
+  "answer": "Premi ⇧⌘L per scegliere un layout a due colonne. Premi ⌘O, Command -fai clic su due file video, quindi fai clic su Apri. Ognuno ha il proprio riquadro. Utilizza la barra spaziatrice per il video selezionato e ⌘Return per tutti i video.",
+  "steps": [
+    {
+      "title": "Scegli due riquadri affiancati",
+      "description": "Apri Split Screen Player e premi Shift-Command-L ( ⇧⌘L ). Nel selettore layout, premere 2 per filtrare in base al numero di riquadri. Scegli la seconda miniatura nella prima riga, quella con due colonne uguali.",
+      "image": {
+        "src": "/images/mac/layout-picker.webp",
+        "width": 1080,
+        "height": 545,
+        "alt": "Il selettore di layout Mac con disposizione a due colonne disponibile",
+        "caption": "Il divisore verticale nella miniatura assegna a ogni video una propria colonna."
+      }
+    },
+    {
+      "title": "Apri entrambi i file per l'area di lavoro",
+      "description": "Premi ⌘O. Nel selettore file macOS, tieni premuto Command mentre fai clic sui due file video, quindi fai clic su Apri. Con due clip e due riquadri, viene visualizzato un video su ciascun lato.",
+      "detail": "Per sostituire solo un angolo, sposta il puntatore su quel riquadro, premi ⇧⌘O e seleziona un file. La selezione di diversi video tramite questo comando specifico del riquadro crea una playlist per quel riquadro.",
+      "image": {
+        "src": "/images/mac/file-picker.webp",
+        "width": 1056,
+        "height": 672,
+        "alt": "Swing A.mov e Swing B.mov selezionati insieme nel selettore file macOS",
+        "caption": "Apri il selettore con ⌘O quando desideri riempire più riquadri."
+      }
+    },
+    {
+      "title": "Controlla un angolo o entrambi",
+      "description": "Spostare il puntatore su un video o premere 1 o 2 per selezionarne il riquadro. Con i controlli collegati disattivati, la barra spaziatrice mette in pausa o riprende il video. Premi M sopra l'angolo che desideri disattivare in modo da ascoltare solo l'altra colonna sonora.",
+      "detail": "Premi ⌘Return per mettere in pausa tutti i video, se presenti, in riproduzione. Premilo di nuovo una volta che tutti sono in pausa per avviarli insieme."
+    },
+    {
+      "title": "Aggiungi altri due angoli in una griglia",
+      "description": "Apri nuovamente il selettore di layout con ⇧⌘L, premi 4 e scegli la griglia due per due. Sposta il puntatore in ogni riquadro vuoto e usa ⇧⌘O per aggiungere una nuova clip alla volta.",
+      "image": {
+        "src": "/images/mac/four-videos.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Quattro video disposti in una griglia due per due in una finestra Mac",
+        "caption": "Ogni riquadro nella griglia ha il proprio video e controlli."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Mantieni una configurazione che usi spesso",
+    "featuresIntro": "Una revisione da quattro angolazioni e una coda di riprese utilizzano parti diverse dello stesso spazio di lavoro.",
+    "features": [
+      {
+        "title": "Mantieni una coda in un riquadro",
+        "description": "Mantieni un riferimento a sinistra. A destra, apri diverse riprese con ⇧⌘O. Usa ⌘← o ⌘→ in quel riquadro per passare da una ripresa all'altra mentre il riferimento rimane al suo posto."
+      },
+      {
+        "title": "Salva lo spazio di lavoro",
+        "description": "Fai clic sulla stella \" Preferito \" nella barra degli strumenti per salvare i video e il loro layout. Salvare un preferito è gratuito. Il ripristino dall'“Lista preferiti” richiede VIP."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Perché i miei due video vengono riprodotti uno dopo l'altro?",
+        "answer": "Condividono la playlist di un riquadro. Seleziona un layout a due riquadri e riapri entrambi i file con ⌘O dall'area di lavoro. Puoi anche aprire un singolo file in ciascun riquadro vuoto."
+      },
+      {
+        "question": "Come posso tornare alla stessa azione su due angoli?",
+        "answer": "Se le registrazioni video sono iniziate in momenti diversi, scegli un evento visibile in entrambe le clip e imposta un \" Punto di sincronizzazione \" in ciascuna. La guida alla sincronizzazione Mac mostra i passaggi."
+      },
+      {
+        "question": "Come posso vedere tutte le scorciatoie da tastiera Mac?",
+        "answer": "Premi ⌘/ per aprire “Scorciatoie da tastiera”. Cerca l'azione che ti serve, ad esempio volume, layout o riproduci/metti in pausa tutto."
+      }
+    ],
+    "closingTitle": "Provalo con due clip dal tuo Mac",
+    "closingDescription": "Inizia con un riferimento e un altro angolo. Aggiungi più riquadri quando ne hai bisogno."
+  },
+  "_translation": {
+    "sourceDigest": "a6123e515e68d7d31210754d3dbdc7688c05145048c3806b76e5aa26e8ade96f",
+    "method": "machine-assisted"
+  }
+}

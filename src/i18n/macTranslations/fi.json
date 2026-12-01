@@ -1,0 +1,42 @@
+{
+  "title": "Toista useita videoita Mac",
+  "intro": "Avaa videot, jotka on kuvattu eri näkökulmista, eri otoksia tai videotunteja yhdessä ikkunassa. Ohjaa jokaista videota erikseen tai toista ne kaikki yhdessä.",
+  "requirements": "macOS 12 tai uudempi · Maksuton lataus · Valinnaisia ostoja apissa",
+  "heroAlt": "Neljä videota kaksi kerrallaan Mac ikkunassa, joiden yläpuolella on toistotyökalupalkki.",
+  "setup": "Avaa kaksi ensimmäistä videotasi",
+  "syncTitle": "Vertaa samaa hetkeä kahdessa tallenteessa",
+  "syncBody": "Keskeytä jokainen leike sillä hetkellä, kun golfmaila osuu palloon. Aseta \" Synkronointipiste \" jokaiseen videoon ja toista sitten pari yhdessä. Vaikutus pysyy tasaisena, vaikka videonauhoitukset alkavat eri aikoina. \" Synkronointipiste \" vaatii VIP :n.",
+  "syncGuide": "Noudata kehys ruudulta -opasta",
+  "syncCaption": "Kaksi golfkeinua kohdakkain törmäyksessä Mac soittimessa.",
+  "keysTitle": "Hallitse valittua videota tai koko ikkunaa",
+  "keys": [
+    "Valitse ruutu",
+    "Toista tai keskeytä valittu video",
+    "Astu yhden kehyksen verran taaksepäin tai eteenpäin",
+    "Toista tai keskeytä kaikki videot"
+  ],
+  "layoutTitle": "Valitse kuvamateriaalisi asettelu",
+  "layoutBody": "Aloita kahdella klipsillä vierekkäin. Jos haluat katsoa enemmän kuvakulmia, valitse yksi 67 esiasetetusta asettelusta tai luo oma. Voit toistaa jopa 36 videota ikkunassa. Toiston suorituskyky riippuu Mac ja videotiedostoista.",
+  "mixedTitle": "Pidä viite videon vieressä",
+  "mixedBody": "Jätä oppitunti toistamaan, kun vierität sen muistiinpanoja seuraavassa ruudussa. Videot, kuvat, PDF tiedostot ja verkkosivut voivat jakaa ikkunan.",
+  "mixedAlt": "Verkkosivu avautuu kahden toistettavan videon viereen Mac Split Screen Player.",
+  "saveTitle": "Jatka siitä mihin jäit",
+  "saveBody": "Tallenna asettelu, sen lähteet ja toistopaikat kirjanmerkiksi. Anna sille nimi, jotta voit avata saman vertailun uudelleen myöhemmin.",
+  "saveAlt": "Kirjanmerkkipaneelissa luetellaan tallennetut video-, verkko- ja vertailutyötilat.",
+  "hubTitle": "Oppaita Mac, iPhone, iPad ja Android",
+  "faq": [
+    {
+      "question": "Toimiiko iPhone tai iPad VIP ostokseni Mac?",
+      "answer": "Kyllä. Kirjaudu sisään Mac App Store samalla Apple Account, jolla ostit VIP. Avaa jäsenyysnäyttö Mac -sovelluksessa ja valitse Palauta ostokset."
+    },
+    {
+      "question": "Voinko tallentaa työtilani ilmaiseksi?",
+      "answer": "Kirjanmerkin tallentaminen on ilmaista. Tallennetun työtilan avaaminen uudelleen yhdellä napsautuksella vaatii VIP."
+    },
+    {
+      "question": "Voiko Mac sovellus viedä jaetun näytön yhdeksi videoksi?",
+      "answer": "Mac versio tukee suoraa toistoa ja vertailua. Jaetun näytön videovienti on saatavilla iPhone, iPad ja Android."
+    }
+  ],
+  "spaceKey": "Välilyönti"
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "play-multiple-videos-mac",
+  "platform": "mac",
+  "topic": "playback",
+  "relatedFeature": "multi-video-player",
+  "relatedSlugs": [
+    "sync-videos-frame-by-frame-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Multi-video afspilning",
+  "title": "Sådan afspiller du to eller flere videoer på én gang på Mac",
+  "seoTitle": "Sådan afspiller du flere videoer side om side på Mac",
+  "metaDescription": "Åbn to lokale videoer side om side på Mac, styr hver enkelt fra tastaturet, og skift til et gitter med fire videoer. Lær, hvornår et udvalg bliver til en afspilningsliste.",
+  "keywords": [
+    "afspil flere videoer på Mac",
+    "se to videoer side om side",
+    "fire-video gitter"
+  ],
+  "summary": "Sæt to kameravinkler i ét Mac vindue. Du kan sætte referencebilledet på pause, mens det andet fortsætter med at spille, slå et lydspor fra eller starte og stoppe hver rude samtidigt.",
+  "answer": "Tryk på ⇧⌘L for at vælge et layout med to kolonner. Tryk på ⌘O, Command - klik på to videofiler, og klik derefter på Åbn. Hver får sin egen rude. Brug mellemrumstasten for den valgte video og ⌘Return for alle videoer.",
+  "steps": [
+    {
+      "title": "Vælg to ruder side om side",
+      "description": "Åbn Split Screen Player og tryk Shift-Command-L ( ⇧⌘L ). I layoutvælgeren skal du trykke på 2 for at filtrere efter rudeantal. Vælg det andet miniaturebillede i den første række, det med to lige store kolonner.",
+      "image": {
+        "src": "/images/mac/layout-picker.webp",
+        "width": 1080,
+        "height": 545,
+        "alt": "Mac layoutvælgeren med et arrangement med to kolonner tilgængelig",
+        "caption": "Den lodrette skillelinje i miniaturebilledet giver hver video sin egen kolonne."
+      }
+    },
+    {
+      "title": "Åbn begge filer for arbejdsområdet",
+      "description": "Tryk på ⌘O. I macOS -filvælgeren skal du holde Command nede, mens du klikker på de to videofiler, og klik derefter på Åbn. Med to klip og to ruder vises en video på hver side.",
+      "detail": "For kun at erstatte én vinkel skal du flytte markøren over den rude, trykke på ⇧⌘O og vælge en fil. Valg af flere videoer gennem denne rudespecifikke kommando laver en afspilningsliste for den rude.",
+      "image": {
+        "src": "/images/mac/file-picker.webp",
+        "width": 1056,
+        "height": 672,
+        "alt": "Swing A.mov og Swing B.mov er valgt sammen i macOS -filvælgeren",
+        "caption": "Åbn vælgeren med ⌘O når du vil udfylde flere ruder."
+      }
+    },
+    {
+      "title": "Kontroller en vinkel eller begge",
+      "description": "Flyt markøren over en video, eller tryk på 1 eller 2 for at vælge dens rude. Med linkede kontroller slået fra, pauser eller genoptager mellemrumstasten den video. Tryk på M over den vinkel, du vil slå lyden fra, så du kun hører det andet lydspor.",
+      "detail": "Tryk på ⌘Return for at sætte alle videoer på pause, hvis nogen afspilles. Tryk på den igen, når alle er sat på pause for at starte dem sammen."
+    },
+    {
+      "title": "Tilføj yderligere to vinkler i et gitter",
+      "description": "Åbn layoutvælgeren igen med ⇧⌘L, tryk på 4, og vælg to-og-to-gitteret. Flyt markøren ind i hver tom rude, og brug ⇧⌘O til at tilføje et nyt klip ad gangen.",
+      "image": {
+        "src": "/images/mac/four-videos.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Fire videoer arrangeret i et to-til-to-gitter i ét Mac vindue",
+        "caption": "Hver rude i gitteret har sin egen video og kontrolelementer."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Hold en opsætning, du bruger ofte",
+    "featuresIntro": "En gennemgang i fire vinkler og en kø af optagelser bruger forskellige dele af det samme arbejdsområde.",
+    "features": [
+      {
+        "title": "Hold en kø i én rude",
+        "description": "Hold en henvisning til venstre. Til højre åbner du flere optagelser med ⇧⌘O. Brug ⌘← eller ⌘→ i den rude for at skifte mellem optagelser, mens referencen forbliver på plads."
+      },
+      {
+        "title": "Gem arbejdsområdet",
+        "description": "Klik på \" Favorit \"-stjernen på værktøjslinjen for at gemme videoerne og deres layout. Det er gratis at gemme en favorit. Gendannelse af det fra \" Favoritliste \" kræver VIP."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Hvorfor afspilles mine to videoer efter hinanden?",
+        "answer": "De deler en rudes afspilningsliste. Vælg et layout med to ruder, og åbn begge filer igen med ⌘O fra arbejdsområdet. Du kan også åbne en enkelt fil i hver tomme rude."
+      },
+      {
+        "question": "Hvordan kommer jeg tilbage til den samme handling på tværs af to vinkler?",
+        "answer": "Hvis videooptagelserne startede på forskellige tidspunkter, skal du vælge en synlig begivenhed i begge klip og indstille et \" Synkroniseringspunkt \" i hver. Mac synkroniseringsvejledningen viser trinene."
+      },
+      {
+        "question": "Hvordan kan jeg se alle Mac -tastaturgenvejene?",
+        "answer": "Tryk på ⌘/ for at åbne \" Tastaturgenveje \". Søg efter den handling, du har brug for, såsom lydstyrke, layout eller afspil/sæt alt på pause."
+      }
+    ],
+    "closingTitle": "Prøv det med to klip fra din Mac",
+    "closingDescription": "Start med en reference og en anden vinkel. Tilføj flere ruder, når du har brug for dem."
+  },
+  "_translation": {
+    "sourceDigest": "a6123e515e68d7d31210754d3dbdc7688c05145048c3806b76e5aa26e8ade96f",
+    "method": "machine-assisted"
+  }
+}

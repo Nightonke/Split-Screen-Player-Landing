@@ -1,0 +1,96 @@
+{
+  "slug": "play-multiple-videos-mac",
+  "platform": "mac",
+  "topic": "playback",
+  "relatedFeature": "multi-video-player",
+  "relatedSlugs": [
+    "sync-videos-frame-by-frame-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Odtwarzanie wielu plików wideo",
+  "title": "Jak odtwarzać dwa lub więcej filmów jednocześnie na Mac",
+  "seoTitle": "Jak odtwarzać wiele filmów obok siebie na Mac",
+  "metaDescription": "Otwórz na Mac dwa lokalne filmy obok siebie, steruj każdym z nich za pomocą klawiatury i przełącz się na siatkę czterech filmów. Dowiedz się, kiedy wybrany element staje się listą odtwarzania.",
+  "keywords": [
+    "odtwarzaj wiele filmów na Mac",
+    "obejrzyj dwa filmy obok siebie",
+    "siatka czterech wideo"
+  ],
+  "summary": "Umieść dwa kąty kamery w jednym oknie Mac. Możesz wstrzymać ujęcie referencyjne, podczas gdy drugie jest odtwarzane, wyciszyć jedną ścieżkę dźwiękową lub uruchamiać i zatrzymywać wszystkie okienka razem.",
+  "answer": "Naciśnij ⇧⌘L, aby wybrać układ dwukolumnowy. Naciśnij ⌘O, Command – kliknij dwa pliki wideo, a następnie kliknij Otwórz. Każdy otrzymuje własne okienko. Użyj spacji dla wybranego filmu i ⌘Return dla wszystkich filmów.",
+  "steps": [
+    {
+      "title": "Wybierz dwa panele obok siebie",
+      "description": "Otwórz Split Screen Player i naciśnij Shift-Command-L ( ⇧⌘L ). W selektorze układu naciśnij 2, aby filtrować według liczby okienek. Wybierz drugą miniaturę w pierwszym rzędzie, tę z dwiema równymi kolumnami.",
+      "image": {
+        "src": "/images/mac/layout-picker.webp",
+        "width": 1080,
+        "height": 545,
+        "alt": "Dostępny selektor układu komputera Mac z układem dwóch kolumn",
+        "caption": "Pionowy separator w miniaturze nadaje każdemu filmowi osobną kolumnę."
+      }
+    },
+    {
+      "title": "Otwórz oba pliki obszaru roboczego",
+      "description": "Naciśnij ⌘O. W selektorze plików macOS przytrzymaj klawisz Command, klikając dwa pliki wideo, a następnie kliknij Otwórz. Dzięki dwóm klipom i dwóm okienkom po każdej stronie pojawia się jedno wideo.",
+      "detail": "Aby zamienić tylko jeden kąt, przesuń wskaźnik nad ten panel, naciśnij ⇧⌘O i wybierz jeden plik. Wybranie kilku filmów za pomocą tego polecenia specyficznego dla panelu tworzy listę odtwarzania dla tego panelu.",
+      "image": {
+        "src": "/images/mac/file-picker.webp",
+        "width": 1056,
+        "height": 672,
+        "alt": "Swing A.mov i Swing B.mov wybrane razem w selektorze plików macOS",
+        "caption": "Otwórz selektor za pomocą ⌘O, jeśli chcesz wypełnić kilka okienek."
+      }
+    },
+    {
+      "title": "Kontroluj jeden kąt lub oba",
+      "description": "Przesuń wskaźnik nad filmem lub naciśnij 1 lub 2 aby wybrać jego okienko. Gdy połączone elementy sterujące są wyłączone, spacja wstrzymuje lub wznawia wideo. Naciśnij M nad kątem, który chcesz wyciszyć, aby słyszeć tylko drugą ścieżkę dźwiękową.",
+      "detail": "Naciśnij ⌘Return, aby wstrzymać odtwarzanie wszystkich filmów, jeśli jakieś są. Naciśnij go ponownie, gdy wszystkie zostaną zatrzymane, aby rozpocząć je razem."
+    },
+    {
+      "title": "Dodaj jeszcze dwa kąty do siatki",
+      "description": "Otwórz ponownie selektor układu za pomocą ⇧⌘L, naciśnij 4 i wybierz siatkę dwa na dwa. Przesuń wskaźnik do każdego pustego panelu i użyj ⇧⌘O, aby dodać po jednym nowym klipie na raz.",
+      "image": {
+        "src": "/images/mac/four-videos.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Cztery filmy ułożone w siatce dwa na dwa w jednym oknie Mac",
+        "caption": "Każde okienko w siatce ma własne wideo i elementy sterujące."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Zachowaj konfigurację, której często używasz",
+    "featuresIntro": "Recenzja z czterech perspektyw i kolejka ujęć wykorzystują różne części tego samego obszaru roboczego.",
+    "features": [
+      {
+        "title": "Trzymaj kolejkę w jednym okienku",
+        "description": "Zachowaj odniesienie po lewej stronie. Po prawej stronie otwórz kilka ujęć za pomocą ⇧⌘O. Użyj ⌘← lub ⌘→ w tym panelu, aby przełączać się między ujęciami, gdy odniesienie pozostaje na swoim miejscu."
+      },
+      {
+        "title": "Zapisz obszar roboczy",
+        "description": "Kliknij gwiazdkę „Ulubione” na pasku narzędzi, aby zapisać filmy i ich układ. Zapisanie ulubionego jest bezpłatne. Przywrócenie go z „Lista ulubionych” wymaga VIP."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Dlaczego moje dwa filmy odtwarzają się jeden po drugim?",
+        "answer": "Udostępniają playlistę z jednego panelu. Wybierz układ z dwoma panelami i ponownie otwórz oba pliki za pomocą ⌘O z obszaru roboczego. Możesz także otworzyć pojedynczy plik w każdym pustym okienku."
+      },
+      {
+        "question": "Jak wrócić do tej samej akcji pod dwoma kątami?",
+        "answer": "Jeśli nagrania wideo rozpoczęły się w różnym czasie, wybierz widoczne wydarzenie w obu klipach i ustaw w każdym „Punkt synchronizacji”. Przewodnik synchronizacji Mac przedstawia poszczególne kroki."
+      },
+      {
+        "question": "Jak mogę zobaczyć wszystkie skróty klawiaturowe komputera Mac?",
+        "answer": "Naciśnij ⌘/ aby otworzyć „Skróty klawiaturowe”. Wyszukaj potrzebne działanie, takie jak głośność, układ lub odtwórz/wstrzymaj wszystko."
+      }
+    ],
+    "closingTitle": "Wypróbuj z dwoma klipami z Mac",
+    "closingDescription": "Zacznij od odniesienia i jeszcze jednego kąta. Dodaj więcej okienek, kiedy ich potrzebujesz."
+  },
+  "_translation": {
+    "sourceDigest": "a6123e515e68d7d31210754d3dbdc7688c05145048c3806b76e5aa26e8ade96f",
+    "method": "machine-assisted"
+  }
+}

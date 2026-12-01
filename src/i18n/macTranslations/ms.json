@@ -1,0 +1,42 @@
+{
+  "title": "Mainkan berbilang video pada Mac anda",
+  "intro": "Buka video yang dirakam dari sudut yang berbeza, pengambilan yang berbeza atau pelajaran video dalam satu tetingkap. Kawal setiap video secara berasingan atau mainkan semuanya bersama-sama.",
+  "requirements": "macOS 12 atau lebih baru · Muat turun percuma · Pembelian dalam aplikasi adalah pilihan",
+  "heroAlt": "Empat video dalam tetingkap Mac dua-dua-dua dengan bar alat main balik di atasnya.",
+  "setup": "Buka dua video pertama anda",
+  "syncTitle": "Bandingkan detik yang sama dalam dua rakaman",
+  "syncBody": "Jeda setiap klip pada saat kayu golf memukul bola. Tetapkan \" Titik Penyegerakan \" dalam setiap video, kemudian mainkan pasangan itu bersama-sama. Kesannya kekal sejajar walaupun semasa rakaman video bermula pada masa yang berbeza. “Titik Penyegerakan” memerlukan VIP.",
+  "syncGuide": "Ikuti panduan bingkai demi bingkai",
+  "syncCaption": "Dua hayunan golf dijajarkan pada hentaman pada pemain Mac.",
+  "keysTitle": "Kawal video yang dipilih atau keseluruhan tetingkap",
+  "keys": [
+    "Pilih anak tetingkap",
+    "Mainkan atau jeda video yang dipilih",
+    "Langkah ke belakang atau ke hadapan satu bingkai",
+    "Mainkan atau jeda semua video"
+  ],
+  "layoutTitle": "Pilih reka letak untuk rakaman anda",
+  "layoutBody": "Mulakan dengan dua klip sebelah menyebelah. Untuk menonton lebih banyak sudut, pilih salah satu daripada 67 reka letak pratetap atau buat sendiri. Anda boleh memainkan sehingga 36 video dalam tetingkap. Prestasi main balik bergantung pada Mac anda dan fail video.",
+  "mixedTitle": "Simpan rujukan di sebelah video",
+  "mixedBody": "Biarkan pelajaran dimainkan semasa anda menatal notanya dalam anak tetingkap seterusnya. Video, imej, PDF dan halaman web boleh berkongsi tetingkap.",
+  "mixedAlt": "Halaman web dibuka di sebelah dua memainkan video dalam Split Screen Player pada Mac.",
+  "saveTitle": "Sambung dari tempat anda berhenti",
+  "saveBody": "Simpan susun atur, sumbernya dan kedudukan main semula sebagai penanda halaman. Beri nama supaya anda boleh membuka semula perbandingan yang sama kemudian.",
+  "saveAlt": "Panel penanda halaman menyenaraikan video, web dan ruang kerja perbandingan yang disimpan.",
+  "hubTitle": "Panduan untuk Mac, iPhone, iPad dan Android",
+  "faq": [
+    {
+      "question": "Adakah pembelian VIP iPhone atau iPad saya berfungsi pada Mac?",
+      "answer": "ya. Log masuk ke Mac App Store dengan Apple Account yang sama yang anda gunakan untuk membeli VIP. Buka skrin keahlian dalam apl Mac dan pilih Pulihkan Pembelian."
+    },
+    {
+      "question": "Bolehkah saya menyimpan ruang kerja saya secara percuma?",
+      "answer": "Menyimpan penanda halaman adalah percuma. Membuka semula ruang kerja yang disimpan dengan satu klik memerlukan VIP."
+    },
+    {
+      "question": "Bolehkah apl Mac mengeksport skrin pisah sebagai satu video?",
+      "answer": "Edisi Mac menyokong main balik dan perbandingan secara langsung. Eksport video skrin pisah tersedia pada iPhone, iPad dan Android."
+    }
+  ],
+  "spaceKey": "Bar ruang"
+}

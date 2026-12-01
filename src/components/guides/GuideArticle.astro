@@ -20,6 +20,7 @@ const copy = articleChrome[locale];
 const chrome = pageChrome[locale];
 const pages = getGuides(locale);
 const isAndroid = guide.platform === "android";
+const isMac = guide.platform === "mac";
 const recommendations = isGuideLocale(locale) && (guide.slug === "play-multiple-videos-iphone-ipad" || guide.slug === "play-multiple-videos-android")
   ? getMultiVideoRecommendations(locale, pages, isAndroid ? "android" : "ios") : null;
 // A partially translated catalog can link to the translated feature overview
@@ -38,7 +39,8 @@ const features = article.features.map((feature, index) => ({
   ...feature,
   link: publishedFeatureLink(feature.link ?? recommendations?.featureLinks[index]),
 }));
-const primaryStore = isAndroid ? appFacts.googlePlayUrl : appFacts.appStoreUrl;
+const primaryStore = isMac ? appFacts.macAppStoreUrl : isAndroid ? appFacts.googlePlayUrl : appFacts.appStoreUrl;
+const storeName = isMac ? "Mac App Store" : isAndroid ? "Google Play" : "App Store";
 const otherPlatform = pages.find(page => page.slug === guide.otherPlatformSlug);
 const preferred = (guide.relatedSlugs ?? []).flatMap(slug => pages.filter(page => page.slug === slug));
 const related = [...preferred, ...pages].filter((page, index, all) =>
@@ -57,7 +59,7 @@ const related = [...preferred, ...pages].filter((page, index, all) =>
     <p class="eyebrow">{guide.eyebrow}</p>
     <h1>{guide.title}</h1>
     <p class="article-guide-lead">{guide.summary}</p>
-    <div class="article-platform-links"><a class="text-link" href={primaryStore} target="_blank" rel="noopener noreferrer">{chrome.downloadFree} · {isAndroid ? "Google Play" : "App Store"}</a>{otherPlatform && <a class="text-link" href={localizedPath(locale, `guides/${otherPlatform.slug}`)}>{isAndroid ? copy.iosGuide : copy.androidGuide}</a>}</div>
+    <div class="article-platform-links"><a class="text-link" href={primaryStore} target="_blank" rel="noopener noreferrer">{chrome.downloadFree} · {storeName}</a>{isMac && <a class="text-link" href={localizedPath(locale, "mac")}>Split Screen Player · Mac</a>}{otherPlatform && <a class="text-link" href={localizedPath(locale, `guides/${otherPlatform.slug}`)}>{isAndroid ? copy.iosGuide : copy.androidGuide}</a>}</div>
     {guide.note && <p class="article-illustration-note">{guide.note}</p>}
   </header>
   <div class="article-guide-grid">
@@ -88,7 +90,7 @@ const related = [...preferred, ...pages].filter((page, index, all) =>
         <h2>{article.featuresHeading}</h2>
         <p>{article.featuresIntro}</p>
         <div class="article-guide-facts" aria-label={copy.more}>
-          <div><strong>{appFacts.layoutCount}</strong><span>{copy.layouts}</span></div>
+          <div><strong>{isMac ? appFacts.macLayoutCount : appFacts.layoutCount}</strong><span>{copy.layouts}</span></div>
           <div><strong>{appFacts.maxVideos}</strong><span>{copy.videos}</span></div>
           <div><strong>{copy.customize}</strong><span>{copy.geometry}</span></div>
         </div>
@@ -110,7 +112,7 @@ const related = [...preferred, ...pages].filter((page, index, all) =>
         <p class="eyebrow">Split Screen Player</p>
         <h2 id="article-download-title">{article.closingTitle}</h2>
         <p>{article.closingDescription}</p>
-        <PlatformDownloads locale={locale} primary={isAndroid ? "android" : "ios"} />
+        {isMac ? <a class="button button-dark" href={primaryStore}>{chrome.downloadFree} · Mac App Store</a> : <PlatformDownloads locale={locale} primary={guide.platform ?? "ios"} />}
       </section>
     </article>
   </div>

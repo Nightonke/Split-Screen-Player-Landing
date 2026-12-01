@@ -1,0 +1,42 @@
+{
+  "title": "Odtwarzaj wiele filmów na komputerze Mac",
+  "intro": "Otwieraj w jednym oknie filmy nagrane pod różnymi kątami, z różnych ujęć lub z lekcjami wideo. Steruj każdym filmem osobno lub odtwarzaj je wszystkie razem.",
+  "requirements": "macOS 12 lub nowszy · Bezpłatne pobieranie · Opcjonalne zakupy w aplikacji",
+  "heroAlt": "Cztery filmy w oknie Mac o wymiarach dwa na dwa z paskiem narzędzi odtwarzania nad nimi.",
+  "setup": "Otwórz dwa pierwsze filmy",
+  "syncTitle": "Porównaj ten sam moment w dwóch nagraniach",
+  "syncBody": "Zatrzymaj każdy klip w momencie uderzenia kija golfowego w piłkę. Ustaw „Punkt synchronizacji” w każdym filmie, a następnie odtwórz parę razem. Uderzenie pozostaje wyrównane, nawet jeśli nagrania wideo rozpoczynają się w różnym czasie. „Punkt synchronizacji” wymaga VIP.",
+  "syncGuide": "Postępuj zgodnie z instrukcją klatka po klatce",
+  "syncCaption": "Dwie huśtawki golfowe ustawione w momencie uderzenia w odtwarzaczu Mac.",
+  "keysTitle": "Steruj wybranym filmem lub całym oknem",
+  "keys": [
+    "Wybierz okienko",
+    "Odtwórz lub wstrzymaj wybrany film",
+    "Cofnij się lub przesuń o jedną klatkę do przodu",
+    "Odtwórz lub wstrzymaj wszystkie filmy"
+  ],
+  "layoutTitle": "Wybierz układ swojego materiału filmowego",
+  "layoutBody": "Zacznij od dwóch klipów obok siebie. Aby oglądać więcej ujęć, wybierz jeden z 67 gotowych układów lub utwórz własny. W oknie możesz odtwarzać do 36 filmów. Wydajność odtwarzania zależy od komputera Mac i plików wideo.",
+  "mixedTitle": "Zachowaj odnośnik obok filmu",
+  "mixedBody": "Pozostaw lekcję odtwarzaną podczas przewijania jej notatek w następnym panelu. Filmy, obrazy, pliki PDF i strony internetowe mogą współużytkować okno.",
+  "mixedAlt": "Strona internetowa otwarta obok dwóch odtwarzanych plików wideo w Split Screen Player na Mac.",
+  "saveTitle": "Rozpocznij od miejsca, w którym skończyłeś",
+  "saveBody": "Zapisz układ, jego źródła i pozycje odtwarzania jako zakładkę. Nadaj mu nazwę, aby móc później ponownie otworzyć to samo porównanie.",
+  "saveAlt": "Panel zakładek zawiera listę zapisanych obszarów roboczych wideo, internetowych i porównawczych.",
+  "hubTitle": "Przewodniki dla Mac, iPhone, iPad i Android",
+  "faq": [
+    {
+      "question": "Czy mój zakup VIP iPhone lub iPad działa na Mac?",
+      "answer": "Tak. Zaloguj się do Mac App Store przy użyciu tego samego Apple Account, którego użyłeś do zakupu VIP. Otwórz ekran członkostwa w aplikacji Mac i wybierz Przywróć zakupy."
+    },
+    {
+      "question": "Czy mogę zapisać moją przestrzeń roboczą za darmo?",
+      "answer": "Zapisanie zakładki jest bezpłatne. Ponowne otwarcie zapisanego obszaru roboczego jednym kliknięciem wymaga VIP."
+    },
+    {
+      "question": "Czy aplikacja Mac może wyeksportować podzielony ekran jako jeden film?",
+      "answer": "Wersja Mac obsługuje odtwarzanie na żywo i porównywanie. Eksport wideo na podzielonym ekranie jest dostępny na iPhone, iPad i Android."
+    }
+  ],
+  "spaceKey": "Spacja"
+}

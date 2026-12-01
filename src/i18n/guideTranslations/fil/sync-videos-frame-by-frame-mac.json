@@ -1,0 +1,91 @@
+{
+  "slug": "sync-videos-frame-by-frame-mac",
+  "platform": "mac",
+  "topic": "comparison",
+  "relatedFeature": "video-sync-comparison",
+  "relatedSlugs": [
+    "play-multiple-videos-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Paghahambing ng video",
+  "title": "Paano i-sync ang dalawang video at ihambing ang mga ito sa bawat frame sa Mac",
+  "seoTitle": "I-sync ang Dalawang Video na may Magkaibang Oras ng Pagsisimula sa Mac",
+  "metaDescription": "I-align ang dalawang pag-record ng video Mac sa parehong nakikitang kaganapan, i-preview ang timing, pagkatapos ay humakbang sa mga naka-synchronize na anggulo nang paisa-isa.",
+  "keywords": [
+    "i-sync ang dalawang video Mac",
+    "ihambing ang mga video sa bawat frame",
+    "i-sync ang mga puntos"
+  ],
+  "summary": "Ang dalawang recording ay maaaring magpakita ng parehong golf swing kahit na ang mga camera ay nagsimula ng ilang segundo sa pagitan. Gamitin ang instant contact ng bola bilang reference sa bawat clip, pagkatapos ay siyasatin ang mga frame sa magkabilang gilid.",
+  "answer": "Magbukas ng dalawang lokal na video nang magkatabi, gamitin ang \" Punto ng Sync \" sa bawat video upang markahan ang parehong kaganapan at ilapat ang \" Naka-sync na playback \". Sa workspace, ⌥← at ⌥→ humakbang paatras o pasulong nang nakahanay ang grupo.",
+  "note": "Ang “Punto ng Sync” ay nangangailangan ng VIP. Gumamit ng dalawang lokal na clip na maaaring i-play ng system player, gaya ng H.264 MP4 o MOV recording.",
+  "steps": [
+    {
+      "title": "Maghanap ng isang kaganapan na makikita mo sa parehong mga clip",
+      "description": "Pumili ng layout ng dalawang column na may ⇧⌘L at buksan ang iyong dalawang video recording gamit ang ⌘O. Maghanap ng maikli, hindi mapag-aalinlanganang kaganapan sa parehong view. Para sa isang swing, subukan ang unang frame kung saan gumagalaw ang bola."
+    },
+    {
+      "title": "Markahan ang reference frame ng bawat video recording",
+      "description": "I-click ang “Punto ng Sync” sa itaas na toolbar para buksan ang “Mga sync group”. Kung nawawala ang kontrol, buksan ang Higit pa, piliin ang “I-customize ang Toolbar”, at idagdag ang “Punto ng Sync”. Ang bawat pag-record ng video ay may sariling row at slider.",
+      "detail": "I-drag ang unang slider malapit sa contact, pagkatapos ay i-click ang − 1 Frame o + 1 Frame hanggang makita mo ang eksaktong larawan. Ulitin para sa pangalawang pag-record. Ang oras nito ay maaaring mag-iba kahit na ang larawan ay nagpapakita ng parehong kaganapan.",
+      "image": {
+        "src": "/images/mac/sync-points.webp",
+        "width": 1060,
+        "height": 680,
+        "alt": "Ang panel ng Mac \" Mga sync group \" na may hiwalay na preview at sync point para sa bawat pag-record ng golf",
+        "caption": "Itakda ang reference para sa bawat pag-record ng video sa sarili nitong timeline."
+      }
+    },
+    {
+      "title": "Silipin ang diskarte at follow-through",
+      "description": "I-click ang “I-preview ang pag-align” para i-play ang mga clip sa paligid ng kanilang mga sync point. Panoorin ang golf club na lumalapit sa bola. Kung ang isang gilid ay lampas na sa epekto kapag naabot ito ng isa, ihinto ang preview at ayusin ang row na iyon sa pamamagitan ng isang frame.",
+      "detail": "Kapag nag-line up ang event, i-on ang “Naka-sync na playback” at i-click ang “Ilapat” para bumalik sa workspace."
+    },
+    {
+      "title": "Suriin ang mga kalapit na frame",
+      "description": "I-pause ang mga video sa aksyon at pumili ng isang pane. Pindutin Option –Left Arrow ( ⌥← ) upang umatras sa isang frame o Option –Right Arrow ( ⌥→ ) upang humakbang pasulong. Itinatakda ng napiling video ang hakbang at ang naka-synchronize na kasosyo nito ay sumusunod sa naka-save na offset.",
+      "detail": "Basahin ang larawan sa bawat panig. Para sa isang golf swing, tingnan ang posisyon ng golf club bago makipag-ugnayan at ang paggalaw ng bola sa susunod na frame.",
+      "image": {
+        "src": "/images/mac/synced-swings.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Dalawang golf swing recording na magkatabi sa kaukulang yugto ng paggalaw",
+        "caption": "Ang mga video ay nagpapanatili ng kanilang mga orihinal na timestamp habang ang kanilang mga sync point ay nakahanay sa pagkilos."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Balikan ang sandali na mahalaga",
+    "featuresIntro": "Panatilihin ang isang sanggunian na maaari mong matukoy sa parehong mga anggulo. Ang isang timestamp lamang ay bihirang sapat upang makilala muli ang pagkilos.",
+    "features": [
+      {
+        "title": "Pumili ng pangalawang sanggunian para sa isa pang kilusan",
+        "description": "Sa \" Mga sync group \", magdagdag ng isa pang grupo at magtakda ng mga puntos para sa ibang kaganapan, tulad ng tuktok ng backswing. Lumipat ng mga grupo upang bumalik sa naunang pagkakahanay."
+      },
+      {
+        "title": "Suriin ang mga independent take",
+        "description": "Kapag naghahambing ng dalawang magkaibang pagtatanghal, ihanay ang kaganapang iyong pinag-aaralan. Ang isang mas mabilis na pangalawang pag-indayog ay maaaring maabot ang pagtatapos nito nang mas maaga kahit na matapos ang magkabilang impact na pumila."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kailangan bang magkatugma ang dalawang timestamp?",
+        "answer": "Maaari silang magkaiba. Kung ang bola ay gumagalaw sa 2.4 segundo sa isang recording at 5.1 segundo sa isa pa, gamitin ang mga kaukulang oras na iyon. Pinapanatili ng grupo ang 2.7 segundong offset."
+      },
+      {
+        "question": "Bakit lumalaktaw ang arrow key ng ilang segundo?",
+        "answer": "Kaliwa at Kanang Arrow gamitin ang iyong skip interval. Hawakan ang Option key habang pinindot ang arrow para sa isang frame. Sa panel na \" Mga sync group \", gamitin ang −1 Frame at +1 Frame button nito."
+      },
+      {
+        "question": "Bakit hindi available ang “Punto ng Sync” para sa isa sa aking mga file?",
+        "answer": "Hintaying mag-load ang parehong mga video sa magkahiwalay na mga pane. Ang precision sync ay nangangailangan ng dalawang video na pinangangasiwaan ng system player. Ang mga file na nangangailangan ng kahaliling decoder at mga video na naka-embed sa isang webpage ay nasa labas ng workflow na ito."
+      }
+    ],
+    "closingTitle": "Ihambing ang parehong paggalaw mula sa dalawang anggulo ng camera",
+    "closingDescription": "Magbukas ng isang pares ng mga lokal na pag-record at pumili ng isang sandali na makikita sa pareho."
+  },
+  "_translation": {
+    "sourceDigest": "9bf15578db101bc723f2eb19094b2089f616c2cb1524aaacac03617f6121872b",
+    "method": "machine-assisted"
+  }
+}

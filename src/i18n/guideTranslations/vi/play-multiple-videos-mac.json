@@ -1,0 +1,96 @@
+{
+  "slug": "play-multiple-videos-mac",
+  "platform": "mac",
+  "topic": "playback",
+  "relatedFeature": "multi-video-player",
+  "relatedSlugs": [
+    "sync-videos-frame-by-frame-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Phát lại nhiều video",
+  "title": "Cách phát hai hoặc nhiều video cùng lúc trên Mac",
+  "seoTitle": "Cách phát nhiều video cạnh nhau trên Mac",
+  "metaDescription": "Mở hai video cục bộ cạnh nhau trên Mac, điều khiển từng video từ bàn phím và chuyển sang lưới bốn video. Tìm hiểu thời điểm một lựa chọn trở thành danh sách phát.",
+  "keywords": [
+    "phát nhiều video trên Mac",
+    "xem hai video cạnh nhau",
+    "lưới bốn video"
+  ],
+  "summary": "Đặt hai góc camera trong một cửa sổ Mac. Bạn có thể tạm dừng ảnh tham chiếu trong khi ảnh còn lại tiếp tục phát, tắt tiếng một bản nhạc hoặc bắt đầu và dừng mọi khung cùng nhau.",
+  "answer": "Nhấn ⇧⌘L để chọn bố cục hai cột. Nhấn ⌘O, Command -nhấp vào hai tệp video, sau đó nhấp vào Mở. Mỗi cái đều có khung riêng. Sử dụng phím cách cho video đã chọn và ⌘Return cho tất cả video.",
+  "steps": [
+    {
+      "title": "Chọn hai tấm cạnh nhau",
+      "description": "Mở Split Screen Player và nhấn Shift-Command-L ( ⇧⌘L ). Trong bộ chọn bố cục, nhấn 2 để lọc theo số lượng khung. Chọn hình thu nhỏ thứ hai ở hàng đầu tiên, hình thu nhỏ có hai cột bằng nhau.",
+      "image": {
+        "src": "/images/mac/layout-picker.webp",
+        "width": 1080,
+        "height": 545,
+        "alt": "Bộ chọn bố cục Mac có sẵn cách sắp xếp hai cột",
+        "caption": "Dải phân cách dọc trong hình thu nhỏ cung cấp cho mỗi video một cột riêng."
+      }
+    },
+    {
+      "title": "Mở cả hai tệp cho không gian làm việc",
+      "description": "Nhấn ⌘O. Trong bộ chọn tệp macOS, giữ Command trong khi bấm vào hai tệp video, sau đó bấm Mở. Với hai clip và hai khung, mỗi bên sẽ có một video.",
+      "detail": "Để thay thế chỉ một góc, hãy di chuyển con trỏ qua khung đó, nhấn ⇧⌘O và chọn một tệp. Việc chọn một số video thông qua lệnh dành riêng cho khung này sẽ tạo danh sách phát cho khung đó.",
+      "image": {
+        "src": "/images/mac/file-picker.webp",
+        "width": 1056,
+        "height": 672,
+        "alt": "Swing A.mov và Swing B.mov được chọn cùng nhau trong bộ chọn tệp macOS",
+        "caption": "Mở bộ chọn bằng ⌘O khi bạn muốn điền vào một số khung."
+      }
+    },
+    {
+      "title": "Kiểm soát một góc hoặc cả hai",
+      "description": "Di chuyển con trỏ qua video hoặc nhấn 1 hoặc 2 để chọn khung video đó. Khi tắt các điều khiển được liên kết, phím cách sẽ tạm dừng hoặc tiếp tục video đó. Nhấn M trên góc bạn muốn tắt tiếng để chỉ nghe thấy bản nhạc khác.",
+      "detail": "Nhấn ⌘Return để tạm dừng tất cả video nếu có video đang phát. Nhấn lại lần nữa khi tất cả đã tạm dừng để bắt đầu cùng nhau."
+    },
+    {
+      "title": "Thêm hai góc nữa vào lưới",
+      "description": "Mở lại bộ chọn bố cục bằng ⇧⌘L, nhấn 4 và chọn lưới hai nhân hai. Di chuyển con trỏ vào từng khung trống và sử dụng ⇧⌘O để thêm từng clip mới.",
+      "image": {
+        "src": "/images/mac/four-videos.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Bốn video được sắp xếp theo dạng lưới 2×2 trong một cửa sổ Mac",
+        "caption": "Mỗi khung trong lưới có video và điều khiển riêng."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Giữ một thiết lập bạn sử dụng thường xuyên",
+    "featuresIntro": "Đánh giá bốn góc và xếp hàng công việc sử dụng các phần khác nhau của cùng một không gian làm việc.",
+    "features": [
+      {
+        "title": "Giữ một hàng đợi trong một khung",
+        "description": "Giữ một tài liệu tham khảo ở bên trái. Ở bên phải, mở một số cảnh bằng ⇧⌘O. Sử dụng ⌘← hoặc ⌘→ trong khung đó để chuyển đổi giữa các lần trong khi tham chiếu vẫn giữ nguyên."
+      },
+      {
+        "title": "Lưu không gian làm việc",
+        "description": "Nhấp vào ngôi sao “Yêu thích” trên thanh công cụ để lưu video và bố cục của chúng. Lưu một mục yêu thích là miễn phí. Khôi phục nó từ “Danh sách yêu thích” yêu cầu VIP."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Tại sao hai video của tôi phát lần lượt?",
+        "answer": "Họ chia sẻ danh sách phát của một khung. Chọn bố cục hai ngăn và mở lại cả hai tệp bằng ⌘O từ không gian làm việc. Bạn cũng có thể mở một tệp trong mỗi khung trống."
+      },
+      {
+        "question": "Làm cách nào để quay lại cùng một hành động ở cả hai góc độ?",
+        "answer": "Nếu quá trình quay video bắt đầu vào các thời điểm khác nhau, hãy chọn một sự kiện hiển thị trong cả hai clip và đặt “Điểm đồng bộ” trong mỗi clip. Hướng dẫn đồng bộ hóa Mac hiển thị các bước."
+      },
+      {
+        "question": "Làm cách nào tôi có thể xem tất cả các phím tắt trên bàn phím Mac?",
+        "answer": "Nhấn ⌘/ để mở “Phím tắt”. Tìm kiếm hành động bạn cần, chẳng hạn như âm lượng, bố cục hoặc phát/tạm dừng tất cả."
+      }
+    ],
+    "closingTitle": "Hãy thử với hai clip từ Mac của bạn",
+    "closingDescription": "Bắt đầu với một tham chiếu và một góc khác. Thêm nhiều ngăn hơn khi bạn cần chúng."
+  },
+  "_translation": {
+    "sourceDigest": "a6123e515e68d7d31210754d3dbdc7688c05145048c3806b76e5aa26e8ade96f",
+    "method": "machine-assisted"
+  }
+}

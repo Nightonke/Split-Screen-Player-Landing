@@ -1,0 +1,96 @@
+{
+  "slug": "play-multiple-videos-mac",
+  "platform": "mac",
+  "topic": "playback",
+  "relatedFeature": "multi-video-player",
+  "relatedSlugs": [
+    "sync-videos-frame-by-frame-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Lecture multi-vidéo",
+  "title": "Comment lire deux vidéos ou plus à la fois sur Mac",
+  "seoTitle": "Comment lire plusieurs vidéos côte à côte sur Mac",
+  "metaDescription": "Ouvrez deux vidéos locales côte à côte sur Mac, contrôlez chacune d'elles depuis le clavier et passez à une grille de quatre vidéos. Découvrez quand une sélection devient une liste de lecture.",
+  "keywords": [
+    "lire plusieurs vidéos sur Mac",
+    "regarde deux vidéos côte à côte",
+    "grille de quatre vidéos"
+  ],
+  "summary": "Mettez deux angles de caméra dans une seule fenêtre Mac. Vous pouvez mettre en pause le plan de référence pendant que l'autre continue de jouer, couper une bande sonore ou démarrer et arrêter chaque volet simultanément.",
+  "answer": "Appuyez sur ⇧⌘L pour choisir une disposition à deux colonnes. Appuyez sur ⌘O, Command +cliquez sur deux fichiers vidéo, puis cliquez sur Ouvrir. Chacun a son propre volet. Utilisez la barre d'espace pour la vidéo sélectionnée et ⌘Return pour toutes les vidéos.",
+  "steps": [
+    {
+      "title": "Choisissez deux volets côte à côte",
+      "description": "Ouvrez Split Screen Player et appuyez sur Shift-Command-L ( ⇧⌘L ). Dans le sélecteur de mise en page, appuyez sur 2 pour filtrer par nombre de volets. Choisissez la deuxième vignette de la première ligne, celle avec deux colonnes égales.",
+      "image": {
+        "src": "/images/mac/layout-picker.webp",
+        "width": 1080,
+        "height": 545,
+        "alt": "Le sélecteur de mise en page Mac avec une disposition à deux colonnes disponible",
+        "caption": "Le séparateur vertical dans la vignette donne à chaque vidéo sa propre colonne."
+      }
+    },
+    {
+      "title": "Ouvrez les deux fichiers pour l'espace de travail",
+      "description": "Appuyez sur ⌘O. Dans le sélecteur de fichiers macOS, maintenez Command tout en cliquant sur les deux fichiers vidéo, puis cliquez sur Ouvrir. Avec deux clips et deux volets, une vidéo apparaît de chaque côté.",
+      "detail": "Pour remplacer un seul angle, déplacez le pointeur sur ce volet, appuyez sur ⇧⌘O et sélectionnez un fichier. La sélection de plusieurs vidéos via cette commande spécifique au volet crée une liste de lecture pour ce volet.",
+      "image": {
+        "src": "/images/mac/file-picker.webp",
+        "width": 1056,
+        "height": 672,
+        "alt": "Swing A.mov et Swing B.mov sélectionnés ensemble dans le sélecteur de fichiers macOS",
+        "caption": "Ouvrez le sélecteur avec ⌘O lorsque vous souhaitez remplir plusieurs volets."
+      }
+    },
+    {
+      "title": "Contrôlez un angle ou les deux",
+      "description": "Déplacez le pointeur sur une vidéo ou appuyez sur 1 ou 2 pour sélectionner son volet. Lorsque les commandes liées sont désactivées, la barre d'espace met en pause ou reprend cette vidéo. Appuyez sur M sur l'angle que vous souhaitez désactiver afin d'entendre uniquement l'autre bande sonore.",
+      "detail": "Appuyez sur ⌘Return pour mettre en pause toutes les vidéos si certaines sont en cours de lecture. Appuyez à nouveau dessus une fois que tous sont en pause pour les démarrer ensemble."
+    },
+    {
+      "title": "Ajouter deux angles supplémentaires dans une grille",
+      "description": "Ouvrez à nouveau le sélecteur de mise en page avec ⇧⌘L, appuyez sur 4 et choisissez la grille deux par deux. Déplacez le pointeur dans chaque volet vide et utilisez ⇧⌘O pour ajouter un nouveau clip à la fois.",
+      "image": {
+        "src": "/images/mac/four-videos.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Quatre vidéos disposées dans une grille deux par deux dans une fenêtre Mac",
+        "caption": "Chaque volet de la grille possède sa propre vidéo et ses propres commandes."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Conservez une configuration que vous utilisez souvent",
+    "featuresIntro": "Une revue sous quatre angles et une file d’attente de prises utilisent différentes parties du même espace de travail.",
+    "features": [
+      {
+        "title": "Gardez une file d'attente dans un seul volet",
+        "description": "Gardez une référence à gauche. A droite, ouvrez plusieurs prises avec ⇧⌘O. Utilisez ⌘← ou ⌘→ dans ce volet pour basculer entre les prises pendant que la référence reste en place."
+      },
+      {
+        "title": "Enregistrer l'espace de travail",
+        "description": "Cliquez sur l'étoile « Favori » dans la barre d'outils pour enregistrer les vidéos et leur mise en page. L'enregistrement d'un favori est gratuit. Le restaurer à partir de la « Liste de favoris » nécessite VIP."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Pourquoi mes deux vidéos sont-elles lues l'une après l'autre ?",
+        "answer": "Ils partagent la liste de lecture d'un volet. Sélectionnez une mise en page à deux volets et rouvrez les deux fichiers avec ⌘O depuis l'espace de travail. Vous pouvez également ouvrir un seul fichier dans chaque volet vide."
+      },
+      {
+        "question": "Comment revenir à la même action sous deux angles?",
+        "answer": "Si les enregistrements vidéo ont commencé à des moments différents, choisissez un événement visible dans les deux clips et définissez un « Point de synchro » dans chacun. Le guide de synchronisation Mac montre les étapes."
+      },
+      {
+        "question": "Comment puis-je voir tous les raccourcis clavier Mac?",
+        "answer": "Appuyez sur ⌘/ pour ouvrir « Raccourcis clavier ». Recherchez l'action dont vous avez besoin, comme le volume, la mise en page ou tout lire/mettre en pause."
+      }
+    ],
+    "closingTitle": "Essayez-le avec deux clips de votre Mac",
+    "closingDescription": "Commencez par une référence et un autre angle. Ajoutez plus de volets lorsque vous en avez besoin."
+  },
+  "_translation": {
+    "sourceDigest": "a6123e515e68d7d31210754d3dbdc7688c05145048c3806b76e5aa26e8ade96f",
+    "method": "machine-assisted"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "sync-videos-frame-by-frame-mac",
+  "platform": "mac",
+  "topic": "comparison",
+  "relatedFeature": "video-sync-comparison",
+  "relatedSlugs": [
+    "play-multiple-videos-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Perbandingan video",
+  "title": "Cara menyegerakkan dua video dan membandingkannya bingkai demi bingkai pada Mac",
+  "seoTitle": "Segerakkan Dua Video dengan Masa Mula Berbeza pada Mac",
+  "metaDescription": "Jajarkan dua rakaman video Mac pada acara yang sama kelihatan, pratonton pemasaan, kemudian melangkah melalui sudut yang disegerakkan satu bingkai pada satu masa.",
+  "keywords": [
+    "segerakkan dua video Mac",
+    "bandingkan video bingkai demi bingkai",
+    "titik penyegerakan"
+  ],
+  "summary": "Dua rakaman boleh menunjukkan hayunan golf yang sama walaupun kamera bermula beberapa saat. Gunakan segera sentuhan bola sebagai rujukan dalam setiap klip, kemudian periksa bingkai pada kedua-dua sisi.",
+  "answer": "Buka dua video tempatan secara bersebelahan, gunakan \" Titik Penyegerakan \" dalam setiap video untuk menandakan acara yang sama dan gunakan \" Main balik disegerakkan \". Dalam ruang kerja, ⌥← dan ⌥→ melangkah ke belakang atau ke hadapan dengan kumpulan sejajar.",
+  "note": "“Titik Penyegerakan” memerlukan VIP. Gunakan dua klip tempatan yang boleh dimainkan oleh pemain sistem, seperti rakaman H.264 MP4 atau MOV.",
+  "steps": [
+    {
+      "title": "Cari acara yang anda boleh lihat dalam kedua-dua klip",
+      "description": "Pilih reka letak dua lajur dengan ⇧⌘L dan buka dua rakaman video anda dengan ⌘O. Cari acara yang singkat dan jelas dalam kedua-dua pandangan. Untuk hayunan, cuba bingkai pertama di mana bola bergerak."
+    },
+    {
+      "title": "Tandai setiap bingkai rujukan rakaman video",
+      "description": "Klik “Titik Penyegerakan” dalam bar alat atas untuk membuka “Kumpulan penyegerakan”. Jika kawalan tiada, buka Lagi, pilih \" Sesuaikan Bar Alat \" dan tambah \" Titik Penyegerakan \". Setiap rakaman video mempunyai baris dan peluncur sendiri.",
+      "detail": "Seret peluncur pertama berhampiran kenalan, kemudian klik − 1 Bingkai atau + 1 Bingkai sehingga anda menemui imej yang tepat. Ulang untuk rakaman kedua. Masanya boleh berbeza walaupun gambar menunjukkan peristiwa yang sama.",
+      "image": {
+        "src": "/images/mac/sync-points.webp",
+        "width": 1060,
+        "height": 680,
+        "alt": "Panel \" Kumpulan penyegerakan \" Mac dengan pratonton dan titik penyegerakan yang berasingan untuk setiap rakaman golf",
+        "caption": "Tetapkan rujukan untuk setiap rakaman video pada garis masanya sendiri."
+      }
+    },
+    {
+      "title": "Pratonton pendekatan dan susulan",
+      "description": "Klik \" Pratonton penjajaran \" untuk memainkan klip di sekitar titik penyegerakannya. Perhatikan kayu golf menghampiri bola. Jika satu sisi sudah melepasi impak apabila yang lain mencapainya, hentikan pratonton dan laraskan baris itu mengikut bingkai.",
+      "detail": "Apabila acara beratur, hidupkan \" Main balik disegerakkan \" dan klik \" Gunakan \" untuk kembali ke ruang kerja."
+    },
+    {
+      "title": "Periksa bingkai jiran",
+      "description": "Jeda video pada tindakan dan pilih satu anak tetingkap. Tekan Option –Anak Panah Kiri ( ⌥← ) untuk mengundur bingkai atau Option –Anak Panah Kanan ( ⌥→ ) untuk melangkah ke hadapan. Video yang dipilih menetapkan langkah dan rakan kongsi yang disegerakkan mengikut pada offset yang disimpan.",
+      "detail": "Baca gambar di setiap sisi. Untuk hayunan golf, periksa kedudukan kayu golf sejurus sebelum sentuhan dan pergerakan bola pada bingkai seterusnya.",
+      "image": {
+        "src": "/images/mac/synced-swings.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Dua rakaman hayunan golf bersebelahan pada peringkat gerakan yang sepadan",
+        "caption": "Video menyimpan cap masa asalnya sementara titik penyegerakannya menjajarkan tindakan."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Tinjau semula saat yang penting",
+    "featuresIntro": "Simpan rujukan yang anda boleh kenal pasti dalam kedua-dua sudut. Cap masa sahaja jarang cukup untuk mengenali tindakan itu semula.",
+    "features": [
+      {
+        "title": "Pilih rujukan kedua untuk pergerakan lain",
+        "description": "Dalam \" Kumpulan penyegerakan \", tambah kumpulan lain dan tetapkan titik untuk acara lain, seperti bahagian atas ayunan ke belakang. Tukar kumpulan untuk kembali ke penjajaran awal."
+      },
+      {
+        "title": "Semak semula pengambilan bebas",
+        "description": "Apabila membandingkan dua persembahan berbeza, selaraskan acara yang anda sedang belajar. Ayunan kedua yang lebih pantas mungkin mencapai penamatnya lebih awal walaupun selepas kedua-dua hentaman berbaris."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Adakah dua cap masa perlu sepadan?",
+        "answer": "Mereka boleh berbeza. Jika bola bergerak pada 2.4 saat dalam satu rakaman dan 5.1 saat dalam satu lagi, gunakan masa tersebut. Kumpulan itu mengekalkan offset 2.7 saat."
+      },
+      {
+        "question": "Mengapa kekunci anak panah melangkau beberapa saat?",
+        "answer": "Anak Panah Kiri dan Kanan menggunakan selang langkau anda. Pegang kekunci Option sambil menekan anak panah untuk satu bingkai. Dalam panel \" Kumpulan penyegerakan \", gunakan butang −1 Bingkai dan +1 Bingkainya."
+      },
+      {
+        "question": "Mengapakah “Titik Penyegerakan” tidak tersedia untuk salah satu fail saya?",
+        "answer": "Tunggu sehingga kedua-dua video dimuatkan ke dalam anak tetingkap berasingan. Penyegerakan ketepatan memerlukan dua video yang dikendalikan oleh pemain sistem. Fail yang memerlukan penyahkod ganti dan video yang dibenamkan dalam halaman web berada di luar aliran kerja ini."
+      }
+    ],
+    "closingTitle": "Bandingkan pergerakan yang sama dari dua sudut kamera",
+    "closingDescription": "Buka sepasang rakaman tempatan dan pilih momen yang boleh dilihat dalam kedua-duanya."
+  },
+  "_translation": {
+    "sourceDigest": "9bf15578db101bc723f2eb19094b2089f616c2cb1524aaacac03617f6121872b",
+    "method": "machine-assisted"
+  }
+}

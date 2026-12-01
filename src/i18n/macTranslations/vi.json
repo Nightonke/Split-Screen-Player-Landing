@@ -1,0 +1,42 @@
+{
+  "title": "Phát nhiều video trên Mac của bạn",
+  "intro": "Mở các video được quay từ các góc khác nhau, các cảnh quay khác nhau hoặc video bài học trong một cửa sổ. Kiểm soát từng video riêng biệt hoặc phát tất cả chúng cùng nhau.",
+  "requirements": "macOS 12 trở lên · Tải xuống miễn phí · Có thể mua thêm trong ứng dụng",
+  "heroAlt": "Bốn video trong cửa sổ Mac 2×2 với thanh công cụ phát lại phía trên chúng.",
+  "setup": "Mở hai video đầu tiên của bạn",
+  "syncTitle": "So sánh cùng một khoảnh khắc trong hai bản ghi",
+  "syncBody": "Tạm dừng từng clip tại thời điểm câu lạc bộ golf đánh bóng. Đặt “Điểm đồng bộ” trong mỗi video, sau đó phát cặp đó cùng nhau. Hiệu ứng vẫn được căn chỉnh ngay cả khi quá trình quay video bắt đầu ở những thời điểm khác nhau. “Điểm đồng bộ” yêu cầu VIP.",
+  "syncGuide": "Làm theo hướng dẫn từng khung hình",
+  "syncCaption": "Hai cú đánh gôn thẳng hàng khi va chạm trong trình phát Mac.",
+  "keysTitle": "Kiểm soát video đã chọn hoặc toàn bộ cửa sổ",
+  "keys": [
+    "Chọn một khung",
+    "Phát hoặc tạm dừng video đã chọn",
+    "Lùi lại hoặc chuyển tiếp một khung hình",
+    "Phát hoặc tạm dừng tất cả video"
+  ],
+  "layoutTitle": "Chọn bố cục cho cảnh quay của bạn",
+  "layoutBody": "Bắt đầu với hai clip cạnh nhau. Để xem nhiều góc độ hơn, hãy chọn một trong 67 bố cục cài sẵn hoặc tạo bố cục của riêng bạn. Bạn có thể phát tối đa 36 video trong một cửa sổ. Hiệu suất phát lại tùy thuộc vào Mac của bạn và các tệp video.",
+  "mixedTitle": "Giữ một tài liệu tham khảo bên cạnh video",
+  "mixedBody": "Để lại một bài học đang phát trong khi bạn cuộn ghi chú của nó trong khung tiếp theo. Video, hình ảnh, PDF và trang web có thể chia sẻ một cửa sổ.",
+  "mixedAlt": "Một trang web mở bên cạnh hai video đang phát trong Split Screen Player trên Mac.",
+  "saveTitle": "Tiếp tục nơi bạn đã dừng lại",
+  "saveBody": "Lưu bố cục, nguồn của nó và vị trí phát lại dưới dạng dấu trang. Đặt tên cho nó để bạn có thể mở lại so sánh tương tự sau này.",
+  "saveAlt": "Bảng dấu trang liệt kê các không gian làm việc video, web và so sánh đã lưu.",
+  "hubTitle": "Hướng dẫn dành cho Mac, iPhone, iPad và Android",
+  "faq": [
+    {
+      "question": "Giao dịch mua iPhone hoặc iPad VIP của tôi có hoạt động trên Mac không?",
+      "answer": "Đúng. Đăng nhập vào Mac App Store bằng cùng Apple Account mà bạn đã sử dụng để mua VIP. Mở màn hình thành viên trong ứng dụng Mac và chọn Khôi phục giao dịch mua."
+    },
+    {
+      "question": "Tôi có thể lưu không gian làm việc của mình miễn phí không?",
+      "answer": "Lưu dấu trang là miễn phí. Mở lại không gian làm việc đã lưu chỉ bằng một cú nhấp chuột yêu cầu VIP."
+    },
+    {
+      "question": "Ứng dụng Mac có thể xuất màn hình chia nhỏ thành một video không?",
+      "answer": "Phiên bản Mac hỗ trợ phát lại và so sánh trực tiếp. Xuất video chia đôi màn hình có sẵn trên iPhone, iPad và Android."
+    }
+  ],
+  "spaceKey": "Phím cách"
+}

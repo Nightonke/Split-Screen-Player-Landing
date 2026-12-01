@@ -1,6 +1,7 @@
 ---
 import type { LanguageLink } from "@/types/content";
 import LanguagePicker from "../LanguagePicker.astro";
+import { appFacts } from "@config/appFacts";
 import { FaApple, FaBars, FaDownload, FaGooglePlay } from "react-icons/fa";
 
 interface Props {
@@ -53,6 +54,7 @@ const guidesHref = homeHref === "/" ? "/guides/" : `${homeHref}guides/`;
 				<summary class="button button-dark button-small header-icon-control" aria-label={nav.getApp}><FaDownload aria-hidden="true" /><span>{nav.getApp}</span></summary>
 				<div class="language-popover platform-store-popover">
 					<a href={storeHref} target="_blank" rel="noopener noreferrer"><FaApple aria-hidden="true" /><span>iPhone / iPad<small>App Store</small></span></a>
+					<a href={appFacts.macAppStoreUrl} target="_blank" rel="noopener noreferrer"><FaApple aria-hidden="true" /><span>Mac<small>Mac App Store</small></span></a>
 					<a href={googlePlayHref} target="_blank" rel="noopener noreferrer"><FaGooglePlay aria-hidden="true" /><span>Android<small>Google Play</small></span></a>
 				</div>
 			</details> : <a
@@ -77,6 +79,7 @@ const guidesHref = homeHref === "/" ? "/guides/" : `${homeHref}guides/`;
 					<a href={homeAnchor("#faq")}>{nav.faq}</a>
 					<a href={storeHref} target="_blank" rel="noopener noreferrer">{googlePlayHref ? "iPhone / iPad · App Store" : nav.getApp}</a>
 					{googlePlayHref && <a href={googlePlayHref} target="_blank" rel="noopener noreferrer">Android · Google Play</a>}
+					<a href={appFacts.macAppStoreUrl} target="_blank" rel="noopener noreferrer">Mac App Store</a>
 				</nav>
 			</details>
 		</div>

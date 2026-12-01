@@ -58,7 +58,7 @@ for (const locale of locales) {
     }
     for (const match of html.matchAll(/<img\s[^>]+>/g)) {
       const image = attrs(match[0]);
-      if (!image.src?.startsWith("/images/guides/")) continue;
+      if (!/^\/images\/(?:guides|mac)\//.test(image.src ?? "")) continue;
       assert(!/\/zh-(?:Hans|Hant)\//.test(image.src), `${pagePath}: localized screenshot instead of English capture`);
       assert(Boolean(image.alt?.trim()), `${pagePath}: screenshot has no alt text`);
       const file = path.join(root, "public", image.src);

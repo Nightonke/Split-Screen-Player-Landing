@@ -1,0 +1,96 @@
+{
+  "slug": "play-multiple-videos-mac",
+  "platform": "mac",
+  "topic": "playback",
+  "relatedFeature": "multi-video-player",
+  "relatedSlugs": [
+    "sync-videos-frame-by-frame-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Pemutaran multi-video",
+  "title": "Cara memutar dua video atau lebih sekaligus di Mac",
+  "seoTitle": "Cara Memutar Banyak Video Berdampingan di Mac",
+  "metaDescription": "Buka dua video lokal secara berdampingan di Mac, kontrol masing-masing video dari keyboard, dan beralih ke kisi empat video. Pelajari kapan suatu pilihan menjadi playlist.",
+  "keywords": [
+    "memutar banyak video di Mac",
+    "menonton dua video secara berdampingan",
+    "jaringan empat video"
+  ],
+  "summary": "Letakkan dua sudut kamera dalam satu jendela Mac. Anda dapat menjeda pengambilan gambar referensi sementara pengambilan gambar referensi lainnya terus diputar, menonaktifkan satu soundtrack, atau memulai dan menghentikan setiap panel secara bersamaan.",
+  "answer": "Tekan ⇧⌘L untuk memilih tata letak dua kolom. Tekan ⌘O, Command -klik dua file video, lalu klik Buka. Masing-masing mendapat panelnya sendiri. Gunakan spasi untuk video yang dipilih dan ⌘Return untuk semua video.",
+  "steps": [
+    {
+      "title": "Pilih dua panel berdampingan",
+      "description": "Buka Split Screen Player dan tekan Shift-Command-L ( ⇧⌘L ). Di pemilih tata letak, tekan 2 untuk memfilter menurut jumlah panel. Pilih thumbnail kedua di baris pertama, yang memiliki dua kolom sama besar.",
+      "image": {
+        "src": "/images/mac/layout-picker.webp",
+        "width": 1080,
+        "height": 545,
+        "alt": "Tersedia pemilih tata letak Mac dengan pengaturan dua kolom",
+        "caption": "Pemisah vertikal pada thumbnail memberikan kolom tersendiri pada setiap video."
+      }
+    },
+    {
+      "title": "Buka kedua file untuk ruang kerja",
+      "description": "Tekan ⌘O. Di pemilih file macOS, tahan Command sambil mengklik dua file video, lalu klik Buka. Dengan dua klip dan dua panel, satu video muncul di setiap sisi.",
+      "detail": "Untuk mengganti satu sudut saja, gerakkan penunjuk ke panel tersebut, tekan ⇧⌘O, dan pilih satu file. Memilih beberapa video melalui perintah khusus panel ini akan membuat daftar putar untuk panel tersebut.",
+      "image": {
+        "src": "/images/mac/file-picker.webp",
+        "width": 1056,
+        "height": 672,
+        "alt": "Swing A.mov dan Swing B.mov dipilih bersama-sama di pemilih file macOS",
+        "caption": "Buka picker dengan ⌘O ketika Anda ingin mengisi beberapa panel."
+      }
+    },
+    {
+      "title": "Kontrol satu sudut atau keduanya",
+      "description": "Pindahkan penunjuk ke video atau tekan 1 atau 2 untuk memilih panelnya. Jika kontrol tertaut dinonaktifkan, bilah spasi akan menjeda atau melanjutkan video tersebut. Tekan M pada sudut yang ingin Anda bisukan sehingga Anda hanya mendengar soundtrack lainnya.",
+      "detail": "Tekan ⌘Return untuk menjeda semua video jika ada yang diputar. Tekan lagi setelah semua dijeda untuk memulainya bersama-sama."
+    },
+    {
+      "title": "Tambahkan dua sudut lagi dalam kotak",
+      "description": "Buka lagi pemilih tata letak dengan ⇧⌘L, tekan 4, dan pilih kisi dua-dua. Pindahkan penunjuk ke setiap panel kosong dan gunakan ⇧⌘O untuk menambahkan klip baru satu per satu.",
+      "image": {
+        "src": "/images/mac/four-videos.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Empat video disusun dalam kotak dua-dua dalam satu jendela Mac",
+        "caption": "Setiap panel di grid memiliki video dan kontrolnya sendiri."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Simpan pengaturan yang sering Anda gunakan",
+    "featuresIntro": "Tinjauan empat sudut dan antrian pengambilan menggunakan bagian berbeda dari ruang kerja yang sama.",
+    "features": [
+      {
+        "title": "Pertahankan antrian dalam satu panel",
+        "description": "Simpan referensi di sebelah kiri. Di sebelah kanan, buka beberapa pengambilan dengan ⇧⌘O. Gunakan ⌘← atau ⌘→ di panel tersebut untuk beralih antar pengambilan sementara referensi tetap ada."
+      },
+      {
+        "title": "Simpan ruang kerja",
+        "description": "Klik bintang “Favorit” di toolbar untuk menyimpan video dan tata letaknya. Menyimpan favorit itu gratis. Memulihkannya dari “Daftar Favorit” memerlukan VIP."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Mengapa kedua video saya diputar satu demi satu?",
+        "answer": "Mereka berbagi playlist satu panel. Pilih tata letak dua panel dan buka kembali kedua file dengan ⌘O dari ruang kerja. Anda juga dapat membuka satu file di setiap panel kosong."
+      },
+      {
+        "question": "Bagaimana cara saya kembali ke tindakan yang sama di dua sudut?",
+        "answer": "Jika perekaman video dimulai pada waktu yang berbeda, pilih peristiwa yang terlihat di kedua klip dan tetapkan “Titik Sinkron” di masing-masing klip. Panduan sinkronisasi Mac menunjukkan langkah-langkahnya."
+      },
+      {
+        "question": "Bagaimana cara melihat semua pintasan keyboard Mac?",
+        "answer": "Tekan ⌘/ untuk membuka “Pintasan Papan Ketik”. Telusuri tindakan yang Anda perlukan, seperti volume, tata letak, atau putar/jeda semua."
+      }
+    ],
+    "closingTitle": "Cobalah dengan dua klip dari Mac Anda",
+    "closingDescription": "Mulailah dengan referensi dan satu sudut lainnya. Tambahkan lebih banyak panel saat Anda membutuhkannya."
+  },
+  "_translation": {
+    "sourceDigest": "a6123e515e68d7d31210754d3dbdc7688c05145048c3806b76e5aa26e8ade96f",
+    "method": "machine-assisted"
+  }
+}

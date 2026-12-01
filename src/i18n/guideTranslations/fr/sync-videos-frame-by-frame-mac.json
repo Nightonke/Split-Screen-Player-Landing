@@ -1,0 +1,91 @@
+{
+  "slug": "sync-videos-frame-by-frame-mac",
+  "platform": "mac",
+  "topic": "comparison",
+  "relatedFeature": "video-sync-comparison",
+  "relatedSlugs": [
+    "play-multiple-videos-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Comparaison vidéo",
+  "title": "Comment synchroniser deux vidéos et les comparer image par image sur Mac",
+  "seoTitle": "Synchronisez deux vidéos avec des heures de début différentes sur Mac",
+  "metaDescription": "Alignez deux enregistrements vidéo Mac sur le même événement visible, prévisualisez le timing, puis parcourez les angles synchronisés, une image à la fois.",
+  "keywords": [
+    "synchroniser deux vidéos Mac",
+    "comparer les vidéos image par image",
+    "points de synchronisation"
+  ],
+  "summary": "Deux enregistrements peuvent montrer le même swing de golf même si les caméras démarrent à quelques secondes d'intervalle. Utilisez l’instant du contact avec la balle comme référence dans chaque clip, puis inspectez les cadres de chaque côté.",
+  "answer": "Ouvrez deux vidéos locales côte à côte, utilisez « Point de synchro » dans chaque vidéo pour marquer le même événement et appliquez « Lecture synchronisée ». Dans l’espace de travail, ⌥← et ⌥→ reculent ou avancent avec le groupe aligné.",
+  "note": "« Point de synchro » nécessite VIP. Utilisez deux clips locaux que le lecteur système peut lire, tels que des enregistrements H.264 MP4 ou MOV.",
+  "steps": [
+    {
+      "title": "Recherchez un événement que vous pouvez voir dans les deux clips",
+      "description": "Choisissez une disposition en deux colonnes avec ⇧⌘L et ouvrez vos deux enregistrements vidéo avec ⌘O. Recherchez un événement court et indubitable dans les deux vues. Pour un swing, essayez la première image dans laquelle la balle se déplace."
+    },
+    {
+      "title": "Marquez le cadre de référence de chaque enregistrement vidéo",
+      "description": "Cliquez sur « Point de synchro » dans la barre d'outils supérieure pour ouvrir « Groupes de synchronisation ». Si le contrôle est manquant, ouvrez Plus, choisissez « Personnaliser la barre d'outils » et ajoutez « Point de synchro ». Chaque enregistrement vidéo a sa propre ligne et son propre curseur.",
+      "detail": "Faites glisser le premier curseur près du contact, puis cliquez sur − 1 Frame ou + 1 Frame jusqu'à ce que vous trouviez l'image exacte. Répétez l’opération pour le deuxième enregistrement. Son heure peut être différente même lorsque l'image montre le même événement.",
+      "image": {
+        "src": "/images/mac/sync-points.webp",
+        "width": 1060,
+        "height": 680,
+        "alt": "Le panneau Mac « Groupes de synchronisation » avec un aperçu et un point de synchronisation séparés pour chaque enregistrement de golf",
+        "caption": "Définissez la référence pour chaque enregistrement vidéo sur sa propre chronologie."
+      }
+    },
+    {
+      "title": "Aperçu de la démarche et du suivi",
+      "description": "Cliquez sur « Aperçu de l’alignement » pour lire les clips autour de leurs points de synchronisation. Regardez le club de golf s'approcher de la balle. Si un côté a déjà dépassé l'impact lorsque l'autre l'atteint, arrêtez l'aperçu et ajustez cette ligne d'un cadre.",
+      "detail": "Lorsque l'événement s'aligne, activez « Lecture synchronisée » et cliquez sur « Appliquer » pour revenir à l'espace de travail."
+    },
+    {
+      "title": "Inspecter les cadres voisins",
+      "description": "Mettez les vidéos en pause au moment de l'action et sélectionnez un volet. Appuyez sur Option – Flèche gauche ( ⌥← ) pour reculer d'une image ou Option – Flèche droite ( ⌥→ ) pour avancer. La vidéo sélectionnée définit le pas et son partenaire synchronisé suit au décalage enregistré.",
+      "detail": "Lisez l'image de chaque côté. Pour un swing de golf, vérifiez la position du club de golf juste avant le contact et le mouvement de la balle sur le frame suivant.",
+      "image": {
+        "src": "/images/mac/synced-swings.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Deux enregistrements de swing de golf côte à côte aux étapes correspondantes du mouvement",
+        "caption": "Les vidéos conservent leurs horodatages d'origine tandis que leurs points de synchronisation alignent l'action."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Revisitez le moment qui compte",
+    "featuresIntro": "Conservez une référence que vous pouvez identifier sous les deux angles. Un horodatage seul suffit rarement à reconnaître à nouveau l’action.",
+    "features": [
+      {
+        "title": "Choisir une deuxième référence pour un autre mouvement",
+        "description": "Dans « Groupes de synchronisation », ajoutez un autre groupe et définissez des points pour un événement différent, comme le haut du backswing. Changez de groupe pour revenir à l’alignement précédent."
+      },
+      {
+        "title": "Examiner les prises indépendantes",
+        "description": "Lorsque vous comparez deux performances différentes, alignez l'événement que vous étudiez. Un deuxième swing plus rapide peut atteindre son terme plus tôt, même après que les deux impacts se soient alignés."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Les deux horodatages doivent-ils correspondre ?",
+        "answer": "Ils peuvent différer. Si la balle se déplace à 2.4 secondes dans un enregistrement et 5.1 secondes dans l'autre, utilisez ces temps respectifs. Le groupe conserve le décalage 2.7 secondes."
+      },
+      {
+        "question": "Pourquoi la touche fléchée saute-t-elle plusieurs secondes ?",
+        "answer": "Les flèches gauche et droite utilisent votre intervalle de saut. Maintenez la touche Option enfoncée tout en appuyant sur la flèche pour une seule image. Dans le panneau « Groupes de synchronisation », utilisez ses boutons −1 Frame et +1 Frame."
+      },
+      {
+        "question": "Pourquoi « Point de synchro » n'est-il pas disponible pour l'un de mes fichiers?",
+        "answer": "Attendez que les deux vidéos se chargent dans des volets séparés. La synchronisation de précision nécessite deux vidéos gérées par le lecteur système. Les fichiers nécessitant un décodeur alternatif et les vidéos intégrées dans une page Web ne sont pas concernés par ce flux de travail."
+      }
+    ],
+    "closingTitle": "Comparez le même mouvement sous deux angles de caméra",
+    "closingDescription": "Ouvrez une paire d'enregistrements locaux et choisissez un moment visible dans les deux."
+  },
+  "_translation": {
+    "sourceDigest": "9bf15578db101bc723f2eb19094b2089f616c2cb1524aaacac03617f6121872b",
+    "method": "machine-assisted"
+  }
+}

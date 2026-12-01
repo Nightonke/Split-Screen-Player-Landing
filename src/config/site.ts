@@ -12,7 +12,7 @@ export const siteConfig = {
 
 	/** Brief app description shown in the hero section and meta tags */
 	description:
-		`Play, compare, sync, and export multiple videos on iPhone, iPad, or Android. Watch up to ${appFacts.maxVideos} videos, choose from ${appFacts.layoutCount} layouts, and turn split-screen views into shareable videos.`,
+		`Play, sync, and compare up to ${appFacts.maxVideos} videos on Mac, iPhone, iPad, and Android. Choose from ${appFacts.macLayoutCount} layouts on Mac or ${appFacts.layoutCount} on mobile.`,
 
 	/** SEO keywords for better search engine visibility */
 	keywords: [

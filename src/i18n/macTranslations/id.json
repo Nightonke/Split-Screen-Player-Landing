@@ -1,0 +1,42 @@
+{
+  "title": "Putar banyak video di Mac Anda",
+  "intro": "Buka video yang diambil dari sudut berbeda, pengambilan berbeda, atau pelajaran video dalam satu jendela. Kontrol setiap video secara terpisah atau putar semuanya secara bersamaan.",
+  "requirements": "macOS 12 atau lebih baru · Unduh gratis · Pembelian dalam aplikasi bersifat opsional",
+  "heroAlt": "Empat video dalam jendela Mac dua-dua dengan toolbar pemutaran di atasnya.",
+  "setup": "Buka dua video pertama Anda",
+  "syncTitle": "Bandingkan momen yang sama dalam dua rekaman",
+  "syncBody": "Jeda setiap klip saat tongkat golf memukul bola. Tetapkan “Titik Sinkron” di setiap video, lalu putar pasangan tersebut bersama-sama. Dampaknya tetap selaras meskipun perekaman video dimulai pada waktu yang berbeda. “Titik Sinkron” memerlukan VIP.",
+  "syncGuide": "Ikuti panduan bingkai demi bingkai",
+  "syncCaption": "Dua ayunan golf sejajar saat terjadi benturan pada pemutar Mac.",
+  "keysTitle": "Kontrol video yang dipilih atau seluruh jendela",
+  "keys": [
+    "Pilih panel",
+    "Putar atau jeda video yang dipilih",
+    "Mundur atau maju satu frame",
+    "Putar atau jeda semua video"
+  ],
+  "layoutTitle": "Pilih tata letak untuk rekaman Anda",
+  "layoutBody": "Mulailah dengan dua klip berdampingan. Untuk melihat lebih banyak sudut, pilih salah satu dari 67 tata letak prasetel atau buat sendiri. Anda dapat memutar hingga 36 video dalam satu jendela. Kinerja pemutaran bergantung pada Mac Anda dan file video.",
+  "mixedTitle": "Simpan referensi di samping video",
+  "mixedBody": "Biarkan pelajaran diputar selagi Anda menggulir catatannya di panel berikutnya. Video, gambar, PDF, dan halaman web dapat berbagi jendela.",
+  "mixedAlt": "Halaman web terbuka di samping dua video yang diputar di Split Screen Player di Mac.",
+  "saveTitle": "Lanjutkan dari bagian terakhir yang Anda tinggalkan",
+  "saveBody": "Simpan tata letak, sumbernya, dan posisi pemutaran sebagai penanda. Beri nama agar Anda dapat membuka kembali perbandingan yang sama nanti.",
+  "saveAlt": "Panel bookmark mencantumkan video yang disimpan, web, dan ruang kerja perbandingan.",
+  "hubTitle": "Panduan untuk Mac, iPhone, iPad, dan Android",
+  "faq": [
+    {
+      "question": "Apakah pembelian VIP iPhone atau iPad saya berfungsi di Mac?",
+      "answer": "Ya. Masuk ke Mac App Store dengan Apple Account yang sama dengan yang Anda gunakan untuk membeli VIP. Buka layar keanggotaan di aplikasi Mac dan pilih Pulihkan Pembelian."
+    },
+    {
+      "question": "Bisakah saya menyimpan ruang kerja saya secara gratis?",
+      "answer": "Menyimpan bookmark itu gratis. Membuka kembali ruang kerja yang disimpan dengan satu klik memerlukan VIP."
+    },
+    {
+      "question": "Bisakah aplikasi Mac mengekspor layar terbagi sebagai satu video?",
+      "answer": "Edisi Mac mendukung pemutaran langsung dan perbandingan. Ekspor video layar terpisah tersedia di iPhone, iPad, dan Android."
+    }
+  ],
+  "spaceKey": "Spasi"
+}

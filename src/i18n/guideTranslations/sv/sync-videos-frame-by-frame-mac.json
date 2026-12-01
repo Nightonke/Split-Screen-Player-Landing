@@ -1,0 +1,91 @@
+{
+  "slug": "sync-videos-frame-by-frame-mac",
+  "platform": "mac",
+  "topic": "comparison",
+  "relatedFeature": "video-sync-comparison",
+  "relatedSlugs": [
+    "play-multiple-videos-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Videojämförelse",
+  "title": "Hur man synkroniserar två videor och jämför dem bildruta för bildruta på Mac",
+  "seoTitle": "Synkronisera två videor med olika starttider på Mac",
+  "metaDescription": "Rikta in två Mac -videoinspelningar vid samma synliga händelse, förhandsgranska timingen och stega sedan genom de synkroniserade vinklarna en bildruta i taget.",
+  "keywords": [
+    "synkronisera två videor Mac",
+    "jämför videor bildruta för bildruta",
+    "synkpunkter"
+  ],
+  "summary": "Två inspelningar kan visa samma golfsving även om kamerorna startade med sekunders mellanrum. Använd ögonblicket av bollkontakt som referens i varje klämma, inspektera sedan ramarna på vardera sidan.",
+  "answer": "Öppna två lokala videor sida vid sida, använd \" Synkpunkt \" i varje video för att markera samma händelse och tillämpa \" Synkroniserad uppspelning \". I arbetsytan stegar ⌥← och ⌥→ bakåt eller framåt med gruppen inriktad.",
+  "note": "\" Synkpunkt \" kräver VIP. Använd två lokala klipp som systemspelaren kan spela upp, till exempel H.264 MP4 eller MOV inspelningar.",
+  "steps": [
+    {
+      "title": "Hitta en händelse du kan se i båda klippen",
+      "description": "Välj en layout med två kolumner med ⇧⌘L och öppna dina två videoinspelningar med ⌘O. Leta efter en kort, omisskännlig händelse i båda vyerna. För en sving, prova den första ramen där bollen rör sig."
+    },
+    {
+      "title": "Markera varje videoinspelnings referensram",
+      "description": "Klicka på \" Synkpunkt \" i det övre verktygsfältet för att öppna \" Synkroniseringsgrupper \". Om kontrollen saknas, öppna Mer, välj \" Anpassa verktygsfältet \" och lägg till \" Synkpunkt \". Varje videoinspelning har sin egen rad och skjutreglage.",
+      "detail": "Dra det första skjutreglaget nära kontakten och klicka sedan på − 1 ram eller + 1 ram tills du hittar den exakta bilden. Upprepa för den andra inspelningen. Tiden kan vara annorlunda även när bilden visar samma händelse.",
+      "image": {
+        "src": "/images/mac/sync-points.webp",
+        "width": 1060,
+        "height": 680,
+        "alt": "Mac -panelen \" Synkroniseringsgrupper \" med en separat förhandsgranskning och synkpunkt för varje golfinspelning",
+        "caption": "Ställ in referensen för varje videoinspelning på sin egen tidslinje."
+      }
+    },
+    {
+      "title": "Förhandsgranska tillvägagångssättet och uppföljningen",
+      "description": "Klicka på \" Förhandsvisa justeringen \" för att spela upp klippen runt deras synkpunkter. Se golfklubben närma sig bollen. Om den ena sidan redan har passerat när den andra når den, stoppa förhandsvisningen och justera den raden med en ram.",
+      "detail": "När händelsen raderas, slå på \" Synkroniserad uppspelning \" och klicka på \" Tillämpa \" för att återgå till arbetsytan."
+    },
+    {
+      "title": "Inspektera intilliggande ramar",
+      "description": "Pausa videorna vid åtgärden och välj en ruta. Tryck på Option – Vänsterpil ( ⌥← ) för att gå tillbaka en bildruta eller Option – Högerpil ( ⌥→ ) för att gå framåt. Den valda videon ställer in steget och dess synkroniserade partner följer med vid den sparade offseten.",
+      "detail": "Läs bilden på varje sida. För en golfsving, kontrollera golfklubbans position precis före kontakt och bollens rörelse på nästa ram.",
+      "image": {
+        "src": "/images/mac/synced-swings.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Två golfsvinginspelningar sida vid sida i motsvarande stadier av rörelsen",
+        "caption": "Videorna behåller sina ursprungliga tidsstämplar medan deras synkroniseringspunkter anpassar åtgärden."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Återbesök ögonblicket som betyder något",
+    "featuresIntro": "Håll en referens som du kan identifiera i båda vinklarna. Enbart en tidsstämpel räcker sällan för att känna igen handlingen igen.",
+    "features": [
+      {
+        "title": "Välj en andra referens för en annan rörelse",
+        "description": "I \" Synkroniseringsgrupper \", lägg till en annan grupp och ställ in punkter för en annan händelse, till exempel toppen av backswingen. Byt grupp för att återgå till den tidigare justeringen."
+      },
+      {
+        "title": "Granska oberoende tar",
+        "description": "När du jämför två olika föreställningar, anpassa händelsen du studerar. En snabbare andra sving kan nå sitt mål snabbare även efter att båda stötarna är i linje."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Måste de två tidsstämplarna matcha?",
+        "answer": "De kan skilja sig åt. Om bollen rör sig vid 2.4 sekunder i en inspelning och 5.1 sekunder i den andra, använd dessa respektive tider. Gruppen behåller 2.7 sekunders offset."
+      },
+      {
+        "question": "Varför hoppar piltangenten över flera sekunder?",
+        "answer": "Vänster och höger pilar använder ditt överhoppningsintervall. Håll ned Option tangenten samtidigt som du trycker på pilen för en enskild bildruta. I panelen \" Synkroniseringsgrupper \" använder du dess knappar −1 ram och +1 ram."
+      },
+      {
+        "question": "Varför är \" Synkpunkt \" inte tillgänglig för en av mina filer?",
+        "answer": "Vänta tills båda videorna laddas i separata rutor. Precisionssynkronisering behöver två videor som hanteras av systemspelaren. Filer som behöver den alternativa avkodaren och videor inbäddade på en webbsida ligger utanför detta arbetsflöde."
+      }
+    ],
+    "closingTitle": "Jämför samma rörelse från två kameravinklar",
+    "closingDescription": "Öppna ett par lokala inspelningar och välj ett ögonblick som är synligt i båda."
+  },
+  "_translation": {
+    "sourceDigest": "9bf15578db101bc723f2eb19094b2089f616c2cb1524aaacac03617f6121872b",
+    "method": "machine-assisted"
+  }
+}

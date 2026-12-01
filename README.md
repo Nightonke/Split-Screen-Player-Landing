@@ -1,6 +1,6 @@
 # Split Screen Player Landing
 
-Official multilingual static landing page for Split Screen Player, an iOS app for playing, comparing, synchronizing, and exporting multiple videos on iPhone and iPad.
+Official multilingual static landing page for Split Screen Player, a multi-video player for Mac, iPhone, iPad, and Android.
 
 The site is built with Astro, React, TypeScript, and Tailwind CSS, then deployed to GitHub Pages at https://splitscreenplayer.com.
 
@@ -11,7 +11,8 @@ The site is built with Astro, React, TypeScript, and Tailwind CSS, then deployed
 - Updated: August 3, 2026
 - Rating copy: 4.9 / 166 ratings
 - Google Play rating: 4.5 / 23 reviews (displayed separately from App Store ratings)
-- Core message: play, compare, sync, and export up to 36 videos with 144 layouts
+- Mobile editions: play, compare, sync, and export up to 36 videos with 144 layouts
+- Mac edition: macOS 12 or later, 67 preset layouts, up to 36 videos, keyboard controls, sync and frame comparison. The Mac App Store link uses `?platform=mac`. Split-screen video export is available on mobile.
 - New release highlight: IPTV / Xtream Codes live channel support
 
 ## Languages
@@ -20,13 +21,15 @@ Core pages cover all 39 language editions supported by NVideo. English remains a
 
 The single locale registry is `src/i18n/localeRegistry.json`. It includes native labels, browser-language matching, HTML/SEO language codes and reading direction. `en-US` uses generic English `hreflang="en"`; the Filipino route stays `/fil/` and uses the supported Google language annotation `tl`. Arabic, Persian, Hebrew and Urdu use RTL layouts.
 
-Every edition includes the homepage, five feature pages, three use-case pages, a guide entry page, privacy and terms (12 core pages). The original nine editions retain 63 translated guides each. All 39 editions now include the three priority tutorials below, adding 90 guide pages across the other 30 editions. The site contains 657 guide pages and 1,125 content URLs in the sitemap; the Android redirect and 404 are separate utility pages.
+Every edition includes 13 core pages, including its own Mac overview. All 39 overviews link to local editions of both illustrated Mac tutorials. The original nine catalogs contain 65 guides each. The other 30 contain the two Mac tutorials and three mobile tutorials listed below. The site contains 735 guide pages and 1,242 content URLs in the sitemap. The Android redirect and 404 are separate utility pages.
 
+- Playing multiple videos side by side on Mac (`play-multiple-videos-mac`)
+- Synchronizing two videos and comparing frames on Mac (`sync-videos-frame-by-frame-mac`)
 - Playing multiple videos on iPhone / iPad (`play-multiple-videos-iphone-ipad`)
 - Playing multiple videos on Android (`play-multiple-videos-android`)
 - Watching two YouTube videos on iPhone / iPad (`watch-two-youtube-videos-iphone-ipad`)
 
-This first tutorial batch was selected from Search Console on November 5, 2026. Together, these topics contributed 648 of 806 guide-section clicks in the available 28-day report (October 6–November 2), aggregated across language URLs. The remaining 60 tutorial topics retain their existing nine languages.
+The three mobile tutorials were selected from Search Console on November 5, 2026. Together, these topics contributed 648 of 806 guide-section clicks in the available 28-day report (October 6–November 2), aggregated across language URLs. The remaining 60 tutorial topics retain their existing nine languages.
 
 Language selection uses crawlable links and an optional suggestion; visiting a URL never automatically redirects to another language. Each translated page has its own canonical URL and reciprocal alternates only for published equivalents.
 

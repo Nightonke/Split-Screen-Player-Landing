@@ -1,0 +1,91 @@
+{
+  "slug": "sync-videos-frame-by-frame-mac",
+  "platform": "mac",
+  "topic": "comparison",
+  "relatedFeature": "video-sync-comparison",
+  "relatedSlugs": [
+    "play-multiple-videos-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Videovergelijking",
+  "title": "Hoe twee video's te synchroniseren en ze frame voor frame te vergelijken op Mac",
+  "seoTitle": "Synchroniseer twee video's met verschillende starttijden op Mac",
+  "metaDescription": "Lijn twee Mac -video-opnamen uit op dezelfde zichtbare gebeurtenis, bekijk een voorbeeld van de timing en blader vervolgens frame voor frame door de gesynchroniseerde hoeken.",
+  "keywords": [
+    "synchroniseer twee video's Mac",
+    "vergelijk video's frame voor frame",
+    "synchronisatiepunten"
+  ],
+  "summary": "Twee opnames kunnen dezelfde golfswing tonen, zelfs als de camera's enkele seconden na elkaar zijn gestart. Gebruik het moment van balcontact als referentie in elke clip en inspecteer vervolgens de frames aan beide kanten.",
+  "answer": "Open twee lokale video's naast elkaar, gebruik \" Syncpunt \" in elke video om dezelfde gebeurtenis te markeren en pas \" Gesynchroniseerd afspelen \" toe. In de werkruimte stappen ⌥← en ⌥→ achteruit of vooruit terwijl de groep op één lijn ligt.",
+  "note": "“Syncpunt” vereist VIP. Gebruik twee lokale clips die de systeemspeler kan afspelen, zoals H.264 MP4 of MOV opnames.",
+  "steps": [
+    {
+      "title": "Zoek een evenement dat je in beide clips kunt zien",
+      "description": "Kies een lay-out met twee kolommen met ⇧⌘L en open je twee video-opnamen met ⌘O. Zoek in beide weergaven naar een korte, onmiskenbare gebeurtenis. Probeer voor een swing het eerste frame waarin de bal beweegt."
+    },
+    {
+      "title": "Markeer het referentieframe van elke video-opname",
+      "description": "Klik op “Syncpunt” in de bovenste werkbalk om “Synchronisatiegroepen” te openen. Als het besturingselement ontbreekt, opent u Meer, kiest u “Werkbalk aanpassen” en voegt u “Syncpunt” toe. Elke video-opname heeft zijn eigen rij en schuifregelaar.",
+      "detail": "Sleep de eerste schuifregelaar naar het contact en klik vervolgens op − 1 Frame of + 1 Frame totdat u de exacte afbeelding vindt. Herhaal dit voor de tweede opname. De tijd kan verschillen, zelfs als de afbeelding dezelfde gebeurtenis toont.",
+      "image": {
+        "src": "/images/mac/sync-points.webp",
+        "width": 1060,
+        "height": 680,
+        "alt": "Het Mac “Synchronisatiegroepen” paneel met een apart voorbeeld en synchronisatiepunt voor elke golfopname",
+        "caption": "Stel de referentie voor elke video-opname in op een eigen tijdlijn."
+      }
+    },
+    {
+      "title": "Een voorproefje van de aanpak en het vervolg",
+      "description": "Klik op “Uitlijning bekijken” om de clips rond hun synchronisatiepunten af ​​te spelen. Kijk hoe de golfclub de bal nadert. Als de ene kant al voorbij de impact is wanneer de andere kant de impact bereikt, stop dan het voorbeeld en pas die rij een frame aan.",
+      "detail": "Wanneer de gebeurtenis op een rij staat, schakelt u “Gesynchroniseerd afspelen” in en klikt u op “Toepassen” om terug te keren naar de werkruimte."
+    },
+    {
+      "title": "Inspecteer aangrenzende frames",
+      "description": "Pauzeer de video's bij de actie en selecteer één paneel. Druk op Option – Pijl naar links ( ⌥← ) om een ​​frame terug te gaan of Option – Pijl naar rechts ( ⌥→ ) om vooruit te gaan. De geselecteerde video bepaalt de stap en de gesynchroniseerde partner volgt op de opgeslagen offset.",
+      "detail": "Lees de afbeelding aan elke kant. Controleer bij een golfswing de positie van de golfclub vlak voor het contact en de beweging van de bal bij het volgende frame.",
+      "image": {
+        "src": "/images/mac/synced-swings.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Twee golfswingopnamen naast elkaar in overeenkomstige fasen van de beweging",
+        "caption": "De video's behouden hun oorspronkelijke tijdstempels, terwijl hun synchronisatiepunten de actie op één lijn brengen."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Ga terug naar het moment dat ertoe doet",
+    "featuresIntro": "Bewaar een referentie die u vanuit beide hoeken kunt identificeren. Een tijdstempel alleen is zelden voldoende om de actie opnieuw te herkennen.",
+    "features": [
+      {
+        "title": "Kies een tweede referentie voor een ander uurwerk",
+        "description": "Voeg in “Synchronisatiegroepen” nog een groep toe en stel punten in voor een ander evenement, zoals de bovenkant van de backswing. Wissel van groep om terug te keren naar de eerdere uitlijning."
+      },
+      {
+        "title": "Beoordeel onafhankelijke opnames",
+        "description": "Wanneer u twee verschillende uitvoeringen vergelijkt, zorg er dan voor dat de gebeurtenis die u bestudeert op één lijn ligt. Een snellere tweede zwaai kan eerder zijn einde bereiken, zelfs nadat beide impacts op één lijn liggen."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Moeten de twee tijdstempels overeenkomen?",
+        "answer": "Ze kunnen verschillen. Als de bal in de ene opname 2.4 seconden beweegt en in de andere 5.1 seconden, gebruik dan die respectievelijke tijden. De groep behoudt de offset van 2.7 seconden."
+      },
+      {
+        "question": "Waarom slaat de pijltjestoets enkele seconden over?",
+        "answer": "Pijl-links en pijl-rechts gebruiken uw skip-interval. Houd de Option -toets ingedrukt terwijl u op de pijl drukt voor een enkel frame. Gebruik in het paneel “Synchronisatiegroepen” de knoppen −1 Frame en +1 Frame."
+      },
+      {
+        "question": "Waarom is “Syncpunt” niet beschikbaar voor een van mijn bestanden?",
+        "answer": "Wacht tot beide video's in afzonderlijke vensters zijn geladen. Voor precisiesynchronisatie zijn twee video's nodig die door de systeemspeler worden afgehandeld. Bestanden waarvoor de alternatieve decoder nodig is en video's die in een webpagina zijn ingesloten, vallen buiten deze workflow."
+      }
+    ],
+    "closingTitle": "Vergelijk dezelfde beweging vanuit twee camerahoeken",
+    "closingDescription": "Open een paar lokale opnames en kies een moment dat in beide zichtbaar is."
+  },
+  "_translation": {
+    "sourceDigest": "9bf15578db101bc723f2eb19094b2089f616c2cb1524aaacac03617f6121872b",
+    "method": "machine-assisted"
+  }
+}

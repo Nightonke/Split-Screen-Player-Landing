@@ -9,7 +9,7 @@ const locales = Object.keys(registry);
 const site = "https://splitscreenplayer.com";
 const route = (locale, page = "") => `${locale === "en-US" ? "/" : `/${locale}/`}${page ? `${page}/` : ""}`;
 const directories = async name => (await readdir(path.join(dist, name), { withFileTypes: true })).filter(item => item.isDirectory()).map(item => `${name}/${item.name}`);
-const corePages = ["", "privacy", "terms", "guides", ...await directories("features"), ...await directories("use-cases")];
+const corePages = ["", "mac", "privacy", "terms", "guides", ...await directories("features"), ...await directories("use-cases")];
 const sitemap = (await Promise.all((await readdir(dist)).filter(name => /^sitemap.*\.xml$/.test(name)).map(name => readFile(path.join(dist, name), "utf8")))).join("\n");
 const attrs = tag => Object.fromEntries([...tag.matchAll(/([\w:-]+)="([^"]*)"/g)].map(match => [match[1], match[2]]));
 const errors = [];
@@ -33,6 +33,25 @@ for (const locale of locales) {
     assert(/<title>[^<]+<\/title>/.test(html), `${pathname}: missing title`);
     const description = [...html.matchAll(/<meta\s[^>]+>/g)].map(match => attrs(match[0])).find(tag => tag.name === "description");
     assert(description?.content?.trim(), `${pathname}: missing description`);
+    if (page === "" || page === "mac") {
+      assert(html.includes('href="https://apps.apple.com/app/id6758291951?platform=mac"'), `${pathname}: missing Mac store download`);
+      if (page === "") {
+        const overview = route(locale, "mac");
+        assert(html.includes(`href="${overview}"`), `${pathname}: missing Mac overview link`);
+      } else {
+        assert(html.includes('macOS 12') && html.includes("67"), `${pathname}: missing Mac requirements or layouts`);
+        for (const slug of ["play-multiple-videos-mac", "sync-videos-frame-by-frame-mac"]) {
+          assert(html.includes(`href="${route(locale, `guides/${slug}`)}"`), `${pathname}: missing localized Mac tutorial ${slug}`);
+        }
+        for (const tag of html.matchAll(/<(?:img|source)\s[^>]+>/g)) {
+          const src = attrs(tag[0]).src;
+          if (src?.startsWith("/images/mac/")) {
+            try { await access(path.join(dist, src)); }
+            catch { errors.push(`${pathname}: missing Mac media ${src}`); }
+          }
+        }
+      }
+    }
     assert(!/window\.location\.replace|location\.assign/.test(html), `${pathname}: automatic language redirect`);
     assert(!/ZXQ\d|XQZ|>undefined<|>\[object Object\]</.test(html), `${pathname}: unresolved copy`);
     assert(sitemap.includes(`<loc>${site}${pathname}</loc>`), `${pathname}: missing sitemap entry`);
@@ -71,4 +90,4 @@ for (const locale of locales) {
   }
 }
 if (errors.length) throw new Error(errors.join("\n"));
-console.log(`Core checks passed: ${corePages.length * locales.length} pages (${corePages.length} × ${locales.length} locales), canonicals, alternates, directions and internal links.`);
+console.log(`Core checks passed: ${corePages.length * locales.length} pages across ${locales.length} locales, canonicals, alternates, directions and internal links.`);

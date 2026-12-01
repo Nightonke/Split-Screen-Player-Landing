@@ -1,6 +1,7 @@
 ---
 import type { LanguageLink } from "@/types/content";
 import LanguagePicker from "../LanguagePicker.astro";
+import { appFacts } from "@config/appFacts";
 
 interface Props {
 	name: string;
@@ -53,6 +54,7 @@ const year = new Date().getFullYear();
 					<a href={termsHref}>{termsLabel}</a>
 					<a href={storeHref} target="_blank" rel="noopener noreferrer">{googlePlayHref ? "iPhone / iPad · App Store" : getAppLabel}</a>
 					{googlePlayHref && <a href={googlePlayHref} target="_blank" rel="noopener noreferrer">Android · Google Play</a>}
+					<a href={appFacts.macAppStoreUrl} target="_blank" rel="noopener noreferrer">Mac App Store</a>
 				</div>
 				<LanguagePicker languageLinks={languageLinks} placement="footer" />
 			</nav>

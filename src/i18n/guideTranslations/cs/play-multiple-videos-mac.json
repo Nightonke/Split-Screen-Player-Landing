@@ -1,0 +1,96 @@
+{
+  "slug": "play-multiple-videos-mac",
+  "platform": "mac",
+  "topic": "playback",
+  "relatedFeature": "multi-video-player",
+  "relatedSlugs": [
+    "sync-videos-frame-by-frame-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Přehrávání více videí",
+  "title": "Jak přehrávat dvě nebo více videí najednou na Mac",
+  "seoTitle": "Jak přehrávat více videí vedle sebe na Mac",
+  "metaDescription": "Otevřete dvě místní videa vedle sebe na Mac, každé z nich ovládejte z klávesnice a přepněte na mřížku se čtyřmi videy. Zjistěte, kdy se z výběru stane seznam skladeb.",
+  "keywords": [
+    "přehrávat více videí na Mac",
+    "sledujte dvě videa vedle sebe",
+    "mřížka se čtyřmi videy"
+  ],
+  "summary": "Umístěte dva úhly kamery do jednoho okna Mac. Referenční snímek můžete pozastavit, zatímco druhý stále hraje, ztlumit jednu zvukovou stopu nebo spustit a zastavit každý panel společně.",
+  "answer": "Stiskněte ⇧⌘L pro výběr rozvržení se dvěma sloupci. Stiskněte ⌘O, Command a klikněte na dva soubory videa a poté klikněte na Otevřít. Každý dostane svůj vlastní panel. Pro vybrané video použijte mezerník a pro všechna videa ⌘Return.",
+  "steps": [
+    {
+      "title": "Vyberte dva panely vedle sebe",
+      "description": "Otevřete Split Screen Player a stiskněte Shift-Command-L ( ⇧⌘L ). Ve výběru rozvržení stiskněte 2 pro filtrování podle počtu panelů. Vyberte druhou miniaturu v prvním řádku, tu se dvěma stejnými sloupci.",
+      "image": {
+        "src": "/images/mac/layout-picker.webp",
+        "width": 1080,
+        "height": 545,
+        "alt": "K dispozici je výběr rozvržení Mac s dvousloupcovým uspořádáním",
+        "caption": "Vertikální oddělovač v miniatuře dává každému videu vlastní sloupec."
+      }
+    },
+    {
+      "title": "Otevřete oba soubory pro pracovní prostor",
+      "description": "Stiskněte ⌘O. Ve výběru souboru macOS podržte Command a klikněte na dva videosoubory a poté klikněte na Otevřít. Se dvěma klipy a dvěma panely se na každé straně zobrazí jedno video.",
+      "detail": "Chcete-li nahradit pouze jeden úhel, přesuňte ukazatel nad tento panel, stiskněte ⇧⌘O a vyberte jeden soubor. Výběrem několika videí pomocí tohoto příkazu specifického pro panel vytvoříte seznam videí pro tento panel.",
+      "image": {
+        "src": "/images/mac/file-picker.webp",
+        "width": 1056,
+        "height": 672,
+        "alt": "Swing A.mov a Swing B.mov vybrány společně ve výběru souborů macOS",
+        "caption": "Chcete-li vyplnit několik podoken, otevřete výběr pomocí ⌘O."
+      }
+    },
+    {
+      "title": "Ovládejte jeden úhel nebo oba",
+      "description": "Přesuňte ukazatel na video nebo stisknutím 1 nebo 2 vyberte jeho panel. Když jsou propojené ovládací prvky vypnuté, mezerník video pozastaví nebo obnoví. Stiskněte M nad úhlem, který chcete ztlumit, abyste slyšeli pouze druhou zvukovou stopu.",
+      "detail": "Stisknutím ⌘Return pozastavíte všechna videa, pokud se některá přehrávají. Stiskněte jej znovu, jakmile jsou všechny pozastaveny, aby se spustily společně."
+    },
+    {
+      "title": "Přidejte další dva úhly v mřížce",
+      "description": "Znovu otevřete výběr rozvržení pomocí ⇧⌘L, stiskněte 4 a vyberte mřížku po dvou. Přesuňte ukazatel do každého prázdného panelu a pomocí ⇧⌘O přidejte vždy jeden nový klip.",
+      "image": {
+        "src": "/images/mac/four-videos.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Čtyři videa uspořádaná do mřížky po dvou v jednom okně Mac",
+        "caption": "Každý panel v mřížce má své vlastní video a ovládací prvky."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Udržujte nastavení, které často používáte",
+    "featuresIntro": "Čtyřúhlý náhled a fronta záběrů využívají různé části stejného pracovního prostoru.",
+    "features": [
+      {
+        "title": "Udržujte frontu v jednom panelu",
+        "description": "Nechte si odkaz vlevo. Vpravo otevřete několik záběrů pomocí ⇧⌘O. Pomocí ⌘← nebo ⌘→ v tomto podokně můžete přepínat mezi snímky, zatímco reference zůstává na svém místě."
+      },
+      {
+        "title": "Uložte pracovní prostor",
+        "description": "Kliknutím na hvězdičku „Oblíbené“ na panelu nástrojů uložíte videa a jejich rozložení. Uložení oblíbené položky je zdarma. Obnovení ze „Seznam oblíbených“ vyžaduje VIP."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Proč se moje dvě videa přehrávají jedno po druhém?",
+        "answer": "Sdílejí seznam skladeb jednoho panelu. Vyberte rozvržení se dvěma panely a znovu otevřete oba soubory pomocí ⌘O z pracovní plochy. V každém prázdném panelu můžete také otevřít jeden soubor."
+      },
+      {
+        "question": "Jak se dostanu zpět ke stejné akci ze dvou úhlů?",
+        "answer": "Pokud nahrávání videa začalo v různých časech, vyberte viditelnou událost v obou klipech a v každém nastavte „Bod synchronizace“. Průvodce synchronizací Mac ukazuje kroky."
+      },
+      {
+        "question": "Jak mohu zobrazit všechny klávesové zkratky Mac?",
+        "answer": "Stisknutím ⌘/ otevřete „Klávesové zkratky“. Vyhledejte akci, kterou potřebujete, jako je hlasitost, rozvržení nebo přehrát/pozastavit vše."
+      }
+    ],
+    "closingTitle": "Zkuste to se dvěma klipy z vašeho Mac",
+    "closingDescription": "Začněte s referenčním a jedním dalším úhlem. Přidejte další panely, když je potřebujete."
+  },
+  "_translation": {
+    "sourceDigest": "a6123e515e68d7d31210754d3dbdc7688c05145048c3806b76e5aa26e8ade96f",
+    "method": "machine-assisted"
+  }
+}

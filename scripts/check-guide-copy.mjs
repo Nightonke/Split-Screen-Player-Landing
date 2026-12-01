@@ -57,8 +57,8 @@ function compare(source, translated, location, key) {
 }
 
 for (const [locale, meta] of Object.entries(registry)) {
-  if (meta.legacyGuideSource) continue;
-  const slugs = availability[locale] ?? [];
+  // Legacy catalogs also use JSON files for newer, individually translated articles.
+  const slugs = meta.legacyGuideSource ? [] : availability[locale] ?? [];
   assert(Array.isArray(slugs) && new Set(slugs).size === slugs.length, `${locale}: expected unique published slugs`);
   if (!Array.isArray(slugs)) continue;
   const files = await readdir(`src/i18n/guideTranslations/${locale}`).catch(error => {

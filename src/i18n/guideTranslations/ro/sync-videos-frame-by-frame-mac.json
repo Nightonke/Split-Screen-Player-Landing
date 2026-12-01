@@ -1,0 +1,91 @@
+{
+  "slug": "sync-videos-frame-by-frame-mac",
+  "platform": "mac",
+  "topic": "comparison",
+  "relatedFeature": "video-sync-comparison",
+  "relatedSlugs": [
+    "play-multiple-videos-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Comparație video",
+  "title": "Cum să sincronizați două videoclipuri și să le comparați cadru cu cadru pe Mac",
+  "seoTitle": "Sincronizați două videoclipuri cu ore de pornire diferite pe Mac",
+  "metaDescription": "Aliniați două înregistrări video Mac la același eveniment vizibil, previzualizați sincronizarea, apoi treceți prin unghiurile sincronizate, câte un cadru.",
+  "keywords": [
+    "sincronizați două videoclipuri Mac",
+    "compara videoclipuri cadru cu cadru",
+    "puncte de sincronizare"
+  ],
+  "summary": "Două înregistrări pot arăta același swing de golf chiar dacă camerele au pornit la câteva secunde. Folosiți momentul contactului mingii ca referință în fiecare clip, apoi inspectați cadrele de ambele părți.",
+  "answer": "Deschideți două videoclipuri locale unul lângă altul, utilizați „Punct de sincronizare” în fiecare videoclip pentru a marca același eveniment și aplicați „Redare sincronizată”. În spațiul de lucru, ⌥← și ⌥→ fac un pas înapoi sau înainte cu grupul aliniat.",
+  "note": "„Punct de sincronizare” necesită VIP. Utilizați două clipuri locale pe care playerul de sistem le poate reda, cum ar fi înregistrările H.264 MP4 sau MOV.",
+  "steps": [
+    {
+      "title": "Găsiți un eveniment pe care îl puteți vedea în ambele clipuri",
+      "description": "Alegeți un aspect cu două coloane cu ⇧⌘L și deschideți cele două înregistrări video cu ⌘O. Căutați un eveniment scurt, inconfundabil în ambele puncte de vedere. Pentru un leagăn, încercați primul cadru în care mingea se mișcă."
+    },
+    {
+      "title": "Marcați cadrul de referință al fiecărei înregistrări video",
+      "description": "Faceți clic pe „Punct de sincronizare” în bara de instrumente de sus pentru a deschide „Grupuri de sincronizare”. Dacă controlul lipsește, deschideți Mai multe, alegeți „Personalizați bara de instrumente” și adăugați „Punct de sincronizare”. Fiecare înregistrare video are propriul rând și cursor.",
+      "detail": "Trageți primul glisor lângă contact, apoi faceți clic pe − 1 Frame sau + 1 Frame până când găsiți imaginea exactă. Repetați pentru a doua înregistrare. Ora sa poate fi diferită chiar și atunci când imaginea arată același eveniment.",
+      "image": {
+        "src": "/images/mac/sync-points.webp",
+        "width": 1060,
+        "height": 680,
+        "alt": "Panoul „Grupuri de sincronizare” Mac cu o previzualizare separată și un punct de sincronizare pentru fiecare înregistrare de golf",
+        "caption": "Setați referința pentru fiecare înregistrare video pe propria cronologie."
+      }
+    },
+    {
+      "title": "Previzualizați abordarea și urmărirea",
+      "description": "Faceți clic pe „Previzualizează alinierea” pentru a reda clipurile în jurul punctelor lor de sincronizare. Privește cum clubul de golf se apropie de minge. Dacă o parte a trecut deja de impact când cealaltă ajunge la ea, opriți previzualizarea și ajustați acel rând cu un cadru.",
+      "detail": "Când evenimentul este aliniat, activați „Redare sincronizată” și faceți clic pe „Aplică” pentru a reveni la spațiul de lucru."
+    },
+    {
+      "title": "Inspectați cadrele învecinate",
+      "description": "Întrerupeți videoclipurile la acțiune și selectați un panou. Apăsați Option – Săgeată stânga ( ⌥← ) pentru a face un pas înapoi sau Option – Săgeată dreapta ( ⌥→ ) pentru a avansa. Videoclipul selectat stabilește pasul și partenerul său sincronizat urmează la offset-ul salvat.",
+      "detail": "Citiți imaginea de pe fiecare parte. Pentru un swing de golf, verificați poziția crosei de golf chiar înainte de contact și mișcarea mingii pe următorul cadru.",
+      "image": {
+        "src": "/images/mac/synced-swings.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Două înregistrări de swing de golf una lângă alta, în etapele corespunzătoare ale mișcării",
+        "caption": "Videoclipurile își păstrează marcajele de timp inițiale în timp ce punctele lor de sincronizare aliniază acțiunea."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Revizuiește momentul care contează",
+    "featuresIntro": "Păstrați o referință pe care o puteți identifica în ambele unghiuri. O ștampilă temporală este rareori suficientă pentru a recunoaște acțiunea din nou.",
+    "features": [
+      {
+        "title": "Alegeți o a doua referință pentru o altă mișcare",
+        "description": "În „Grupuri de sincronizare”, adăugați un alt grup și puncte de setare pentru un eveniment diferit, cum ar fi partea de sus a backswing-ului. Schimbați grupurile pentru a reveni la alinierea anterioară."
+      },
+      {
+        "title": "Examinați luările independente",
+        "description": "Când comparați două performanțe diferite, aliniați evenimentul pe care îl studiați. Un al doilea leagăn mai rapid poate ajunge la final mai devreme chiar și după ce ambele impacturi se aliniază."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Cele două marcaje temporale trebuie să se potrivească?",
+        "answer": "Ele pot diferi. Dacă mingea se mișcă la 2.4 secunde într-o înregistrare și 5.1 secunde în cealaltă, folosește timpii respectivi. Grupul păstrează offset-ul 2.7 secunde."
+      },
+      {
+        "question": "De ce tasta săgeată sare câteva secunde?",
+        "answer": "Săgețile la stânga și la dreapta folosesc intervalul de omitere. Țineți apăsată tasta Option în timp ce apăsați săgeata pentru un singur cadru. În panoul „Grupuri de sincronizare”, utilizați butoanele sale −1 Frame și +1 Frame."
+      },
+      {
+        "question": "De ce „Punct de sincronizare” nu este disponibil pentru unul dintre fișierele mele?",
+        "answer": "Așteptați ca ambele videoclipuri să se încarce în panouri separate. Sincronizarea cu precizie necesită două videoclipuri gestionate de playerul de sistem. Fișierele care au nevoie de decodor alternativ și videoclipuri încorporate într-o pagină web sunt în afara acestui flux de lucru."
+      }
+    ],
+    "closingTitle": "Comparați aceeași mișcare din două unghiuri ale camerei",
+    "closingDescription": "Deschideți o pereche de înregistrări locale și alegeți un moment care este vizibil în ambele."
+  },
+  "_translation": {
+    "sourceDigest": "9bf15578db101bc723f2eb19094b2089f616c2cb1524aaacac03617f6121872b",
+    "method": "machine-assisted"
+  }
+}

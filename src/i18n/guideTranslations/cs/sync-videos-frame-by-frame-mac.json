@@ -1,0 +1,91 @@
+{
+  "slug": "sync-videos-frame-by-frame-mac",
+  "platform": "mac",
+  "topic": "comparison",
+  "relatedFeature": "video-sync-comparison",
+  "relatedSlugs": [
+    "play-multiple-videos-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Porovnání videa",
+  "title": "Jak synchronizovat dvě videa a porovnat je snímek po snímku na Mac",
+  "seoTitle": "Synchronizujte dvě videa s různými časy spuštění na Mac",
+  "metaDescription": "Zarovnejte dva videozáznamy Mac na stejnou viditelnou událost, zobrazte náhled načasování a poté procházejte synchronizované úhly jeden snímek po druhém.",
+  "keywords": [
+    "synchronizovat dvě videa Mac",
+    "porovnat videa snímek po snímku",
+    "synchronizační body"
+  ],
+  "summary": "Dva záznamy mohou ukazovat stejný golfový švih, i když se kamery spustily jen několik sekund od sebe. Použijte okamžik kontaktu míče jako referenci v každém klipu a poté zkontrolujte rámy na obou stranách.",
+  "answer": "Otevřete dvě místní videa vedle sebe, v každém videu označte stejnou událost pomocí „Bod synchronizace“ a použijte „Synchronizované přehrávání“. V pracovním prostoru ⌥← a ⌥→ krok vzad nebo vpřed se zarovnanou skupinou.",
+  "note": "\" Bod synchronizace \" vyžaduje VIP. Použijte dva místní klipy, které může systémový přehrávač přehrát, jako jsou nahrávky H.264 MP4 nebo MOV.",
+  "steps": [
+    {
+      "title": "Najděte událost, kterou můžete vidět v obou klipech",
+      "description": "Vyberte rozvržení se dvěma sloupci pomocí ⇧⌘L a otevřete své dva videozáznamy pomocí ⌘O. V obou pohledech hledejte krátkou, nezaměnitelnou událost. Pro švih vyzkoušejte první snímek, ve kterém se míč pohybuje."
+    },
+    {
+      "title": "Označte referenční snímek každého videozáznamu",
+      "description": "Kliknutím na „Bod synchronizace“ na horním panelu nástrojů otevřete „Skupiny synchronizace“. Pokud ovládací prvek chybí, otevřete Více, zvolte „Přizpůsobit lištu nástrojů“ a přidejte „Bod synchronizace“. Každý videozáznam má svůj vlastní řádek a posuvník.",
+      "detail": "Přetáhněte první posuvník poblíž kontaktu a poté klepněte na − 1 snímek nebo + 1 snímek, dokud nenajdete přesný obrázek. Opakujte pro druhý záznam. Jeho čas se může lišit, i když obrázek ukazuje stejnou událost.",
+      "image": {
+        "src": "/images/mac/sync-points.webp",
+        "width": 1060,
+        "height": 680,
+        "alt": "Panel „Skupiny synchronizace“ na Mac se samostatným náhledem a bodem synchronizace pro každou golfovou nahrávku",
+        "caption": "Nastavte referenci pro každý videozáznam na vlastní časové ose."
+      }
+    },
+    {
+      "title": "Prohlédněte si přístup a postup",
+      "description": "Kliknutím na „Náhled zarovnání“ přehrajete klipy kolem jejich synchronizačních bodů. Sledujte, jak se golfová hůl přibližuje k míčku. Pokud je jedna strana již za nárazem, když ho druhá dosáhne, zastavte náhled a upravte řádek o rámeček.",
+      "detail": "Když se událost seřadí, zapněte „Synchronizované přehrávání“ a kliknutím na „Použít“ se vraťte do pracovního prostoru."
+    },
+    {
+      "title": "Zkontrolujte sousední rámy",
+      "description": "Pozastavte videa v akci a vyberte jeden panel. Stiskněte Option – Šipka doleva ( ⌥← ) pro krok zpět o snímek nebo Option – Šipka doprava ( ⌥→ ) pro krok vpřed. Vybrané video nastaví krok a jeho synchronizovaný partner následuje s uloženým posunem.",
+      "detail": "Přečtěte si obrázek na každé straně. U golfového švihu zkontrolujte polohu golfové hole těsně před kontaktem a pohyb míčku na dalším rámu.",
+      "image": {
+        "src": "/images/mac/synced-swings.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Dvě nahrávky golfového švihu vedle sebe v odpovídajících fázích pohybu",
+        "caption": "Videa si zachovají původní časová razítka, zatímco jejich synchronizační body zarovnají akci."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Vraťte se k okamžiku, na kterém záleží",
+    "featuresIntro": "Uchovávejte referenci, kterou můžete identifikovat v obou úhlech. Samotné časové razítko zřídka stačí k opětovnému rozpoznání akce.",
+    "features": [
+      {
+        "title": "Vyberte druhou referenci pro další pohyb",
+        "description": "V „Skupiny synchronizace“ přidejte další skupinu a nastavte body pro jinou událost, jako je například vrchol backswingu. Přepnutím skupin se vrátíte k dřívějšímu zarovnání."
+      },
+      {
+        "title": "Přezkoumejte nezávislé záběry",
+        "description": "Při porovnávání dvou různých představení zarovnejte událost, kterou studujete. Rychlejší druhý švih může dosáhnout cíle dříve, i když se oba dopady seřadí."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Musí se dvě časová razítka shodovat?",
+        "answer": "Mohou se lišit. Pokud se míč pohybuje rychlostí 2.4 sekundy v jedné nahrávce a 5.1 sekundy ve druhé, použijte příslušné časy. Skupina zachovává posun 2.7 sekundy."
+      },
+      {
+        "question": "Proč tlačítko se šipkou přeskakuje několik sekund?",
+        "answer": "Šipka doleva a doprava používá interval vynechání. Podržte klávesu Option a stiskněte šipku pro jeden snímek. Na panelu „Skupiny synchronizace“ použijte tlačítka −1 Frame a +1 Frame."
+      },
+      {
+        "question": "Proč není pro jeden z mých souborů k dispozici „Bod synchronizace“?",
+        "answer": "Počkejte, až se obě videa načtou do samostatných panelů. Přesná synchronizace vyžaduje dvě videa zpracovaná systémovým přehrávačem. Soubory, které vyžadují alternativní dekodér a videa vložená na webové stránce, jsou mimo tento pracovní postup."
+      }
+    ],
+    "closingTitle": "Porovnejte stejný pohyb ze dvou úhlů kamery",
+    "closingDescription": "Otevřete pár místních nahrávek a vyberte okamžik, který je viditelný v obou."
+  },
+  "_translation": {
+    "sourceDigest": "9bf15578db101bc723f2eb19094b2089f616c2cb1524aaacac03617f6121872b",
+    "method": "machine-assisted"
+  }
+}

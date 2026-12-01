@@ -1,0 +1,96 @@
+{
+  "slug": "play-multiple-videos-mac",
+  "platform": "mac",
+  "topic": "playback",
+  "relatedFeature": "multi-video-player",
+  "relatedSlugs": [
+    "sync-videos-frame-by-frame-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Reprodução de vários vídeos",
+  "title": "Como reproduzir dois ou mais vídeos ao mesmo tempo no Mac",
+  "seoTitle": "Como reproduzir vários vídeos lado a lado no Mac",
+  "metaDescription": "Abra dois vídeos locais lado a lado no Mac, controle cada um deles no teclado e mude para uma grelha de quatro vídeos. Saiba quando é que uma seleção se torna uma lista de reprodução.",
+  "keywords": [
+    "reproduzir vários vídeos no Mac",
+    "veja dois vídeos lado a lado",
+    "grelha de quatro vídeos"
+  ],
+  "summary": "Coloque dois ângulos de câmara numa janela Mac. Pode pausar a cena de referência enquanto a outra continua a tocar, silenciar uma banda sonora ou iniciar e parar todos os painéis em conjunto.",
+  "answer": "Prima ⇧⌘L para escolher um esquema de duas colunas. Prima ⌘O, Command +clique em dois ficheiros de vídeo e clique em Abrir. Cada um recebe o seu próprio painel. Utilize a barra de espaço para o vídeo selecionado e ⌘Return a todos os vídeos.",
+  "steps": [
+    {
+      "title": "Escolha dois painéis lado a lado",
+      "description": "Abra Split Screen Player e prima Shift-Command-L ( ⇧⌘L ). No seletor de layout, prima 2 para filtrar por contagem de painéis. Escolha a segunda miniatura da primeira linha, a que tem duas colunas iguais.",
+      "image": {
+        "src": "/images/mac/layout-picker.webp",
+        "width": 1080,
+        "height": 545,
+        "alt": "O seletor de layout Mac com um arranjo de duas colunas disponível",
+        "caption": "O divisor vertical na miniatura dá a cada vídeo a sua própria coluna."
+      }
+    },
+    {
+      "title": "Abra os dois ficheiros para o espaço de trabalho",
+      "description": "Prima ⌘O. No seletor de ficheiros macOS, mantenha premido Command enquanto clica nos dois ficheiros de vídeo e clique em Abrir. Com dois clips e dois painéis, surge um vídeo de cada lado.",
+      "detail": "Para substituir apenas um ângulo, mova o ponteiro sobre esse painel, prima ⇧⌘O e seleccione um ficheiro. A seleção de vários vídeos através deste comando específico do painel cria uma lista de reprodução para esse painel.",
+      "image": {
+        "src": "/images/mac/file-picker.webp",
+        "width": 1056,
+        "height": 672,
+        "alt": "Swing A.mov e Swing B.mov selecionados em conjunto no seletor de ficheiros macOS",
+        "caption": "Abra o seletor com ⌘O quando pretender preencher vários painéis."
+      }
+    },
+    {
+      "title": "Controle um ângulo ou ambos",
+      "description": "Mova o ponteiro sobre um vídeo ou prima 1 ou 2 para selecionar o seu painel. Com os controlos ligados desativados, a barra de espaço pausa ou retoma o vídeo. Prima M sobre o ângulo que pretende silenciar para ouvir apenas a outra banda sonora.",
+      "detail": "Prima ⌘Return para pausar todos os vídeos, se algum estiver a ser reproduzido. Pressione-o novamente quando todos estiverem em pausa para os iniciar em conjunto."
+    },
+    {
+      "title": "Adicione mais dois ângulos numa grelha",
+      "description": "Abra novamente o seletor de esquema com ⇧⌘L, prima 4 e escolha a grelha dois por dois. Mova o ponteiro para cada painel vazio e utilize ⇧⌘O para adicionar um novo clipe de cada vez.",
+      "image": {
+        "src": "/images/mac/four-videos.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Quatro vídeos organizados numa grelha dois por dois numa janela Mac",
+        "caption": "Cada painel da grelha tem o seu próprio vídeo e controlos."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Mantenha uma configuração que utiliza com frequência",
+    "featuresIntro": "Uma revisão de quatro ângulos e uma fila de tomadas utilizam partes diferentes do mesmo espaço de trabalho.",
+    "features": [
+      {
+        "title": "Mantenha uma fila num painel",
+        "description": "Mantenha uma referência à esquerda. À direita, abra vários takes com ⇧⌘O. Utilize ⌘← ou ⌘→ nesse painel para alternar entre as tomadas enquanto a referência permanece no lugar."
+      },
+      {
+        "title": "Guarde o espaço de trabalho",
+        "description": "Clique na estrela “Favorito” na barra de ferramentas para guardar os vídeos e o seu layout. Guardar um favorito é gratuito. Restaurá-lo a partir da “Lista de Favoritos” requer VIP."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Porque é que os meus dois vídeos são reproduzidos um após o outro?",
+        "answer": "Partilham a lista de reprodução de um painel. Selecione um esquema de dois painéis e reabra ambos os ficheiros com ⌘O na área de trabalho. Também pode abrir um único ficheiro em cada painel vazio."
+      },
+      {
+        "question": "Como é que volto à mesma ação em dois ângulos?",
+        "answer": "Se as gravações de vídeo tiverem começado em momentos diferentes, escolha um evento visível em ambos os clipes e defina um “Ponto de sincronização” em cada um. O guia de sincronização Mac mostra os passos."
+      },
+      {
+        "question": "Como posso ver todos os atalhos de teclado Mac?",
+        "answer": "Prima ⌘/ para abrir “Atalhos de teclado”. Pesquise a ação necessária, como o volume, o layout ou reproduzir/pausar tudo."
+      }
+    ],
+    "closingTitle": "Experimente com dois clips do seu Mac",
+    "closingDescription": "Comece por uma referência e outro ângulo. Adicione mais painéis quando precisar deles."
+  },
+  "_translation": {
+    "sourceDigest": "a6123e515e68d7d31210754d3dbdc7688c05145048c3806b76e5aa26e8ade96f",
+    "method": "machine-assisted"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "sync-videos-frame-by-frame-mac",
+  "platform": "mac",
+  "topic": "comparison",
+  "relatedFeature": "video-sync-comparison",
+  "relatedSlugs": [
+    "play-multiple-videos-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Comparació de vídeos",
+  "title": "Com sincronitzar dos vídeos i comparar-los fotograma per fotograma a Mac",
+  "seoTitle": "Sincronitza dos vídeos amb diferents hores d'inici al Mac",
+  "metaDescription": "Alineeu dues gravacions de vídeo Mac en el mateix esdeveniment visible, previsualitzeu el temps i passeu pels angles sincronitzats un fotograma a la vegada.",
+  "keywords": [
+    "sincronitzar dos vídeos Mac",
+    "comparar vídeos fotograma per fotograma",
+    "punts de sincronització"
+  ],
+  "summary": "Dues gravacions poden mostrar el mateix swing de golf encara que les càmeres comencin amb uns segons de diferència. Utilitzeu l'instant del contacte de la pilota com a referència a cada clip i, a continuació, inspeccioneu els marcs a banda i banda.",
+  "answer": "Obriu dos vídeos locals un al costat de l'altre, utilitzeu \" Punt de sincronització \" a cada vídeo per marcar el mateix esdeveniment i aplicar \" Reproducció sincronitzada \". A l'espai de treball, ⌥← i ⌥→ fan un pas cap enrere o endavant amb el grup alineat.",
+  "note": "\" Punt de sincronització \" requereix VIP. Utilitzeu dos clips locals que el reproductor del sistema pugui reproduir, com ara enregistraments H.264 MP4 o MOV.",
+  "steps": [
+    {
+      "title": "Busca un esdeveniment que puguis veure als dos clips",
+      "description": "Trieu un disseny de dues columnes amb ⇧⌘L i obriu les vostres dues gravacions de vídeo amb ⌘O. Busqueu un esdeveniment breu i inconfusible en ambdues vistes. Per a un swing, prova el primer quadre en què es mou la pilota."
+    },
+    {
+      "title": "Marqueu el marc de referència de cada gravació de vídeo",
+      "description": "Feu clic a \" Punt de sincronització \" a la barra d'eines superior per obrir \" Grups de sincronització \". Si falta el control, obriu Més, trieu \" Personalitza la barra d'eines \" i afegiu \" Punt de sincronització \". Cada gravació de vídeo té la seva pròpia fila i control lliscant.",
+      "detail": "Arrossegueu el primer control lliscant a prop del contacte i, a continuació, feu clic a − 1 marc o + 1 marc fins que trobeu la imatge exacta. Repetiu per a la segona gravació. El seu temps pot ser diferent fins i tot quan la imatge mostra el mateix esdeveniment.",
+      "image": {
+        "src": "/images/mac/sync-points.webp",
+        "width": 1060,
+        "height": 680,
+        "alt": "El tauler \" Grups de sincronització \" Mac amb una vista prèvia i un punt de sincronització separats per a cada gravació de golf",
+        "caption": "Estableix la referència per a cada gravació de vídeo a la seva pròpia línia de temps."
+      }
+    },
+    {
+      "title": "Previsualitza l'enfocament i el seguiment",
+      "description": "Feu clic a \" Previsualitza l’alineació \" per reproduir els clips al voltant dels seus punts de sincronització. Mira com el club de golf s'apropa a la pilota. Si un costat ja ha passat l'impacte quan l'altre l'arriba, atureu la vista prèvia i ajusteu aquesta fila per un marc.",
+      "detail": "Quan l'esdeveniment estigui alineat, activeu \" Reproducció sincronitzada \" i feu clic a \" Aplica \" per tornar a l'espai de treball."
+    },
+    {
+      "title": "Inspeccioneu els marcs veïns",
+      "description": "Posa en pausa els vídeos a l'acció i selecciona un panell. Premeu Option -Fletxa esquerra ( ⌥← ) per retrocedir un marc o Option -Fletxa dreta ( ⌥→ ) per avançar. El vídeo seleccionat estableix el pas i el seu soci sincronitzat segueix el desplaçament desat.",
+      "detail": "Llegeix la imatge a cada costat. Per a un swing de golf, comproveu la posició del pal de golf just abans del contacte i el moviment de la pilota al quadre següent.",
+      "image": {
+        "src": "/images/mac/synced-swings.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Dos enregistraments de swing de golf un al costat de l'altre en les etapes corresponents del moviment",
+        "caption": "Els vídeos conserven les seves marques de temps originals mentre els seus punts de sincronització alineen l'acció."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Revisa el moment que importa",
+    "featuresIntro": "Mantingueu una referència que pugueu identificar en els dos angles. Una marca de temps per si sola rarament és suficient per reconèixer l'acció de nou.",
+    "features": [
+      {
+        "title": "Trieu una segona referència per a un altre moviment",
+        "description": "A \" Grups de sincronització \", afegiu un altre grup i establiu punts per a un esdeveniment diferent, com ara la part superior del backswing. Canvia els grups per tornar a l'alineació anterior."
+      },
+      {
+        "title": "Revisa les preses independents",
+        "description": "Quan compareu dues actuacions diferents, alineeu l'esdeveniment que esteu estudiant. Un segon swing més ràpid pot arribar al seu final abans fins i tot després que els dos impactes s'alinein."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Els dos segells de temps han de coincidir?",
+        "answer": "Poden diferir. Si la pilota es mou a 2.4 segons en un enregistrament i 5.1 segons en l'altre, utilitzeu els temps respectius. El grup manté el desplaçament 2.7 segons."
+      },
+      {
+        "question": "Per què la tecla de fletxa salta uns quants segons?",
+        "answer": "Les fletxes esquerra i dreta fan servir el vostre interval de salt. Manteniu premuda la tecla Option mentre premeu la fletxa d'un sol fotograma. Al tauler \" Grups de sincronització \", utilitzeu els seus botons −1 Frame i +1 Frame."
+      },
+      {
+        "question": "Per què \" Punt de sincronització \" no està disponible per a un dels meus fitxers?",
+        "answer": "Espereu que els dos vídeos es carreguin en panells separats. La sincronització de precisió necessita dos vídeos gestionats pel reproductor del sistema. Els fitxers que necessiten el descodificador alternatiu i els vídeos incrustats en una pàgina web estan fora d'aquest flux de treball."
+      }
+    ],
+    "closingTitle": "Compareu el mateix moviment des de dos angles de càmera",
+    "closingDescription": "Obriu un parell d'enregistraments locals i trieu un moment que sigui visible en tots dos."
+  },
+  "_translation": {
+    "sourceDigest": "9bf15578db101bc723f2eb19094b2089f616c2cb1524aaacac03617f6121872b",
+    "method": "machine-assisted"
+  }
+}

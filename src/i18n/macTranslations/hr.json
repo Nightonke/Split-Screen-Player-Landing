@@ -1,0 +1,42 @@
+{
+  "title": "Reproducirajte više videozapisa na svom Mac",
+  "intro": "Otvorite videozapise snimljene iz različitih kutova, različitih kadrova ili video lekcije u jednom prozoru. Upravljajte svakim videozapisom zasebno ili ih reproducirajte sve zajedno.",
+  "requirements": "macOS 12 ili noviji · Besplatno preuzimanje · Neobavezne kupnje u aplikaciji",
+  "heroAlt": "Četiri videozapisa u Mac prozoru dva puta dva s alatnom trakom za reprodukciju iznad njih.",
+  "setup": "Otvorite svoja prva dva videa",
+  "syncTitle": "Usporedite isti trenutak u dvije snimke",
+  "syncBody": "Pauzirajte svaki isječak u trenutku kada palica za golf udari lopticu. Postavite “Točka sinkronizacije” u svakom videu, a zatim reproducirajte par zajedno. Utjecaj ostaje usklađen čak i kada video snimke počnu u različito vrijeme. “Točka sinkronizacije” zahtijeva VIP.",
+  "syncGuide": "Slijedite vodič okvir po kadar",
+  "syncCaption": "Dva zamaha golfa poravnata pri udaru u Mac playeru.",
+  "keysTitle": "Kontrolirajte odabrani video ili cijeli prozor",
+  "keys": [
+    "Odaberite okno",
+    "Reproducirajte ili pauzirajte odabrani video",
+    "Korak natrag ili naprijed jedan okvir",
+    "Reproducirajte ili pauzirajte sve videozapise"
+  ],
+  "layoutTitle": "Odaberite raspored za svoju snimku",
+  "layoutBody": "Počnite s dva isječka jedan do drugog. Za gledanje iz više kutova odaberite jedan od 67 unaprijed postavljenih izgleda ili izradite vlastiti. Možete reproducirati do 36 videozapisa u prozoru. Performanse reprodukcije ovise o vašem Mac i video datotekama.",
+  "mixedTitle": "Zadržite referencu pored videa",
+  "mixedBody": "Ostavite lekciju dok se pomičete po njezinim bilješkama u sljedećem oknu. Videozapisi, slike, PDF ovi i web stranice mogu dijeliti prozor.",
+  "mixedAlt": "Otvorena web-stranica pored dva videozapisa koji se reprodukuju u Split Screen Player na Mac.",
+  "saveTitle": "Nastavite gdje ste stali",
+  "saveBody": "Spremite izgled, njegove izvore i položaje reprodukcije kao oznaku. Dajte mu naziv kako biste kasnije mogli ponovo otvoriti istu usporedbu.",
+  "saveAlt": "Ploča s oznakama prikazuje spremljene radne prostore za video, web i usporedbu.",
+  "hubTitle": "Vodiči za Mac, iPhone, iPad i Android",
+  "faq": [
+    {
+      "question": "Radi li moja iPhone ili iPad VIP kupnja na Mac?",
+      "answer": "Da. Prijavite se na Mac App Store s istim Apple Account koji ste koristili za kupnju VIP. Otvorite zaslon članstva u Mac aplikaciji i odaberite Vrati kupnje."
+    },
+    {
+      "question": "Mogu li besplatno spremiti svoj radni prostor?",
+      "answer": "Spremanje oznake je besplatno. Ponovno otvaranje spremljenog radnog prostora jednim klikom zahtijeva VIP."
+    },
+    {
+      "question": "Može li Mac aplikacija izvesti podijeljeni zaslon kao jedan video?",
+      "answer": "Izdanje Mac podržava reprodukciju uživo i usporedbu. Izvoz videozapisa podijeljenog zaslona dostupan je na iPhone, iPad i Android."
+    }
+  ],
+  "spaceKey": "Razmaknica"
+}

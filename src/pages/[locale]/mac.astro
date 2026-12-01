@@ -1,0 +1,10 @@
+---
+import MacPage from "@layouts/MacPage.astro";
+import { defaultLocale, locales } from "@/i18n/locales";
+
+export function getStaticPaths() {
+  return locales.filter(locale => locale !== defaultLocale)
+    .map(locale => ({ params: { locale }, props: { locale } }));
+}
+---
+<MacPage locale={Astro.props.locale} />

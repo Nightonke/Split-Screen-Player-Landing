@@ -1,0 +1,91 @@
+{
+  "slug": "sync-videos-frame-by-frame-mac",
+  "platform": "mac",
+  "topic": "comparison",
+  "relatedFeature": "video-sync-comparison",
+  "relatedSlugs": [
+    "play-multiple-videos-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Videosammenligning",
+  "title": "Sådan synkroniserer du to videoer og sammenligner dem billede for billede på Mac",
+  "seoTitle": "Synkroniser to videoer med forskellige starttider på Mac",
+  "metaDescription": "Juster to Mac -videooptagelser ved den samme synlige begivenhed, se forhåndsvisning af timingen, og gå derefter gennem de synkroniserede vinkler et billede ad gangen.",
+  "keywords": [
+    "synkronisere to videoer Mac",
+    "sammenligne videoer billede for billede",
+    "synkroniseringspunkter"
+  ],
+  "summary": "To optagelser kan vise det samme golfsving, selvom kameraerne startede med sekunders mellemrum. Brug øjeblikkelig boldkontakt som reference i hvert klip, og inspicér derefter rammerne på hver side.",
+  "answer": "Åbn to lokale videoer side om side, brug \" Synkroniseringspunkt \" i hver video for at markere den samme begivenhed og anvende \" Synkroniseret afspilning \". I arbejdsområdet skal du ⌥← og ⌥→ gå tilbage eller frem med gruppen justeret.",
+  "note": "“Synkroniseringspunkt” kræver VIP. Brug to lokale klip, som systemafspilleren kan afspille, såsom H.264 MP4 eller MOV optagelser.",
+  "steps": [
+    {
+      "title": "Find en begivenhed, du kan se i begge klip",
+      "description": "Vælg et layout med to kolonner med ⇧⌘L og åbn dine to videooptagelser med ⌘O. Se efter en kort, umiskendelig begivenhed i begge visninger. For et sving, prøv den første ramme, hvori bolden bevæger sig."
+    },
+    {
+      "title": "Marker hver videooptagelses referenceramme",
+      "description": "Klik på \" Synkroniseringspunkt \" i den øverste værktøjslinje for at åbne \" Synkroniseringsgrupper \". Hvis kontrolelementet mangler, skal du åbne Mere, vælge \" Tilpas værktøjslinje \" og tilføje \" Synkroniseringspunkt \". Hver videooptagelse har sin egen række og skyder.",
+      "detail": "Træk den første skyder nær kontakt, og klik derefter på − 1 ramme eller + 1 ramme, indtil du finder det nøjagtige billede. Gentag for den anden optagelse. Dens tid kan være anderledes, selv når billedet viser den samme begivenhed.",
+      "image": {
+        "src": "/images/mac/sync-points.webp",
+        "width": 1060,
+        "height": 680,
+        "alt": "Mac panelet \" Synkroniseringsgrupper \" med et separat forhåndsvisnings- og synkroniseringspunkt for hver golfoptagelse",
+        "caption": "Indstil referencen for hver videooptagelse på sin egen tidslinje."
+      }
+    },
+    {
+      "title": "Se en forhåndsvisning af tilgangen og opfølgningen",
+      "description": "Klik på \" Forhåndsvis justering \" for at afspille klippene omkring deres synkroniseringspunkter. Se golfkøllen nærme sig bolden. Hvis den ene side allerede er forbi kollisionen, når den anden når den, skal du stoppe forhåndsvisningen og justere den række med en ramme.",
+      "detail": "Når begivenheden er på linje, skal du aktivere \" Synkroniseret afspilning \" og klikke på \" Anvend \" for at vende tilbage til arbejdsområdet."
+    },
+    {
+      "title": "Undersøg naborammer",
+      "description": "Sæt videoerne på pause ved handlingen, og vælg én rude. Tryk på Option – Venstre pil ( ⌥← ) for at gå et billede tilbage eller Option Højre pil ( ⌥→ ) for at gå frem. Den valgte video indstiller trinnet, og dens synkroniserede partner følger ved den gemte offset.",
+      "detail": "Læs billedet på hver side. For et golfsving skal du kontrollere golfkøllens position lige før kontakt og boldens bevægelse på næste ramme.",
+      "image": {
+        "src": "/images/mac/synced-swings.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "To golfsving-optagelser side om side på tilsvarende stadier af bevægelsen",
+        "caption": "Videoerne beholder deres originale tidsstempler, mens deres synkroniseringspunkter justerer handlingen."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Gense det øjeblik, der betyder noget",
+    "featuresIntro": "Hold en reference, du kan identificere i begge vinkler. Et tidsstempel alene er sjældent nok til at genkende handlingen igen.",
+    "features": [
+      {
+        "title": "Vælg en anden reference til en anden bevægelse",
+        "description": "I \" Synkroniseringsgrupper \" skal du tilføje en anden gruppe og indstille punkter for en anden begivenhed, såsom toppen af ​​tilbagesvinget. Skift grupper for at vende tilbage til den tidligere justering."
+      },
+      {
+        "title": "Gennemgå uafhængige take",
+        "description": "Når du sammenligner to forskellige forestillinger, skal du tilpasse den begivenhed, du studerer. Et hurtigere andet sving kan nå sin afslutning hurtigere, selv efter at begge stød er på linje."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Skal de to tidsstempler matche?",
+        "answer": "De kan være forskellige. Hvis bolden bevæger sig med 2.4 sekunder i den ene optagelse og 5.1 sekunder i den anden, skal du bruge de respektive tider. Gruppen beholder offset på 2.7 sekunder."
+      },
+      {
+        "question": "Hvorfor springer piletasten flere sekunder over?",
+        "answer": "Venstre og højre pil bruger dit spring-interval. Hold Option -tasten nede, mens du trykker på pilen for et enkelt billede. I panelet \" Synkroniseringsgrupper \" skal du bruge dens knapper −1 ramme og +1 ramme."
+      },
+      {
+        "question": "Hvorfor er \" Synkroniseringspunkt \" ikke tilgængelig for en af ​​mine filer?",
+        "answer": "Vent på, at begge videoer indlæses i separate ruder. Præcisionssynkronisering kræver to videoer, der håndteres af systemafspilleren. Filer, der har brug for den alternative dekoder og videoer indlejret på en webside, er uden for denne arbejdsgang."
+      }
+    ],
+    "closingTitle": "Sammenlign den samme bevægelse fra to kameravinkler",
+    "closingDescription": "Åbn et par lokale optagelser, og vælg et øjeblik, der er synligt i begge."
+  },
+  "_translation": {
+    "sourceDigest": "9bf15578db101bc723f2eb19094b2089f616c2cb1524aaacac03617f6121872b",
+    "method": "machine-assisted"
+  }
+}

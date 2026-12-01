@@ -1,0 +1,91 @@
+{
+  "slug": "sync-videos-frame-by-frame-mac",
+  "platform": "mac",
+  "topic": "comparison",
+  "relatedFeature": "video-sync-comparison",
+  "relatedSlugs": [
+    "play-multiple-videos-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Videó összehasonlítás",
+  "title": "Hogyan szinkronizálhat két videót és hasonlíthatja össze őket képkockánként Mac",
+  "seoTitle": "Szinkronizáljon két videót eltérő kezdési időpontokkal Mac rendszeren",
+  "metaDescription": "Igazítson két Mac videófelvételt ugyanahhoz a látható eseményhez, tekintse meg az időzítés előnézetét, majd léptessen végig a szinkronizált szögeken képkockánként.",
+  "keywords": [
+    "két videó szinkronizálása Mac",
+    "Hasonlítsa össze a videókat képkockánként",
+    "pontok szinkronizálása"
+  ],
+  "summary": "Két felvételen ugyanaz a golflengés látható, még akkor is, ha a kamerák másodpercek különbséggel indultak el. Használja a labda érintkezésének pillanatát referenciaként minden klipben, majd ellenőrizze a kereteket mindkét oldalon.",
+  "answer": "Nyisson meg két helyi videót egymás mellett, használja mindegyik videóban a „Szinkronpont” ugyanazon esemény megjelöléséhez, és alkalmazza a „Szinkronizált lejátszás” lehetőséget. A munkaterületen ⌥← és ⌥→ lépésekkel hátra vagy előre léphet úgy, hogy a csoport igazodik.",
+  "note": "A „Szinkronpont” VIP igényel. Használjon két helyi klipet, amelyeket a rendszerlejátszó le tud játszani, például H.264 MP4 vagy MOV felvételeket.",
+  "steps": [
+    {
+      "title": "Keressen egy eseményt, amelyet mindkét klipben láthat",
+      "description": "Válasszon egy kétoszlopos elrendezést ⇧⌘L gombbal, és nyissa meg a két videofelvételt ⌘O gombbal. Mindkét nézetben keressen egy rövid, összetéveszthetetlen eseményt. Lengéshez próbálja meg az első keretet, amelyben a labda mozog."
+    },
+    {
+      "title": "Jelölje meg az egyes videofelvételek referenciakockáit",
+      "description": "Kattintson a „Szinkronpont” elemre a felső eszköztárban a „Szinkroncsoportok” megnyitásához. Ha a vezérlő hiányzik, nyissa meg a Továbbiakat, válassza az „Eszköztár testreszabása” lehetőséget, és adja hozzá a „Szinkronpont” elemet. Minden videofelvételnek saját sora és csúszkája van.",
+      "detail": "Húzza el az első csúszkát az érintkező közelében, majd kattintson a − 1 keret vagy a + 1 képkocka lehetőségre, amíg meg nem találja a pontos képet. Ismételje meg a második felvételhez. Ennek ideje akkor is eltérő lehet, ha a képen ugyanaz az esemény látható.",
+      "image": {
+        "src": "/images/mac/sync-points.webp",
+        "width": 1060,
+        "height": 680,
+        "alt": "A Mac „Szinkroncsoportok” panel külön előnézettel és szinkronizálási ponttal minden golffelvételhez",
+        "caption": "Állítsa be az egyes videofelvételek referenciáját a saját idővonalán."
+      }
+    },
+    {
+      "title": "Tekintse meg a megközelítést és a követést",
+      "description": "Kattintson az „Igazítás előnézete” gombra a klipek szinkronizálási pontjaik körüli lejátszásához. Nézze meg, ahogy a golfütő közeledik a labdához. Ha az egyik oldal már túl van az ütközésön, amikor a másik eléri, állítsa le az előnézetet, és módosítsa azt a sort egy kerettel.",
+      "detail": "Amikor az esemény sorra kerül, kapcsolja be a „Szinkronizált lejátszás” lehetőséget, és kattintson az „Alkalmaz” gombra, hogy visszatérjen a munkaterületre."
+    },
+    {
+      "title": "Vizsgálja meg a szomszédos kereteket",
+      "description": "Szüneteltesse a videókat a műveletnél, és válasszon ki egy ablaktáblát. Nyomja meg Option –Balra nyíl ( ⌥← ) gombot egy kerettel hátralépéshez, vagy Option –Jobbra nyíl ( ⌥→ ) gombot az előrelépéshez. A kiválasztott videó beállítja a lépést, és szinkronizált partnere követi a mentett eltolást.",
+      "detail": "Olvassa el a képet mindkét oldalon. Golf swing esetén ellenőrizze a golfütő helyzetét közvetlenül az érintkezés előtt és a labda mozgását a következő kereten.",
+      "image": {
+        "src": "/images/mac/synced-swings.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Két golf swing felvétel egymás mellett a mozgás megfelelő szakaszaiban",
+        "caption": "A videók megtartják eredeti időbélyegeiket, míg a szinkronizálási pontjaik összehangolják a műveletet."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Tekintse meg újra azt a pillanatot, ami számít",
+    "featuresIntro": "Maradjon meg egy hivatkozás, amelyet mindkét szögben azonosíthat. Egy időbélyeg önmagában ritkán elég a művelet ismételt felismeréséhez.",
+    "features": [
+      {
+        "title": "Válasszon egy második hivatkozást egy másik tételhez",
+        "description": "A „Szinkroncsoportok” részben adjon hozzá egy másik csoportot, és állítson be pontokat egy másik eseményhez, például a backswing tetejéhez. Váltson csoportokat a korábbi igazításhoz való visszatéréshez."
+      },
+      {
+        "title": "Független felvételek felülvizsgálata",
+        "description": "Ha két különböző teljesítményt hasonlít össze, igazítsa egymáshoz a vizsgált eseményt. Egy gyorsabb második lendítés hamarabb érheti el a célt, még akkor is, ha mindkét ütközés egy vonalba kerül."
+      }
+    ],
+    "faq": [
+      {
+        "question": "A két időbélyegnek egyeznie kell?",
+        "answer": "Eltérhetnek egymástól. Ha a labda az egyik felvételen 2.4 másodperccel, a másikon 5.1 másodperccel mozog, használja a megfelelő időt. A csoport megtartja a 2.7 másodperces eltolást."
+      },
+      {
+        "question": "Miért ugrál ki néhány másodpercet a nyílbillentyű?",
+        "answer": "A balra és jobbra mutató nyíl használja a kihagyási intervallumot. Tartsa lenyomva az Option gombot, miközben lenyomva tartja a nyilat egyetlen képkockához. A „Szinkroncsoportok” panelen használja annak −1 Frame és +1 Frame gombjait."
+      },
+      {
+        "question": "Miért nem érhető el a „Szinkronpont” az egyik fájlomhoz?",
+        "answer": "Várja meg, amíg mindkét videó külön ablaktáblába töltődik. A precíziós szinkronizáláshoz két videóra van szükség, amelyeket a rendszerlejátszó kezel. Az alternatív dekódolót igénylő fájlok és a weboldalakba ágyazott videók kívül esnek ezen a munkafolyamaton."
+      }
+    ],
+    "closingTitle": "Hasonlítsa össze ugyanazt a mozgást két kameraállásból",
+    "closingDescription": "Nyisson meg egy pár helyi felvételt, és válasszon ki egy pillanatot, amely mindkettőn látható."
+  },
+  "_translation": {
+    "sourceDigest": "9bf15578db101bc723f2eb19094b2089f616c2cb1524aaacac03617f6121872b",
+    "method": "machine-assisted"
+  }
+}

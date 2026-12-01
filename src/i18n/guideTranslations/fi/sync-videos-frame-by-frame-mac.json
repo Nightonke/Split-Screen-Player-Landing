@@ -1,0 +1,91 @@
+{
+  "slug": "sync-videos-frame-by-frame-mac",
+  "platform": "mac",
+  "topic": "comparison",
+  "relatedFeature": "video-sync-comparison",
+  "relatedSlugs": [
+    "play-multiple-videos-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Videovertailu",
+  "title": "Kuinka synkronoida kaksi videota ja vertailla niitä kehys kuvalta Mac",
+  "seoTitle": "Synkronoi kaksi videota eri aloitusajoilla Mac",
+  "metaDescription": "Kohdista kaksi Mac videotallennusta samaan näkyvään tapahtumaan, esikatsele ajoitusta ja siirry sitten synkronoitujen kulmien läpi ruutu kerrallaan.",
+  "keywords": [
+    "synkronoi kaksi videota Mac",
+    "vertaa videoita kuva kehykseltä",
+    "synkronointipisteet"
+  ],
+  "summary": "Kaksi tallennetta voivat näyttää saman golfswingin, vaikka kamerat käynnistyisivät sekunnin välein. Käytä pallon kosketuksen hetkeä vertailukohtana jokaisessa pidikkeessä ja tarkasta sitten kehykset molemmilta puolilta.",
+  "answer": "Avaa kaksi paikallista videota vierekkäin, käytä \" Synkronointipiste \" -kohtaa kussakin videossa saman tapahtuman merkitsemiseksi ja ota käyttöön \" Synkronoitu toisto \". Siirry työtilassa ⌥← tai ⌥→ ryhmän ollessa kohdistettuna.",
+  "note": "\" Synkronointipiste \" vaatii VIP :n. Käytä kahta paikallista leikettä, joita järjestelmäsoitin voi toistaa, kuten H.264 MP4 tai MOV tallenteita.",
+  "steps": [
+    {
+      "title": "Etsi tapahtuma, jonka näet molemmissa leikkeissä",
+      "description": "Valitse kaksisarakkeinen asettelu merkillä ⇧⌘L ja avaa kaksi videotallennettasi painikkeella ⌘O. Etsi lyhyt, erehtymätön tapahtuma molemmista näkymistä. Swingiä varten kokeile ensimmäistä kehystä, jossa pallo liikkuu."
+    },
+    {
+      "title": "Merkitse kunkin videotallenteen viitekehys",
+      "description": "Napsauta \" Synkronointipiste \" ylätyökalupalkissa avataksesi \" Synkronointiryhmät \". Jos ohjausobjekti puuttuu, avaa Lisää, valitse \" Mukauta työkalupalkkia \" ja lisää \" Synkronointipiste \". Jokaisella videotallennuksella on oma rivinsä ja liukusäätimensä.",
+      "detail": "Vedä ensimmäistä liukusäädintä kontaktin lähellä ja napsauta sitten − 1 kehys tai + 1 kehys, kunnes löydät tarkan kuvan. Toista toiselle nauhoitteelle. Sen aika voi olla erilainen, vaikka kuvassa olisi sama tapahtuma.",
+      "image": {
+        "src": "/images/mac/sync-points.webp",
+        "width": 1060,
+        "height": 680,
+        "alt": "Mac Synkronointiryhmät -paneeli, jossa on erillinen esikatselu ja synkronointipiste jokaiselle golftallenteelle",
+        "caption": "Aseta viite kullekin videotallennukselle omalle aikajanalleen."
+      }
+    },
+    {
+      "title": "Esikatsele lähestymistapaa ja seurantaa",
+      "description": "Napsauta \" Kohdistuksen esikatselu \" toistaaksesi leikkeet synkronointipisteiden ympärillä. Katso, kuinka golfmaila lähestyy palloa. Jos toinen puoli on jo ohittanut iskun, kun toinen saavuttaa sen, pysäytä esikatselu ja säädä riviä kehyksellä.",
+      "detail": "Kun tapahtuma tulee riviin, laita \" Synkronoitu toisto \" päälle ja napsauta \" Käytä \" palataksesi työtilaan."
+    },
+    {
+      "title": "Tarkista viereiset kehykset",
+      "description": "Keskeytä videot toiminnon kohdalla ja valitse yksi ruutu. Paina Option – Vasen nuoli ( ⌥← ) siirtyäksesi taaksepäin tai Option – oikea nuoli ( ⌥→ ) siirtyäksesi eteenpäin. Valittu video asettaa askeleen ja sen synkronoitu kumppani seuraa tallennetulla siirtymällä.",
+      "detail": "Lue kuva kummaltakin puolelta. Tarkista golfmailan asento juuri ennen kosketusta ja pallon liike seuraavalla kehyksellä.",
+      "image": {
+        "src": "/images/mac/synced-swings.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Kaksi golfswingin tallennetta vierekkäin vastaavissa liikkeen vaiheissa",
+        "caption": "Videot säilyttävät alkuperäiset aikaleimansa, kun taas niiden synkronointipisteet kohdistavat toiminnan."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Palaa siihen hetkeen, jolla on merkitystä",
+    "featuresIntro": "Säilytä viite, jonka voit tunnistaa molemmista kulmista. Pelkästään aikaleima riittää harvoin tunnistamaan toiminnan uudelleen.",
+    "features": [
+      {
+        "title": "Valitse toinen viite toiselle liikkeelle",
+        "description": "Lisää \" Synkronointiryhmät \" -kohtaan toinen ryhmä ja aseta pisteet eri tapahtumalle, kuten backswingin yläosaan. Vaihda ryhmiä palataksesi aikaisempaan tasaukseen."
+      },
+      {
+        "title": "Tarkista riippumattomat otokset",
+        "description": "Kun vertaat kahta eri suoritusta, kohdista opiskelutapahtuma. Nopeampi toinen heilahdus voi saavuttaa maalinsa aikaisemmin, vaikka molemmat iskut ovat kohdakkain."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Pitääkö kahden aikaleiman täsmää?",
+        "answer": "Ne voivat olla erilaisia. Jos pallo liikkuu 2.4 sekuntia yhdellä tallennuksella ja 5.1 sekuntia toisella, käytä kyseisiä aikoja. Ryhmä pitää 2.7 sekunnin siirtymän."
+      },
+      {
+        "question": "Miksi nuolipainike ohittaa useita sekunteja?",
+        "answer": "Vasen ja oikea nuoli käyttävät ohitusväliäsi. Pidä Option -näppäintä painettuna samalla kun painat yhden kehyksen nuolta. Käytä Synkronointiryhmät -paneelissa sen −1 Frame- ja +1 Frame -painikkeita."
+      },
+      {
+        "question": "Miksi \" Synkronointipiste \" ei ole käytettävissä yhdelle tiedostoistani?",
+        "answer": "Odota, että molemmat videot latautuvat erillisiin ruutuihin. Tarkkuussynkronointi vaatii kaksi videota, jotka järjestelmäsoitin käsittelee. Tiedostot, jotka tarvitsevat vaihtoehtoisen dekooderin, ja verkkosivulle upotetut videot ovat tämän työnkulun ulkopuolella."
+      }
+    ],
+    "closingTitle": "Vertaa samaa liikettä kahdesta kamerakulmasta",
+    "closingDescription": "Avaa pari paikallista tallennetta ja valitse hetki, joka näkyy molemmissa."
+  },
+  "_translation": {
+    "sourceDigest": "9bf15578db101bc723f2eb19094b2089f616c2cb1524aaacac03617f6121872b",
+    "method": "machine-assisted"
+  }
+}

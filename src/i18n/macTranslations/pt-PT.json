@@ -1,0 +1,42 @@
+{
+  "title": "Reproduza vários vídeos no seu Mac",
+  "intro": "Abra vídeos filmados de diferentes ângulos, diferentes planos ou vídeo-aulas numa única janela. Controle cada vídeo em separado ou reproduza todos em conjunto.",
+  "requirements": "macOS 12 ou posterior · Transferência gratuita · Compras opcionais na aplicação",
+  "heroAlt": "Quatro vídeos numa janela Mac dois por dois com a barra de ferramentas de reprodução por cima deles.",
+  "setup": "Abra os seus dois primeiros vídeos",
+  "syncTitle": "Compare o mesmo momento em duas gravações",
+  "syncBody": "Faça uma pausa em cada clipe no momento em que o taco de golfe bate na bola. Defina um “Ponto de sincronização” em cada vídeo e reproduza o par em conjunto. O impacto permanece alinhado mesmo quando as gravações de vídeo começam em momentos diferentes. “Ponto de sincronização” requer VIP.",
+  "syncGuide": "Siga o guia quadro a quadro",
+  "syncCaption": "Duas tacadas de golfe alinhadas com impacto no leitor Mac.",
+  "keysTitle": "Controle o vídeo selecionado ou toda a janela",
+  "keys": [
+    "Selecione um painel",
+    "Reproduzir ou pausar o vídeo selecionado",
+    "Retroceder ou avançar um fotograma",
+    "Reproduzir ou pausar todos os vídeos"
+  ],
+  "layoutTitle": "Escolha o layout da sua filmagem",
+  "layoutBody": "Comece com dois clipes lado a lado. Para ver mais ângulos, escolha um dos 67 layouts predefinidos ou crie o seu próprio. Pode reproduzir até 36 vídeos numa janela. O desempenho da reprodução depende do seu Mac e dos ficheiros de vídeo.",
+  "mixedTitle": "Mantenha uma referência ao lado do vídeo",
+  "mixedBody": "Deixe uma lição a tocar enquanto percorre as suas notas no painel seguinte. Vídeos, imagens, PDF e páginas web podem partilhar uma janela.",
+  "mixedAlt": "Uma página web aberta ao lado de dois vídeos em reprodução no Split Screen Player no Mac.",
+  "saveTitle": "Continue de onde parou",
+  "saveBody": "Guarde um layout, as suas fontes e posições de reprodução como marcador. Dê-lhe um nome para que possa reabrir a mesma comparação mais tarde.",
+  "saveAlt": "O painel de favoritos lista os espaços de trabalho de vídeo, web e comparação guardados.",
+  "hubTitle": "Guias para Mac, iPhone, iPad e Android",
+  "faq": [
+    {
+      "question": "A compra VIP do meu iPhone ou iPad funciona no Mac?",
+      "answer": "Sim. Faça login na Mac App Store com a mesma Apple Account utilizada para comprar VIP. Abra o ecrã de associação na aplicação Mac e escolha Restaurar compras."
+    },
+    {
+      "question": "Posso guardar o meu espaço de trabalho gratuitamente?",
+      "answer": "Guardar um marcador é gratuito. A reabertura do espaço de trabalho guardado com um clique requer VIP."
+    },
+    {
+      "question": "A aplicação Mac pode exportar o ecrã dividido como um vídeo?",
+      "answer": "A edição Mac suporta a reprodução e comparação ao vivo. A exportação de vídeo em ecrã dividido está disponível no iPhone, iPad e Android."
+    }
+  ],
+  "spaceKey": "Barra de espaço"
+}

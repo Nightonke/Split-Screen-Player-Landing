@@ -1,0 +1,96 @@
+{
+  "slug": "play-multiple-videos-mac",
+  "platform": "mac",
+  "topic": "playback",
+  "relatedFeature": "multi-video-player",
+  "relatedSlugs": [
+    "sync-videos-frame-by-frame-mac"
+  ],
+  "tips": [],
+  "eyebrow": "Mac · Reproducció de múltiples vídeos",
+  "title": "Com reproduir dos o més vídeos alhora a Mac",
+  "seoTitle": "Com reproduir diversos vídeos colze a costat a Mac",
+  "metaDescription": "Obriu dos vídeos locals un al costat de l'altre al Mac, controleu-los des del teclat i canvieu a una graella de quatre vídeos. Aprèn quan una selecció es converteix en una llista de reproducció.",
+  "keywords": [
+    "reproduir diversos vídeos al Mac",
+    "mira dos vídeos un al costat de l'altre",
+    "graella de quatre vídeos"
+  ],
+  "summary": "Posa dos angles de càmera en una finestra Mac. Podeu posar en pausa la presa de referència mentre l'altra segueix reproduint, silenciar una banda sonora o iniciar i aturar tots els panells junts.",
+  "answer": "Premeu ⇧⌘L per triar un disseny de dues columnes. Premeu ⌘O, Command feu clic a dos fitxers de vídeo i, a continuació, feu clic a Obre. Cadascú té el seu propi panell. Utilitza la barra espaiadora per al vídeo seleccionat i ⌘Return per a tots els vídeos.",
+  "steps": [
+    {
+      "title": "Trieu dos panells un al costat de l'altre",
+      "description": "Obriu Split Screen Player i premeu Shift-Command-L ( ⇧⌘L ). Al selector de disseny, premeu 2 per filtrar per recompte de panells. Trieu la segona miniatura de la primera fila, la que té dues columnes iguals.",
+      "image": {
+        "src": "/images/mac/layout-picker.webp",
+        "width": 1080,
+        "height": 545,
+        "alt": "El selector de disseny Mac amb una disposició de dues columnes disponible",
+        "caption": "El divisor vertical de la miniatura dóna a cada vídeo la seva pròpia columna."
+      }
+    },
+    {
+      "title": "Obriu els dos fitxers per a l'espai de treball",
+      "description": "Premeu ⌘O. Al selector de fitxers macOS, manteniu premuda Command mentre feu clic als dos fitxers de vídeo i, a continuació, feu clic a Obre. Amb dos clips i dos panells, apareix un vídeo a cada costat.",
+      "detail": "Per substituir només un angle, moveu el punter sobre aquest panell, premeu ⇧⌘O i seleccioneu un fitxer. Si seleccioneu diversos vídeos mitjançant aquesta ordre específica del panell, es crea una llista de reproducció per a aquest panell.",
+      "image": {
+        "src": "/images/mac/file-picker.webp",
+        "width": 1056,
+        "height": 672,
+        "alt": "Swing A.mov i Swing B.mov seleccionats junts al selector de fitxers macOS",
+        "caption": "Obriu el selector amb ⌘O quan vulgueu omplir diversos panells."
+      }
+    },
+    {
+      "title": "Controla un angle o tots dos",
+      "description": "Moveu el punter sobre un vídeo o premeu 1 o 2 per seleccionar-ne el panell. Amb els controls enllaçats desactivats, la barra espaiadora posa en pausa o reprèn el vídeo. Premeu M sobre l'angle que voleu silenciar perquè només escolteu l'altra banda sonora.",
+      "detail": "Premeu ⌘Return per posar en pausa tots els vídeos si s'està reproduint. Premeu-lo de nou un cop tots estiguin en pausa per iniciar-los junts."
+    },
+    {
+      "title": "Afegiu dos angles més en una quadrícula",
+      "description": "Torneu a obrir el selector de disseny amb ⇧⌘L, premeu 4 i trieu la graella de dos en dos. Mou el punter a cada panell buit i fes servir ⇧⌘O per afegir un clip nou alhora.",
+      "image": {
+        "src": "/images/mac/four-videos.webp",
+        "width": 1440,
+        "height": 760,
+        "alt": "Quatre vídeos disposats en una graella de dos en dos en una finestra Mac",
+        "caption": "Cada panell de la graella té el seu propi vídeo i controls."
+      }
+    }
+  ],
+  "article": {
+    "featuresHeading": "Mantingueu una configuració que utilitzeu sovint",
+    "featuresIntro": "Una revisió de quatre angles i una cua de preses utilitzen diferents parts del mateix espai de treball.",
+    "features": [
+      {
+        "title": "Mantingueu una cua en un panell",
+        "description": "Mantingueu una referència a l'esquerra. A la dreta, obriu diverses preses amb ⇧⌘O. Utilitzeu ⌘← o ⌘→ en aquest panell per canviar entre les preses mentre la referència es manté al seu lloc."
+      },
+      {
+        "title": "Deseu l'espai de treball",
+        "description": "Feu clic a l'estrella \" Preferit \" a la barra d'eines per desar els vídeos i el seu disseny. Desar un favorit és gratuït. Restaurar-lo des de la \" Llista de favorits \" requereix VIP."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Per què els meus dos vídeos es reprodueixen un darrere l'altre?",
+        "answer": "Comparteixen la llista de reproducció d'un panell. Seleccioneu un disseny de dos panells i torneu a obrir els dos fitxers amb ⌘O des de l'espai de treball. També podeu obrir un sol fitxer a cada panell buit."
+      },
+      {
+        "question": "Com puc tornar a la mateixa acció en dos angles?",
+        "answer": "Si les gravacions de vídeo van començar en diferents moments, trieu un esdeveniment visible als dos clips i establiu un \" Punt de sincronització \" en cadascun. La guia de sincronització Mac mostra els passos."
+      },
+      {
+        "question": "Com puc veure totes les dreceres de teclat Mac?",
+        "answer": "Premeu ⌘/ per obrir \" Dreceres de teclat \". Cerqueu l'acció que necessiteu, com ara el volum, la disposició o la reproducció/pausa."
+      }
+    ],
+    "closingTitle": "Prova-ho amb dos clips del teu Mac",
+    "closingDescription": "Comenceu amb una referència i un altre angle. Afegiu més panells quan els necessiteu."
+  },
+  "_translation": {
+    "sourceDigest": "a6123e515e68d7d31210754d3dbdc7688c05145048c3806b76e5aa26e8ade96f",
+    "method": "machine-assisted"
+  }
+}
