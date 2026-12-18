@@ -4,7 +4,7 @@
     "description": "{device}で複数の動画を額縁に入れて並べます。構図、フレーム、背景を選び、ブックマークに保存して再表示できます。",
     "summary": "各動画を独立した額縁に入れ、ギャラリーとして配置します。額縁の中でも動画が再生されるため、思い出の場面を動く展示にできます。",
     "answer": "ツールバーの{gallery}を開き、Content → Addから動画を追加します。{templateTab}で構図を選び、Styleで外観を調整し、星形ボタンでブックマークに保存します。",
-    "requirement": "この例はPremiumで8つの動画フレームを使用しています。3本以上の動画や写真フレームにはPremiumが必要です。ボタンがない場合はMore → Settings → {customizeToolbar}で{gallery}を追加します。 ブックマークの保存と復元にもPremiumが必要です。",
+    "requirement": "この例では動画を8つの額縁に配置します。動画を3本以上使う場合や写真を入れる場合は会員登録が必要です。More → Settings → {customizeToolbar} から {gallery} を追加できます。 {bookmarkAccess}",
     "steps": [
       {
         "title": "ギャラリーに使う動画を選ぶ",
@@ -53,7 +53,7 @@
     "description": "Disposez plusieurs vidéos dans des cadres sur {device}. Choisissez une composition, personnalisez le fond et les cadres, puis enregistrez la galerie en favori.",
     "summary": "Donnez à chaque vidéo son propre cadre et organisez les clips comme une galerie. Les vidéos continuent à jouer à l’intérieur : votre collection devient une exposition animée.",
     "answer": "Ouvrez {gallery} dans la barre d’outils. Dans Content, utilisez Add pour ajouter des vidéos. Choisissez une composition dans {templateTab}, personnalisez Style, puis enregistrez avec le bouton étoile.",
-    "requirement": "Cet exemple utilise Premium et huit cadres vidéo. Plus de deux vidéos et les cadres photo nécessitent Premium. Si le bouton manque, ajoutez {gallery} dans More → Settings → {customizeToolbar}. L’enregistrement et la restauration des favoris nécessitent aussi Premium.",
+    "requirement": "Cet exemple utilise huit cadres vidéo. Un abonnement est requis au-delà de deux vidéos ou dès le premier cadre photo. Retrouvez {gallery} dans More → Settings → {customizeToolbar}. {bookmarkAccess}",
     "steps": [
       {
         "title": "Choisir les vidéos de la galerie",
@@ -102,7 +102,7 @@
     "description": "Build a gallery of playing videos on {device}. Choose a composition, add picture frames, adjust the background, and save the wall as a bookmark.",
     "summary": "Give each video its own picture frame and arrange the clips as a gallery. The videos keep playing inside the frames, so a collection of moments becomes a moving wall of pictures.",
     "answer": "Open {gallery} from the toolbar. In Content, use Add to choose local videos. Select a composition in {templateTab}, customize the frames in Style, then use the star button to save a bookmark.",
-    "requirement": "This example uses Premium and eight video frames. More than two videos and photo frames require Premium. Add {gallery} through More → Settings → {customizeToolbar} if it is missing. Saving and restoring bookmarks also requires Premium.",
+    "requirement": "This example uses eight video frames. More than two videos or any photo frames require a membership. Find {gallery} in More → Settings → {customizeToolbar}. {bookmarkAccess}",
     "steps": [
       {
         "title": "Choose videos for the gallery",
@@ -151,7 +151,7 @@
     "description": "Coloque vários vídeos em molduras no {device}. Escolha a composição, personalize as molduras e o fundo e salve a galeria como favorito.",
     "summary": "Dê a cada vídeo sua própria moldura e organize os clipes como uma galeria. Eles continuam sendo reproduzidos dentro das molduras, transformando a coleção em uma exposição em movimento.",
     "answer": "Abra {gallery} na barra de ferramentas. Em Content, use Add para adicionar vídeos. Escolha uma composição em {templateTab}, personalize Style e salve um favorito com o botão de estrela.",
-    "requirement": "Este exemplo usa Premium e oito molduras de vídeo. Mais de dois vídeos e molduras de fotos exigem Premium. Se o botão não aparecer, adicione {gallery} em More → Settings → {customizeToolbar}. Salvar e restaurar favoritos também requer Premium.",
+    "requirement": "Este exemplo usa oito molduras de vídeo. Para usar mais de dois vídeos ou qualquer moldura de foto, é necessário ter uma assinatura. Procure {gallery} em More → Settings → {customizeToolbar}. {bookmarkAccess}",
     "steps": [
       {
         "title": "Escolher os vídeos da galeria",
@@ -200,7 +200,7 @@
     "description": "{device}에서 여러 영상을 액자에 넣어 배치하세요. 구도, 액자, 배경을 고르고 북마크로 저장해 다시 열 수 있습니다.",
     "summary": "영상마다 독립된 액자를 만들어 갤러리처럼 배치합니다. 액자 안에서도 영상이 계속 재생되어 여러 장면을 움직이는 전시로 보여 줍니다.",
     "answer": "도구 모음에서 {gallery}를 열고 Content → Add로 영상을 추가합니다. {templateTab}에서 구도를 고르고 Style에서 모양을 조절한 뒤 별 버튼으로 북마크를 저장합니다.",
-    "requirement": "예시는 Premium으로 8개의 영상 액자를 사용합니다. 영상 3개 이상이나 사진 액자에는 Premium이 필요합니다. 버튼이 없다면 More → Settings → {customizeToolbar}에서 {gallery}를 추가하세요. 북마크 저장과 복원에도 Premium이 필요합니다.",
+    "requirement": "이 예시에서는 동영상 액자 8개를 사용합니다. 동영상이 3개 이상이거나 사진 액자가 하나라도 있으면 멤버십이 필요합니다. More → Settings → {customizeToolbar}에서 {gallery} 버튼을 찾으세요. {bookmarkAccess}",
     "steps": [
       {
         "title": "갤러리에 사용할 영상 선택하기",
@@ -249,7 +249,7 @@
     "description": "Coloca varios vídeos en marcos en {device}. Elige la composición, personaliza los marcos y el fondo, y guarda la galería como marcador.",
     "summary": "Dale a cada vídeo su propio marco y organiza los clips como una galería. Los vídeos siguen reproduciéndose dentro de los marcos y convierten la colección en una exposición en movimiento.",
     "answer": "Abre {gallery} desde la barra de herramientas. En Content, usa Add para añadir vídeos. Elige una composición en {templateTab}, personaliza Style y guarda un marcador con el botón de estrella.",
-    "requirement": "Este ejemplo utiliza Premium y ocho marcos de vídeo. Más de dos vídeos y los marcos de fotos requieren Premium. Si falta el botón, añade {gallery} en More → Settings → {customizeToolbar}. Guardar y restaurar marcadores también requiere Premium.",
+    "requirement": "Este ejemplo usa ocho marcos de vídeo. Si usas más de dos vídeos o algún marco de fotos, necesitas una suscripción. Busca {gallery} en More → Settings → {customizeToolbar}. {bookmarkAccess}",
     "steps": [
       {
         "title": "Elegir los vídeos de la galería",
@@ -298,7 +298,7 @@
     "description": "在{device}上把多个视频放进相框，选择画廊构图、相框样式和背景，再保存为可恢复的书签。",
     "summary": "为每个视频加上独立相框，将多个片段排列成一面画廊。视频会在相框内继续播放，让一组画面成为动态展示。",
     "answer": "从工具栏打开 {gallery}，在 Content 中选择 Add 添加本地视频。在 {templateTab} 中选择构图，在 Style 中调整外观，最后点击星形按钮保存书签。",
-    "requirement": "本例使用高级会员和八个视频相框。超过两个视频或使用照片相框需要高级会员。如果没有 {gallery} 按钮，可在 More → Settings → {customizeToolbar} 中添加。 保存和恢复书签也需要高级会员。",
+    "requirement": "本例使用 8 个视频相框。超过两个视频或添加照片相框需要会员。可在 More → Settings → {customizeToolbar} 中添加 {gallery}。{bookmarkAccess}",
     "steps": [
       {
         "title": "选择画廊使用的视频",
@@ -347,7 +347,7 @@
     "description": "Ordnen Sie mehrere Videos auf {device} in Bilderrahmen an. Wählen Sie Komposition, Rahmen und Hintergrund und speichern Sie die Galerie als Lesezeichen.",
     "summary": "Geben Sie jedem Video einen eigenen Bilderrahmen und ordnen Sie die Clips wie eine Galerie an. Die Videos laufen in ihren Rahmen weiter und machen die Sammlung zu einer bewegten Ausstellung.",
     "answer": "Öffnen Sie {gallery} in der Werkzeugleiste. Unter Content fügen Sie mit Add Videos hinzu. Wählen Sie eine Komposition in {templateTab}, passen Sie Style an und speichern Sie mit der Stern-Schaltfläche.",
-    "requirement": "Das Beispiel verwendet Premium und acht Videorahmen. Mehr als zwei Videos sowie Fotorahmen erfordern Premium. Fehlt die Funktion, ergänzen Sie {gallery} unter More → Settings → {customizeToolbar}. Auch das Speichern und Wiederherstellen von Lesezeichen erfordert Premium.",
+    "requirement": "Dieses Beispiel verwendet acht Videorahmen. Für mehr als zwei Videos oder einen oder mehrere Fotorahmen benötigen Sie eine Mitgliedschaft. Sie finden {gallery} unter More → Settings → {customizeToolbar}. {bookmarkAccess}",
     "steps": [
       {
         "title": "Videos für die Galerie auswählen",

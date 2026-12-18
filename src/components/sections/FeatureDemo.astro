@@ -1,0 +1,138 @@
+---
+import type { FeatureDemo } from "@/i18n/featureDemos";
+
+interface Props {
+  demo: FeatureDemo;
+}
+
+const { demo } = Astro.props;
+const first = demo.clips[0];
+---
+<div class="site-shell chapter-grid demo-grid">
+  <div class="chapter-copy" data-reveal>
+    <p class="section-kicker">iPhone / iPad</p>
+    <h2 class="demo-title">{demo.detailTitle}</h2>
+    <p class="chapter-description">{demo.detailIntro}</p>
+    <ul class="chapter-points">
+      {demo.bullets.map(([title, text]) => <li><div><strong>{title}</strong> {text}</div></li>)}
+    </ul>
+    <p class="demo-note">{demo.note}</p>
+    <div class="demo-guides"><slot /></div>
+  </div>
+
+  <div class="chapter-visual chapter-image-visual demo-viewer" data-demo data-reveal>
+    <div class="demo-picker">
+      {demo.clips.length > 1 ? demo.clips.map((clip, i) => (
+        <a href={`/demos/${clip.file}.mp4`} data-choice data-poster={`/demos/${clip.file}.jpg`} data-description={clip.description}
+          aria-controls={`demo-${first.file}`} aria-current={i === 0 ? "true" : "false"}>
+          {clip.label}
+        </a>
+      )) : <span>{first.label}</span>}
+    </div>
+    <div class="chapter-image-window">
+      <video id={`demo-${first.file}`} src={`/demos/${first.file}.mp4`}
+        poster={`/demos/${first.file}.jpg`} width="590" height="1280"
+        controls muted loop playsinline preload="none" aria-label={first.description}>
+        <a href={`/demos/${first.file}.mp4`}>{first.description}</a>
+      </video>
+    </div>
+    <div class="chapter-visual-meta"><span>iPhone / iPad</span></div>
+  </div>
+</div>
+
+<script>
+  for (const viewer of document.querySelectorAll<HTMLElement>("[data-demo]")) {
+    const video = viewer.querySelector("video")!;
+    const links = viewer.querySelectorAll<HTMLAnchorElement>("[data-choice]");
+    const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+    let inView = false;
+    let resume = true;
+    const play = () => {
+      // Native controls remain available if the browser declines autoplay.
+      void video.play().catch(() => {});
+    };
+    links.forEach(link => {
+      link.addEventListener("click", event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        if (video.src !== link.href) {
+          video.poster = link.dataset.poster!;
+          video.setAttribute("aria-label", link.dataset.description!);
+          video.src = link.href;
+        } else {
+          video.currentTime = 0;
+        }
+        links.forEach(item => item.setAttribute("aria-current", String(item === link)));
+        play();
+      });
+    });
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(([entry]) => {
+        const visible = entry.isIntersecting;
+        if (visible === inView) return;
+        inView = visible;
+        if (!visible) {
+          resume = !video.paused;
+          video.pause();
+        } else if (resume && !reducedMotion.matches) {
+          play();
+        }
+      });
+      observer.observe(viewer);
+    }
+  }
+</script>
+
+<style>
+  .demo-grid { overflow-wrap: anywhere; }
+  .demo-title {
+    margin: 0;
+    font: 900 clamp(2.45rem,4.5vw,4.5rem)/1.02 var(--display);
+    letter-spacing: -.055em;
+    text-wrap: balance;
+  }
+  :lang(zh) .demo-title { line-height: 1.16; letter-spacing: -.04em; }
+  .demo-title:is(:lang(ar), :lang(fa), :lang(ur), :lang(hi), :lang(bn), :lang(th)) {
+    line-height: 1.28;
+    letter-spacing: normal;
+  }
+  .demo-guides { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+  .demo-grid .chapter-points { margin: 1.4rem 0 0; }
+  .demo-grid .chapter-points li { font-weight: 450; line-height: 1.5; }
+  .chapter-points strong { display: block; font-weight: 850; }
+  .demo-note { margin: .85rem 0 1.4rem; font-size: .91rem; line-height: 1.5; color: var(--ink-soft); }
+  .demo-viewer .chapter-image-window { padding: 8px; }
+  .demo-viewer video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 590 / 1280;
+    border-radius: var(--chapter-image-radius);
+    background: #000;
+  }
+  .demo-picker {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    margin: 0 0 12px;
+    font-size: .94rem;
+    font-weight: 800;
+    text-align: center;
+  }
+  .demo-picker a, .demo-picker span {
+    padding: .6rem .4rem;
+    border-radius: 100px;
+    flex: 1 1 auto;
+    min-width: 0;
+    hyphens: auto;
+    text-decoration: none;
+  }
+  .demo-picker a:hover { background: var(--paper-strong); }
+  .demo-picker a[aria-current=true] { background: var(--ink); color: var(--paper-strong); }
+  @media (max-width: 480px) {
+    .demo-title { font-size: clamp(2rem,9vw,2.6rem); }
+    .demo-picker { font-size: .82rem; }
+  }
+</style>

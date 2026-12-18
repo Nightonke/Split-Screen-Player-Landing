@@ -34,7 +34,7 @@
       },
       {
         "title": "よく使う配置を保存する",
-        "description": "ワークスペースのブックマークで後から開けます。元ファイルと権限を保持してください。ブックマークにはPremiumが必要です。"
+        "description": "{bookmarkAccess} 同じ配置を再び開くには、元のファイルとアクセス権限を維持してください。"
       }
     ],
     "faq": [
@@ -83,7 +83,7 @@
       },
       {
         "title": "Enregistrer une disposition utile",
-        "description": "Un signet d’espace de travail permet de la rouvrir. Conservez fichiers et autorisations. Les signets nécessitent Premium."
+        "description": "{bookmarkAccess} Conservez les fichiers d’origine et les autorisations d’accès pour rouvrir cette disposition."
       }
     ],
     "faq": [
@@ -132,7 +132,7 @@
       },
       {
         "title": "Save a useful arrangement",
-        "description": "Use a workspace bookmark to reopen the composition later, keeping the original files and access permissions available. Bookmarks require Premium."
+        "description": "{bookmarkAccess} Keep the original files and access permissions to reopen this arrangement later."
       }
     ],
     "faq": [
@@ -181,7 +181,7 @@
       },
       {
         "title": "Salvar uma organização útil",
-        "description": "Reabra depois com um favorito do espaço de trabalho. Mantenha arquivos e permissões. Favoritos exigem Premium."
+        "description": "{bookmarkAccess} Mantenha os arquivos originais e as permissões de acesso para reabrir esse layout mais tarde."
       }
     ],
     "faq": [
@@ -230,7 +230,7 @@
       },
       {
         "title": "자주 쓰는 배치 저장하기",
-        "description": "작업 공간 북마크로 나중에 다시 여세요. 원본과 접근 권한을 유지해야 하며 북마크는 Premium이 필요합니다."
+        "description": "{bookmarkAccess} 나중에 같은 배치를 다시 열려면 원본 파일과 접근 권한을 유지하세요."
       }
     ],
     "faq": [
@@ -279,7 +279,7 @@
       },
       {
         "title": "Guardar una distribución útil",
-        "description": "Recupérala después con un marcador del espacio de trabajo. Mantén los archivos y permisos. Los marcadores requieren Premium."
+        "description": "{bookmarkAccess} Conserva los archivos originales y los permisos de acceso para volver a abrir esta disposición."
       }
     ],
     "faq": [
@@ -328,7 +328,7 @@
       },
       {
         "title": "保存常用的排列",
-        "description": "可用工作区书签保存组合，以便下次打开，并保持原文件与访问权限可用。书签需要 Premium。"
+        "description": "{bookmarkAccess} 请保留原文件和访问权限，以便下次打开这组视频。"
       }
     ],
     "faq": [
@@ -377,7 +377,7 @@
       },
       {
         "title": "Eine nützliche Anordnung speichern",
-        "description": "Öffnen Sie sie später über ein Arbeitsbereich-Lesezeichen. Behalten Sie Dateien und Berechtigungen. Lesezeichen benötigen Premium."
+        "description": "{bookmarkAccess} Behalten Sie die Originaldateien und Zugriffsrechte bei, damit Sie diese Anordnung später erneut öffnen können."
       }
     ],
     "faq": [

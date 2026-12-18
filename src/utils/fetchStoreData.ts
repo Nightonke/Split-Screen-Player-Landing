@@ -1,4 +1,5 @@
 import { storeDataConfig } from "@config/site";
+import { appFacts } from "@config/appFacts";
 import type { StoreData } from "@/types/content";
 
 async function getAppleApp(appId: number, country = "us") {
@@ -54,7 +55,7 @@ export async function fetchStoreData(): Promise<Partial<StoreData>> {
                 score: Math.round(data.averageUserRating * 10) / 10 || 0,
                 count: formatRatingCount(data.userRatingCount || 0),
             },
-            ageRating: data.contentAdvisoryRating || "4+",
+            ageRating: data.contentAdvisoryRating || appFacts.ageRating,
             version: data.version,
             minimumOS: data.minimumOsVersion,
             releaseDate: formatReleaseDate(data.currentVersionReleaseDate),

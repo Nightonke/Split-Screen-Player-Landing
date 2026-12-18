@@ -1,3 +1,4 @@
+import guideRollout from "./guideRollout.json";
 import type { generatedTranslations } from "./generatedTranslations";
 import registry from "./localeRegistry.json";
 import guideAvailability from "./guideAvailability.json";
@@ -15,6 +16,8 @@ export function isGuideLocale(locale: Locale): locale is GuideLocale {
 
 /** An absent entry means no guide routes; arrays enable publishing individual guides. */
 export function isGuidePublished(locale: Locale, slug: string): boolean {
+  // New articles can launch in a subset of the full catalog languages.
+  if (Object.hasOwn(guideRollout, slug)) return guideRollout[slug as keyof typeof guideRollout].includes(locale);
   const availability = (guideAvailability as Partial<Record<Locale, "all" | string[]>>)[locale];
   return availability === "all" || (Array.isArray(availability) && availability.includes(slug));
 }
@@ -24,8 +27,9 @@ export const localeDetectionEntries = locales.flatMap((locale) =>
 ).sort(([left], [right]) => right.length - left.length);
 
 export const localizedPath = (locale: Locale, page = "") => {
-  const cleanPage = page.replace(/^\/|\/$/g, "");
-  const suffix = cleanPage ? `${cleanPage}/` : "";
+  const [path, fragment] = page.split("#", 2);
+  const cleanPage = path.replace(/^\/|\/$/g, "");
+  const suffix = (cleanPage ? `${cleanPage}/` : "") + (fragment ? `#${fragment}` : "");
   return locale === defaultLocale ? `/${suffix}` : `/${locale}/${suffix}`;
 };
 

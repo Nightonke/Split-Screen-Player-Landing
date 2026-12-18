@@ -1,0 +1,1162 @@
+{
+  "walkthroughs": {
+    "free-split-iphone-ipad": {
+      "title": "Disposer librement ses vidéos sur iPhone et iPad",
+      "keywords": [
+        "Écran partagé libre",
+        "Déplacement et taille",
+        "Signets"
+      ],
+      "summary": "Agrandissez la démonstration, placez votre enregistrement à côté et enregistrez la disposition pour retrouver les deux vidéos à leur place.",
+      "answer": "Ouvrez « Choisir la mise en page » et choisissez « Écran partagé libre ». Faites glisser la poignée à quatre directions au milieu d’une vidéo pour la déplacer. Faites glisser la flèche diagonale en bas à droite pour la redimensionner. Placez la vidéo principale en premier afin que les plus petites restent à l’écart de l’action.",
+      "note": "« Écran partagé libre » nécessite VIP. L’exemple utilise des vidéos locales sur un iPhone. Les mêmes commandes sont disponibles sur iPad.",
+      "demo": "Déplacez et redimensionnez plusieurs vidéos à l’aide des poignées centrales et des flèches d’angle.",
+      "steps": [
+        [
+          "Ouvrir « Écran partagé libre »",
+          "Appuyez sur l’icône de grille dans la barre d’outils inférieure pour ouvrir « Choisir la mise en page ». Choisissez « Écran partagé libre » en bas à gauche, sous les dispositions prédéfinies.",
+          "« Écran partagé libre » et « Mode magazine » se trouvent sous les filtres de mise en page."
+        ],
+        [
+          "Choisir les vidéos",
+          "Si vous avez déjà deux clips à l’écran, appuyez sur « Utiliser les vidéos ouvertes » pour les conserver. Vous pouvez également choisir Fichiers pour les clips locaux ou Vidéos pour votre photothèque.",
+          "Le menu source propose « Utiliser les vidéos ouvertes » lorsque les vidéos sont déjà ouvertes."
+        ],
+        [
+          "Déplacer la vidéo de référence",
+          "Sélectionnez la flèche à quatre directions dans la barre d’outils flottante. Tenez la poignée au milieu d’une vidéo et faites-la glisser en position. Avec deux swings de golf, laissez suffisamment d’espace pour voir tout le parcours du club.",
+          "Chaque clip de golf possède sa propre poignée à quatre voies."
+        ],
+        [
+          "Ajuster la taille depuis le coin",
+          "Faites glisser la flèche diagonale en bas à droite vers l’intérieur pour réduire la vidéo ou vers l’extérieur pour l’agrandir. Pour un mélange de clips horizontaux et verticaux, dimensionnez d’abord la vue principale.",
+          "La flèche en bas à droite redimensionne la vidéo. La croix en haut à droite le ferme."
+        ],
+        [
+          "Vérifier les chevauchements",
+          "Appuyez sur l’icône de lecture pour voir si une vidéo couvre l’une des actions. Utilisez les rectangles qui se chevauchent pour faire avancer un clip complètement caché. S’il y a trop d’espaces, appuyez sur « Placement auto. » et affinez les positions individuelles.",
+          "Chaque vidéo peut avoir une taille différente, avec un espace entre les clips."
+        ],
+        [
+          "Ajouter un autre angle de vue",
+          "Appuyez sur les curseurs de la barre d’outils flottante et choisissez « Ajout » pour afficher un autre angle de caméra. Pour conserver uniquement les deux clips ici, appuyez sur « Terminé ».",
+          "Les paramètres « Écran partagé libre » affichent le nombre de vidéos, l’orientation de la mise en page et le bouton « Ajout »."
+        ],
+        [
+          "Enregistrer la disposition dans les signets",
+          "Appuyez sur l’étoile dans la barre d’outils inférieure. Lorsque « Signet ajouté » apparaît, appuyez sur « Nommer », saisissez un nom mémorable et appuyez sur « Terminé ». Conservez les fichiers sources et leurs autorisations d’accès afin de pouvoir rouvrir le signet plus tard.",
+          "La confirmation comprend un aperçu et une option pour nommer le signet."
+        ]
+      ],
+      "more": [
+        "Configurez d’abord la vue principale",
+        "Décidez de ce qui doit rester visible tout au long du clip avant d’ajouter d’autres angles."
+      ],
+      "tips": [
+        [
+          "Annuler un mouvement accidentel",
+          "Appuyez sur la flèche incurvée de la barre d’outils flottante pour annuler le dernier ajustement et repositionner le clip à partir de là."
+        ],
+        [
+          "Gardez deux bords ensemble",
+          "Pour deux clips qui doivent toujours partager un bord, utilisez une disposition prédéfinie et faites glisser son séparateur."
+        ]
+      ],
+      "faq": [
+        [
+          "Pourquoi le glisser contrôle-t-il la lecture ?",
+          "Sélectionnez la flèche à quatre directions sur la barre d’outils flottante et faites-la glisser depuis la poignée centrale. Le mode lecture envoie des gestes au joueur."
+        ],
+        [
+          "Un favori crée-t-il une vidéo que je peux envoyer ?",
+          "Un signet rouvre l’espace de travail dans l’application. Pour partager un fichier terminé, utilisez l’exportation vidéo en écran partagé."
+        ],
+        [
+          "Les favoris nécessitent-ils VIP ?",
+          "L’enregistrement et la gestion des favoris sont gratuits sur iPhone et iPad. La restauration d’un espace de travail et l’utilisation de « Écran partagé libre » nécessitent VIP."
+        ]
+      ],
+      "closing": [
+        "Commencez avec deux clips",
+        "Faites de l’une la vue principale et déplacez l’autre là où vous pouvez les comparer confortablement."
+      ]
+    },
+    "magazine-split-iphone-ipad": {
+      "title": "Enchaîner des vidéos en mode magazine sur iPhone et iPad",
+      "keywords": [
+        "Mode magazine",
+        "Disposition automatique",
+        "Lecture en continu"
+      ],
+      "summary": "Dès qu’une vidéo se termine, la suivante prend sa place. Réglez le nombre de vidéos à l’écran et leur disposition sans interrompre les autres.",
+      "answer": "Sélectionnez « Mode magazine » dans le sélecteur de mise en page. Choisissez un groupe de vidéos et définissez « Minimum » et « Maximum » sur cinq. Appuyez sur « Terminé » et regardez ce qui arrive aux autres vues à la fin du clip le plus court.",
+      "note": "« Mode magazine » nécessite VIP. Sélectionnez plus de clips que vous ne prévoyez d’afficher en même temps afin qu’une autre vidéo soit prête à être lue.",
+      "demo": "Réduisez le nombre de vidéos simultanées de six à cinq et regardez la mise en page se recharger.",
+      "steps": [
+        [
+          "Ouvrir « Mode magazine »",
+          "Appuyez sur l’icône de grille dans la barre d’outils inférieure pour ouvrir « Choisir la mise en page ». Choisissez « Mode magazine » en bas à droite.",
+          "« Mode magazine » se trouve à droite sous les filtres de mise en page."
+        ],
+        [
+          "Choisir des vidéos de durées différentes",
+          "Sélectionnez des vidéos dans Photos ou Fichiers. Cet exemple utilise huit clips dans un mélange de portrait et de paysage. Une fois qu’ils démarrent, appuyez sur les curseurs de la barre d’outils flottante pour ouvrir les paramètres.",
+          "Les vidéos remplissent une mise en page avec des commandes flottantes en dessous."
+        ],
+        [
+          "Définir le nombre de vidéos simultanées",
+          "Définissez « Minimum » et « Maximum » sur 5, puis appuyez sur « Terminé ». Donnez aux curseurs différentes valeurs pour autoriser une plage. « Lecture aléatoire » modifie l’ordre et Loop répète la collection.",
+          "Huit vidéos sont sélectionnées avec les deux limites fixées à cinq."
+        ],
+        [
+          "Choisir et verrouiller la disposition",
+          "Appuyez sur l’aperçu de la mise en page à gauche de la barre d’outils flottante pour essayer une autre disposition. Une fois que vous aimez les positions, ouvrez les paramètres, activez « Verrouiller la disposition » et appuyez sur « Terminé ».",
+          "L’aperçu de la mise en page modifie la disposition. La double flèche change de groupe."
+        ],
+        [
+          "Observer la fin de la vidéo la plus courte",
+          "Attendez la fin d’un court clip. La prochaine vidéo disponible prend sa place tandis que les autres continuent. Utilisez la double flèche lorsque vous souhaitez créer un nouveau groupe immédiatement.",
+          "Certains des mêmes clips continuent d’être diffusés à mesure que de nouveaux apparaissent."
+        ]
+      ],
+      "more": [
+        "Contrôler la façon dont la collection est lue",
+        "Le nombre de vidéos, leur disposition et l’ordre de lecture ont des commandes distinctes."
+      ],
+      "tips": [
+        [
+          "Gardez les mêmes créneaux",
+          "Pour une grille fixe avec des clips dans des orientations différentes, définissez les deux limites sur le même nombre et activez « Verrouiller la disposition »."
+        ],
+        [
+          "Étendre la collection",
+          "Ouvrez les paramètres et appuyez sur « Ajout » pour importer plus de clips. Désactivez « Lecture aléatoire » si vous souhaitez suivre la commande."
+        ]
+      ],
+      "faq": [
+        [
+          "Pourquoi un autre clip n’a-t-il pas démarré ?",
+          "Vérifiez si vous avez sélectionné plus de vidéos que celles en cours de lecture. Essayez huit clips dont cinq à l’écran et laissez le plus court se terminer."
+        ],
+        [
+          "« Verrouiller la disposition » met-il la lecture en pause ?",
+          "Cela maintient l’arrangement en place. Les vidéos continuent de jouer et le clip suivant peut encore combler une ouverture."
+        ],
+        [
+          "Puis-je positionner chaque clip moi-même ?",
+          "Choisissez « Écran partagé libre » pour des poignées de déplacement et de redimensionnement individuelles sur chaque vidéo."
+        ]
+      ],
+      "closing": [
+        "Essayez huit clips dans cinq emplacements",
+        "Désactivez « Lecture aléatoire » pour votre première exécution afin de pouvoir suivre le clip suivant en place."
+      ]
+    },
+    "export-full-playlists-iphone-ipad": {
+      "title": "Exporter plusieurs listes de lecture en une vidéo sur écran partagé sur iPhone et iPad",
+      "keywords": [
+        "Liste entière",
+        "Export en écran partagé",
+        "Ordre de lecture"
+      ],
+      "summary": "Placez deux listes côte à côte ou l’une au-dessus de l’autre. Les vidéos de chaque liste défilent dans l’ordre pendant l’export d’un seul fichier.",
+      "answer": "Appuyez sur le plus dans une fenêtre, activez Playlist et sélectionnez deux clips locaux. Répétez dans une autre fenêtre et placez les clips dans l’ordre inverse. Ouvrez Exporter dans la barre d’outils inférieure, choisissez « Vidéo en écran partagé » et définissez « Plage d’exportation » sur « Liste entière ».",
+      "note": "Utilisez des médias locaux prenant en charge l’exportation. Au moins une fenêtre nécessite deux éléments éligibles. Cet exemple utilise le paramètre 720p par défaut. Les options marquées VIP nécessitent une adhésion.",
+      "demo": "Passez de « Élément actuel » à « Liste entière » et affichez une vidéo 20 secondes avec deux vues empilées.",
+      "steps": [
+        [
+          "Vérifier la plage d’exportation par défaut",
+          "Recherchez « Plage d’exportation » sur l’écran « Exporter la vidéo en écran partagé ». « Élément actuel » prend uniquement le clip sélectionné dans chaque fenêtre lorsque vous avez ouvert Exporter. Vérifiez que les deux vues apparaissent dans l’aperçu.",
+          "Avec « Élément actuel » sélectionné, il reste environ sept et huit secondes à ces deux clips."
+        ],
+        [
+          "Choisir « Liste entière »",
+          "Les deux fenêtres vidéo commencent par leur premier élément. Lorsqu’un clip se termine, le clip suivant démarre dans cette fenêtre. Vérifiez l’heure sous l’aperçu. L’exemple dure maintenant environ 20 secondes.",
+          "« Liste entière » réinitialise le début à 00:00 et affiche une durée d’environ 20 secondes."
+        ],
+        [
+          "Vérifier la durée et exporter",
+          "Vérifiez « Durée de l’exportation » afin qu’une courte durée personnalisée ne coupe pas la liste la plus longue. Faites défiler vers le bas et appuyez sur « Exporter l’aperçu 10s » pour vérifier le cadrage. Appuyez sur « Démarrer l’exportation » et confirmez lorsque vous y êtes invité.",
+          "L’aperçu court et « Démarrer l’exportation » sont des actions distinctes."
+        ],
+        [
+          "Vérifier la transition vers la deuxième vidéo",
+          "Appuyez sur Play sur le résultat et recherchez juste avant la fin du premier clip. Vérifiez que chaque fenêtre atteint son deuxième clip. Choisissez « Sauvegarder dans Photos » pour Photos ou « Enregistrer dans Fichiers » pour choisir un dossier.",
+          "La vidéo terminée montre deux vues empilées et fournit des commandes de sauvegarde et de partage."
+        ]
+      ],
+      "more": [
+        "Deux playlists partagent une chronologie",
+        "Les fenêtres vidéo peuvent changer à des moments différents si leurs premiers clips ont des durées différentes."
+      ],
+      "tips": [
+        [
+          "Testez la commande avec les deux mêmes fichiers",
+          "Placez A puis B dans la fenêtre du haut et B puis A dans celle du bas. Après les deux transitions, les clips auraient dû échanger leurs places."
+        ],
+        [
+          "Regardez au-delà de l’aperçu",
+          "Si votre premier clip dure plus de dix secondes, l’aperçu peut se terminer avant le début du clip suivant. Vérifiez le dernier élément dans la vidéo terminée."
+        ]
+      ],
+      "faq": [
+        [
+          "Pourquoi « Liste entière » manque-t-elle ?",
+          "Vous avez peut-être ouvert chaque clip dans une fenêtre distincte. Activez la liste de lecture dans une fenêtre et sélectionnez au moins deux éléments éligibles pour celle-ci. Rouvrez Export pour vérifier la plage."
+        ],
+        [
+          "Pourquoi deux listes 20 secondes font-elles une vidéo 20 secondes ?",
+          "Les deux fenêtres vidéo sont lues simultanément. Les clips de chaque fenêtre sont lus en séquence, de sorte que les deux listes se terminent en 20 secondes."
+        ],
+        [
+          "Puis-je conserver uniquement l’audio ?",
+          "Ouvrez le menu Mode en haut à droite et sélectionnez « Mixage audio ». Vérifiez la plage et les pistes que vous souhaitez inclure."
+        ]
+      ],
+      "closing": [
+        "Transformez deux séquences en une seule vidéo",
+        "Essayez d’abord deux courts clips et vérifiez leur ordre avant d’exporter une liste de lecture plus longue."
+      ]
+    },
+    "export-audio-mix-iphone-ipad": {
+      "title": "Mixer le son de plusieurs vidéos dans un fichier sur iPhone et iPad",
+      "keywords": [
+        "Mixage audio",
+        "Son des vidéos",
+        "M4A"
+      ],
+      "summary": "Écoutez ensemble la musique et les pistes audio des vidéos, réglez leurs niveaux et exportez le mixage au format M4A.",
+      "answer": "Ouvrez des clips locaux avec du son dans deux fenêtres vidéo. Dans Exporter, ouvrez le menu mode en haut à droite et choisissez « Mixage audio ». Sélectionnez les pistes, prévisualisez le mix, puis exportez et appuyez sur « Enregistrer dans Fichiers ».",
+      "note": "L’exemple utilise deux listes de lecture locales avec un test audio. L’enregistrement d’écran est silencieux. Utilisez l’aperçu intégré à l’application pour entendre votre propre mix.",
+      "demo": "Basculez vers « Mixage audio », développez la première piste, inspectez les paramètres de sortie et générez un fichier M4A.",
+      "steps": [
+        [
+          "Choisir les sources et la plage",
+          "Ouvrez Exporter dans la barre d’outils inférieure. Si vous voyez un aperçu vidéo, appuyez sur la pellicule en haut à droite et choisissez « Mixage audio ». Pour les listes de lecture, choisissez « Élément actuel » pour les clips sélectionnés ou « Liste entière » pour chaque élément de la séquence.",
+          "Le bouton pellicule en haut à droite ouvre le menu du mode d’exportation."
+        ],
+        [
+          "Sélectionner les pistes à garder",
+          "Sous « Pistes », recherchez chaque source par son numéro de fenêtre. « Son de la vidéo » identifie une bande-son vidéo. Désactivez toutes les pistes dont vous ne voulez pas. Les deux fenêtres restent allumées dans cet exemple.",
+          "Les deux listes de lecture sont activées et étiquetées avec leurs numéros de fenêtre."
+        ],
+        [
+          "Écouter chaque piste séparément",
+          "Appuyez sur la flèche à côté du nom de la piste et choisissez « Écouter cette piste ». Faites glisser « Volume » pour définir son niveau. Pour la musique sous voix off, baissez d’abord la musique, puis écoutez les deux ensemble.",
+          "La ligne développée affiche le volume, la vitesse de lecture et le contrôle d’écoute individuel."
+        ],
+        [
+          "Écouter le mixage",
+          "Définissez « Format » sur M4A (AAC). Choisissez « Depuis le début » et « Piste la plus longue » pour afficher toute la longueur de la source la plus longue. Activez « Lire les pistes courtes en boucle » si nécessaire. Appuyez sur « Écouter 10 secondes » et lisez l’aperçu.",
+          "Deux pistes sélectionnées font un mix d’environ 20 secondes, avec des boutons de prévisualisation et d’exportation séparés."
+        ],
+        [
+          "Enregistrer le fichier audio",
+          "Appuyez sur « Démarrer l’exportation ». Lorsque « Mixage audio prêt » apparaît, lisez le résultat et vérifiez le début et la fin. Appuyez sur « Enregistrer dans Fichiers », choisissez un dossier et ouvrez le.m4a dans Fichiers pour vérifier qu’il est lu.",
+          "Le M4A fini dispose de commandes de lecture, de sauvegarde et de partage."
+        ]
+      ],
+      "more": [
+        "Écoutez séparément, puis ensemble",
+        "La lecture en solo permet de localiser le bruit ou les voix doublées. Un aperçu combiné vous indique si la musique couvre les paroles."
+      ],
+      "tips": [
+        [
+          "Évitez une bande-son doublée",
+          "Deux caméras enregistrant la même performance peuvent produire un écho. Commencez par l’audio d’une caméra et intégrez les autres pistes une par une."
+        ],
+        [
+          "Gardez l’image avec votre musique",
+          "Passez à « Vidéo en écran partagé » et utilisez ses paramètres audio pour une vidéo terminée. « Mixage audio » produit un fichier uniquement sonore."
+        ]
+      ],
+      "faq": [
+        [
+          "Pourquoi n’y a-t-il aucune piste à sélectionner ?",
+          "Vérifiez que la source locale contient de l’audio et joue avec le son. Enregistrez les médias en ligne dans un fichier local pris en charge avant de rouvrir l’exportation."
+        ],
+        [
+          "Où sont les commandes de fondu ?",
+          "Dans la version 1.0.36, « Mixage audio » dispose de commandes de volume par piste et d’aucun commutateur de fondu séparé. Lorsque vous créez une vidéo, vérifiez les paramètres audio dans « Vidéo en écran partagé » pour connaître les options de fondu disponibles."
+        ],
+        [
+          "Pourquoi ne puis-je entendre que le premier extrait ?",
+          "Vérifiez que « Liste entière » est sélectionnée et que la durée personnalisée est suffisamment longue. L’aperçu de dix secondes peut également se terminer avant que la playlist n’avance."
+        ],
+        [
+          "Comment la musique peut-elle durer aussi longtemps qu’une voix off ?",
+          "Choisissez « Piste la plus longue » et activez « Lire les pistes courtes en boucle ». Si vous avez d’autres pistes courtes, prévisualisez le mixage pour vérifier que leurs répétitions sonnent également correctement."
+        ]
+      ],
+      "closing": [
+        "Essayez un aperçu de dix secondes",
+        "Commencez par une voix et une piste musicale. Ajustez la balance avant de sauvegarder le mixage complet."
+      ]
+    },
+    "compare-body-poses-iphone-ipad": {
+      "title": "Comparer les postures et les angles articulaires sur iPhone et iPad",
+      "keywords": [
+        "Comparaison des mouvements",
+        "Squelette",
+        "Angles articulaires"
+      ],
+      "summary": "Alignez deux swings de golf au même instant du geste. Suivez l’angle du coude sur les squelettes et les courbes, puis exportez la comparaison ou les données.",
+      "answer": "Ouvrez deux enregistrements locaux compatibles et choisissez « Comparaison des mouvements ». Alignez le mouvement, sélectionnez une articulation et parcourez son graphique pour voir les angles de A et B et la différence entre eux. Essayez d’abord la démo de golf intégrée.",
+      "note": "La démo ne compte pas dans la limite gratuite de trois paires distinctes de vidéos personnelles. Une paire est décomptée uniquement si les deux analyses réussissent. Avec VIP, le nombre de paires est illimité.",
+      "demo": "Deux swings de golf jouent avec des superpositions de squelette et des angles changeants des coudes et des épaules.",
+      "steps": [
+        [
+          "Afficher le squelette sur une vidéo",
+          "Pour analyser d’abord un seul enregistrement, activez « Afficher le bouton Squelette du corps » dans « Réglages Vidéo ». Appuyez sur une vidéo locale, appuyez sur l’icône de la personne et attendez l’analyse. Faites glisser le curseur de lecture pour inspecter votre posture. Appuyez à nouveau sur l’icône pour masquer le squelette. L’essai gratuit couvre 10 vidéos locales distinctes avec des poses utilisables, distinctes des trois paires de « Comparaison des mouvements ».",
+          "L’icône de personne sur le joueur supérieur analyse uniquement cette fenêtre. Ignorez cette étape pour comparer directement deux vidéos."
+        ],
+        [
+          "Choisir deux vues nettes",
+          "Ouvrez exactement deux enregistrements locaux dans une disposition divisée standard. Essayez d’utiliser des angles de caméra similaires avec tout le corps visible. Désactivez « Verrouillage de la synchronisation » et choisissez « Comparaison des mouvements » dans la barre d’outils inférieure ou Plus. Attendez les squelettes et les graphiques.",
+          "La démo de golf place A et B côte à côte au-dessus des graphiques communs."
+        ],
+        [
+          "Aligner les deux vidéos au même instant",
+          "Ouvrez le menu de synchronisation en bas à gauche. Essayez d’abord « Synchroniser les mouvements ». Pour aligner vous-même l’impact, choisissez « Ajouter un point d’alignement ». Ajustez les curseurs A et B séparément et affinez avec les boutons du cadre. Appuyez sur « Aperçu de l’alignement », puis sur Enregistrer.",
+          "Des curseurs et des boutons de cadre séparés vous permettent de choisir le cadre correspondant dans chaque clip."
+        ],
+        [
+          "Isoler une articulation",
+          "Appuyez sur « Coude gauche » pour le mettre en surbrillance. La gauche et la droite font référence à la personne à l’écran. Faites glisser le curseur sur le graphique pour suivre la courbure et l’extension du coude. Appuyez à nouveau sur la ligne pour effacer la surbrillance.",
+          "La sélection du coude gauche met en évidence sa rangée et les articulations correspondants dans les deux vues."
+        ],
+        [
+          "Lire l’écart entre les angles",
+          "Faites une pause à un point d’intérêt. Ici, le coude gauche indique 169° en A et 128° en B. La différence est B moins A, soit −41°. Faites glisser le curseur de lecture dans les deux sens pour voir combien de temps dure l’intervalle.",
+          "Les angles du coude gauche diffèrent de 41° au niveau de ce cadre. Le graphique montre comment l’écart évolue."
+        ],
+        [
+          "Exporter la comparaison",
+          "Appuyez sur « Exporter l’analyse » en bas à droite. Choisissez « Exporter la vidéo comparative (muette) » pour envoyer la vidéo à un coach. Choisissez « Exporter les données et images clés » pour travailler avec les données conjointes dans une feuille de calcul. Enregistrez votre sélection à partir de la feuille de partage.",
+          "« Exporter l’analyse » se trouve sous les commandes de lecture sur la droite."
+        ]
+      ],
+      "more": [
+        "Comparez la même phase de chaque mouvement",
+        "Faites correspondre la phase du mouvement avant de lire les angles. La position « Appareil photo », l’occlusion et les erreurs de suivi affectent toutes les estimations."
+      ],
+      "tips": [
+        [
+          "Ajouter des points dans l’ordre",
+          "Marquez d’abord le haut du backswing, puis l’impact. Conservez ces événements dans le même ordre dans les deux enregistrements, sans croisement ni duplication de points."
+        ],
+        [
+          "Rechercher des lacunes",
+          "Une jointure cachée peut laisser un vide dans le graphique. Un tiret signifie qu’il n’y a aucune lecture utilisable pour cette image. Passez à un cadre plus clair."
+        ]
+      ],
+      "faq": [
+        [
+          "Pourquoi « Comparaison des mouvements » ne s’ouvre-t-il pas ?",
+          "Gardez exactement deux vidéos locales compatibles ouvertes. Quittez les modes spéciaux tels que Overlay Comparison ou « Mode magazine », désactivez « Verrouillage de la synchronisation » et réessayez."
+        ],
+        [
+          "Et si « Synchroniser les mouvements » rate le moment ?",
+          "La correspondance automatique nécessite des joints visibles qui se déplacent tout au long de l’action. Si les angles de caméra diffèrent ou si le sujet est obscur, alignez manuellement un moment partagé."
+        ],
+        [
+          "Est-ce que revoir la même paire compte à nouveau ?",
+          "Non. L’échange de A et B, l’ajustement de la synchronisation ou l’exportation à nouveau utilisent la même paire. Le remplacement d’un clip crée une nouvelle paire une fois les deux analyses réussies. Le suivi corporel sur une seule vidéo a sa propre quota."
+        ]
+      ],
+      "closing": [
+        "Commencez par le moment de l’impact",
+        "Utilisez l’exemple intégré pour trouver un changement dans l’angle du coude, puis essayez deux enregistrements de votre choix."
+      ]
+    },
+    "annotate-measure-video-iphone-ipad": {
+      "title": "Annoter une vidéo et mesurer des angles sur iPhone et iPad",
+      "keywords": [
+        "Annotations vidéo",
+        "Mesure d’angles",
+        "Dessin"
+      ],
+      "summary": "Tracez des repères sur un tir au panier, mesurez les angles et choisissez quand afficher vos annotations dans la vidéo exportée.",
+      "answer": "Activez « Afficher le bouton Annotations » dans « Réglages Vidéo » et appuyez sur le crayon en haut à gauche de la vidéo. Choisissez un outil et faites glisser sur l’image. Appuyez sur la coche pour enregistrer, puis activez « Exporter les annotations » lors de la création d’une vidéo à partager.",
+      "note": "Les paramètres de base de dessin, d’édition, d’enregistrement et de durée sont gratuits. Les mesures « Angle » et de distance, l’accentuation de la lecture et l’exportation des annotations nécessitent VIP.",
+      "demo": "Placez deux marqueurs d’angle sur un tir de basket en pause et ajustez leurs poignées.",
+      "steps": [
+        [
+          "Faire une pause sur le geste à expliquer",
+          "Ouvrez une vidéo locale et activez « Afficher le bouton Annotations » dans « Réglages Vidéo ». Lorsque le ballon quitte la main du joueur, appuyez sur le crayon en haut à gauche. La lecture s’interrompt et les outils de dessin apparaissent sous l’image.",
+          "Le crayon en surbrillance en haut à gauche ouvre les outils d’annotation."
+        ],
+        [
+          "Tracer une ligne ou choisir « Angle »",
+          "Sélectionnez une ligne ou une flèche en bas et faites-la glisser dans la direction que vous souhaitez mettre en surbrillance. Appuyez longuement sur un outil pour changer son type. Pour mesurer un angle, choisissez « Angle » et faites glisser près des deux directions que vous souhaitez comparer.",
+          "Le marqueur vert montre une lecture et des cercles en pointillés pour ses poignées."
+        ],
+        [
+          "Placer les trois poignées",
+          "Sélectionnez l’angle et déplacez son sommet jusqu’au point de rencontre des deux directions. Faites glisser chaque extrémité pour aligner les bras de l’angle. Utilisez une autre couleur pour une deuxième mesure.",
+          "Deux mesures manuelles sur le tir indiquaient 84° en jaune et 73° en vert."
+        ],
+        [
+          "Régler la durée de l’annotation et relancer la lecture",
+          "Appuyez à nouveau sur l’outil actuel ou ouvrez les paramètres pour ajuster la couleur, la largeur et la durée de la ligne. Choisissez trois secondes, cinq secondes ou la vidéo entière. Appuyez sur la coche, puis rejouez quelques secondes avant la coche.",
+          "Les deux angles restent visibles pendant la lecture après la fermeture des outils de dessin."
+        ],
+        [
+          "Inclure les annotations dans l’exportation",
+          "Ouvrez l’exportation vidéo en écran partagé. Recherchez « Annotations vidéo » et activez « Exporter les annotations ». Prévisualisez une plage qui inclut le moment marqué. Vérifiez le timing et le placement, puis exportez et enregistrez la vidéo terminée.",
+          "L’exemple de paramètres d’exportation montre le commutateur VIP pour « Exporter les annotations » activé."
+        ]
+      ],
+      "more": [
+        "Gardez l’action visible",
+        "Mettez en surbrillance un ou deux détails à la fois. Placez les chiffres à l’écart du contour de la personne autant que possible."
+      ],
+      "tips": [
+        [
+          "Ajuster une forme existante",
+          "Appuyez sur un marqueur de la chronologie pour revenir à l’annotation. Sélectionnez la forme, faites glisser ses poignées pour la modifier ou faites glisser la forme elle-même pour la repositionner."
+        ],
+        [
+          "Mesurer une distance",
+          "Pour une lecture en unités réelles, calibrez par rapport à une longueur connue dans l’image. Utilisez une référence dans le même plan que l’objet que vous souhaitez mesurer."
+        ]
+      ],
+      "faq": [
+        [
+          "Où est le crayon ?",
+          "Cochez « Afficher le bouton Annotations » dans « Réglages Vidéo », puis appuyez sur la vidéo pour afficher ses commandes. Utilisez une vidéo locale prise en charge."
+        ],
+        [
+          "Un angle dessiné suivra-t-il la personne ?",
+          "Une annotation manuelle reste là où vous l’avez placée sur l’image. Utilisez le suivi du corps et « Comparaison des mouvements » pour suivre les articulations tout au long d’un mouvement."
+        ],
+        [
+          "Pourquoi mes notes sont-elles absentes de la vidéo partagée ?",
+          "La coche enregistre votre travail dans l’application. Activez « Exporter les annotations », incluez le moment marqué dans la plage d’exportation et partagez le fichier nouvellement généré."
+        ]
+      ],
+      "closing": [
+        "Expliquer un mouvement avec une flèche",
+        "Marquez un court clip et lisez-le pour voir si l’annotation arrive au bon moment."
+      ]
+    },
+    "bilingual-subtitles-iphone-ipad": {
+      "title": "Générer et rechercher des sous-titres bilingues sur iPhone et iPad",
+      "keywords": [
+        "Sous-titres automatiques",
+        "Traduction",
+        "Recherche de sous-titres"
+      ],
+      "summary": "Vous avez manqué une phrase du cours ? Retrouvez-la à partir de sa traduction. L’exemple montre comment afficher le japonais et le chinois, puis masquer la traduction.",
+      "answer": "Appuyez sur CC sur la vidéo, définissez la langue parlée et la langue de traduction, puis appuyez sur « Générer les sous-titres ». Choisissez « Bilingue ». Pour réentendre une ligne, ouvrez « Voir la liste des sous-titres », effectuez une recherche par langue ou par heure, puis appuyez sur un résultat.",
+      "note": "Les sous-titres automatiques nécessitent un appareil pris en charge exécutant iOS 26 ou iPadOS 26 ou version ultérieure et une vidéo locale complète. Le téléchargement dans la première langue peut nécessiter une connexion Internet.",
+      "demo": "Choisissez le japonais pour l’audio et le chinois pour la traduction. Une fois les ressources linguistiques disponibles, lancez la vidéo avec les deux lignes de sous-titres.",
+      "steps": [
+        [
+          "Ouvrir les sous-titres d’une vidéo",
+          "Ouvrez un enregistrement local. Appuyez sur l’image pour afficher ses commandes, puis appuyez sur CC. S’il est manquant, recherchez Réglages pour « Afficher le bouton de sous-titres » et activez-le.",
+          "Le bouton CC en haut à gauche ouvre les sous-titres de cette vidéo."
+        ],
+        [
+          "Indiquer la langue parlée",
+          "Dans « Langue de la vidéo », indiquez la langue parlée, ici le japonais. Dans « Traduire en », choisissez le chinois. Pour transcrire uniquement le japonais, choisissez « Original uniquement ».",
+          "La langue source est le japonais (Japon) et la langue cible, le chinois."
+        ],
+        [
+          "Générer les sous-titres",
+          "Appuyez sur « Générer les sous-titres ». Restez connecté si l’appareil a besoin de ressources linguistiques. La génération démarre une fois le téléchargement terminé. La reconnaissance et la traduction s’exécutent sur l’appareil.",
+          "Un message indique que les sous-titres démarreront lorsque les langues seront prêtes."
+        ],
+        [
+          "Afficher les deux lignes ensemble",
+          "Choisissez « Bilingue » sous « Affichage » et appuyez sur la coche pour revenir à la lecture. Lisez la traduction une fois, puis essayez « Original » pour suivre le dialogue sans elle.",
+          "Le texte japonais et sa traduction chinoise s’affichent ensemble sous l’image."
+        ],
+        [
+          "Revenir à une phrase",
+          "Appuyez à nouveau sur CC et ouvrez « Voir la liste des sous-titres ». Recherchez un mot dans la traduction, une partie du dialogue original ou une heure. Touchez un résultat pour reprendre la lecture à cette phrase.",
+          "Chaque sous-titre est lié au point où cette ligne est prononcée."
+        ]
+      ],
+      "more": [
+        "Ajustez le placement des sous-titres pour votre leçon",
+        "Gardez le texte lisible lorsque la vidéo partage l’écran avec vos notes."
+      ],
+      "tips": [
+        [
+          "Gardez les diapositives lisibles",
+          "Ajustez la position et les marges dans l’apparence des sous-titres si le texte recouvre le bas d’une diapositive. Donnez aux deux langues des couleurs différentes pour les rendre plus faciles à numériser."
+        ],
+        [
+          "Pratiquez une phrase",
+          "Utilisez la liste pour trouver le premier mot, écoutez le dernier mot, puis définissez ces limites dans « Boucle et file de clips » pour répéter la phrase."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je effectuer une recherche avant la fin de la génération ?",
+          "Oui. Les lignes complétées apparaissent dans la liste dès qu’elles deviennent disponibles. Si une autre vidéo génère des sous-titres, cette vidéo peut être mise en file d’attente en premier."
+        ],
+        [
+          "Le changement de langue utilise-t-il une autre vidéo gratuite ?",
+          "Non. Vous pouvez essayer 10 vidéos distinctes sur cet appareil. Une vidéo compte lorsque les sous-titres utilisables sont enregistrés pour la première fois. Changer de langue, reprendre ou régénérer la même vidéo ne compte plus. Les sous-titres enregistrés restent disponibles après l’essai."
+        ],
+        [
+          "Puis-je sous-titrer une diffusion Web en direct ?",
+          "Les sous-titres automatiques fonctionnent sur les vidéos locales complètes. Quittez la lecture du clip, ouvrez un enregistrement local compatible et vérifiez que l’appareil prend en charge les langues sélectionnées."
+        ]
+      ],
+      "closing": [
+        "Trouvez une ligne que vous avez manquée",
+        "Essayez un court enregistrement avec un discours clair. Générez les deux langues, puis recherchez un mot de la traduction pour entendre la ligne originale."
+      ]
+    },
+    "loop-video-clips-iphone-ipad": {
+      "title": "Lire un extrait en boucle et enchaîner des extraits de plusieurs vidéos sur iPhone et iPad",
+      "keywords": [
+        "Lecture en boucle",
+        "Répétition A–B",
+        "File d’attente"
+      ],
+      "summary": "Répétez une phrase, un mouvement ou quelques mesures de musique. Choisissez des extraits de plusieurs vidéos, leur ordre et leur nombre de lectures.",
+      "answer": "Ouvrez « Boucle et file de clips » et faites glisser les poignées jaunes. Appuyez sur « Lire le clip en boucle » pour répéter une plage. Pour une séquence, utilisez « Ajouter à la file » pour chaque plage, puis ouvrez la file d’attente pour vérifier l’ordre et lancer la lecture.",
+      "note": "Utilisez des fichiers locaux recherchés ou des vidéos Photos. Laissez d’abord la synchronisation, le pas à pas d’image et les modes de visualisation spéciaux. La démo sélectionne trois plages dans la même vidéo.",
+      "demo": "Définissez les limites des clips sur la timeline, ajoutez trois plages à une file d’attente et lisez la séquence.",
+      "steps": [
+        [
+          "Ouvrir le sélecteur d’extraits",
+          "Dans « Réglages Vidéo », activez « Afficher le bouton Boucle et file de clips ». Revenez à la vidéo, appuyez sur le bouton du clip et ouvrez « Choisir un clip ». Utilisez l’aperçu pour trouver le moment où vous souhaitez vous entraîner.",
+          "La sélection jaune marque le début et la fin, avec la durée en dessous."
+        ],
+        [
+          "Ajuster les limites de la première phrase",
+          "Faites glisser le bord gauche juste avant le premier mot et le bord droit juste après le dernier. Restez immobile brièvement pour un contrôle plus précis. Appuyez sur « Lire le clip en boucle » pour répéter cette plage seule.",
+          "Une étiquette temporelle suit la poignée gauche lorsque vous définissez le début."
+        ],
+        [
+          "Ajouter des extraits à la file",
+          "Appuyez sur « Ajouter à la file ». Sélectionnez une autre plage et ajoutez-la également. Pour inclure un deuxième enregistrement, changez de vidéo dans la même fenêtre, rouvrez le sélecteur de clips et ajoutez la plage suivante à cette file d’attente.",
+          "Le nombre dans l’onglet File d’attente augmente à mesure que les clips sont ajoutés."
+        ],
+        [
+          "Définir l’ordre et le nombre de lectures",
+          "Ouvrez la file d’attente et vérifiez les vignettes, les noms de fichiers et les heures. Utilisez le contrôle de réorganisation pour modifier la séquence. Pour plus de pratique, ouvrez le menu points de suspension d’un clip, choisissez « Modifier le clip », définissez son nombre de lectures et enregistrez.",
+          "Trois gammes apparaissent dans l’ordre, chacune avec son propre menu à droite."
+        ],
+        [
+          "Choisir ce qui se répète",
+          "Appuyez sur « Lire la file ». Activez « Répéter la file » pour recommencer après le dernier clip. Utilisez « Répéter le clip actuel » pour rester sur une phrase, puis désactivez cette option pour continuer.",
+          "Pendant la lecture, les commandes de clip affichent la position dans la file d’attente."
+        ]
+      ],
+      "more": [
+        "Reprenez votre séance d’entraînement",
+        "L’application enregistre automatiquement les sélections, les files d’attente et leur état activé. Un signet peut également les conserver avec votre espace de travail."
+      ],
+      "tips": [
+        [
+          "Revenir à la vidéo complète",
+          "Choisissez « Désactiver la lecture des clips » pour conserver la file d’attente pour plus tard. Effacez la file d’attente uniquement lorsque vous avez terminé avec chaque plage."
+        ],
+        [
+          "Conserver les enregistrements sources",
+          "Les clips font référence aux heures des fichiers originaux. Le déplacement ou la suppression d’un enregistrement peut rendre ses clips indisponibles."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment répéter une ligne exactement trois fois ?",
+          "Modifiez ce clip dans la file d’attente, définissez son nombre de lectures sur 3 et enregistrez. Désactivez « Répéter le clip actuel » et « Répéter la file ». Après la troisième lecture, la file d’attente continue."
+        ],
+        [
+          "Puis-je mettre en boucle une partie d’un flux en direct ?",
+          "Utilisez une vidéo locale ou Photos consultable. Les flux en direct et les formats nécessitant un décodeur spécial ne prennent pas en charge la sélection de clips."
+        ],
+        [
+          "Dois-je utiliser des points de contrôle, des clips ou une playlist ?",
+          "Un point de contrôle vous amène à un instant. Un clip mémorise les deux limites pour la pratique. Une liste de lecture lit des vidéos entières en séquence."
+        ]
+      ],
+      "closing": [
+        "Essayez deux courts clips",
+        "Mettez en file d’attente une phrase difficile suivie de la phrase suivante. Répétez d’abord la phrase, puis écoutez les deux dans leur contexte."
+      ]
+    },
+    "export-smart-segments-iphone-ipad": {
+      "title": "Vérifier et exporter les séquences intelligentes par lot sur iPhone et iPad",
+      "keywords": [
+        "Séquences intelligentes",
+        "Lecture sélective",
+        "Export par lot"
+      ],
+      "summary": "Réglez la détection sur une vidéo locale ou de Photos. Vérifiez les séquences, sautez les intervalles et enregistrez chaque extrait sélectionné dans un fichier distinct.",
+      "answer": "La fonction « Séquences intelligentes » examine un échantillon d’images pour repérer les scènes de nudité. Elle peut manquer certaines scènes ou en signaler d’autres par erreur. Vérifiez les aperçus, utilisez « Sélectionner des séquences », puis lancez l’exportation. Pour isoler une réplique ou un swing de golf, indiquez manuellement le début et la fin dans « Boucle et file de clips ».",
+      "note": "La démo montre la fenêtre vidéo et les règles. Les trois dernières captures d’écran utilisent trois plages de séquences de golf spécifiées manuellement pour illustrer l’exportation par lots. La détection du swing sort du cadre de cet outil.",
+      "demoLabel": "Voir le réglage des règles",
+      "demo": "Ouvrez « Séquences intelligentes » sur une vidéo locale et recherchez le téléchargement du modèle, la sensibilité de détection et l’intervalle d’échantillonnage.",
+      "steps": [
+        [
+          "Trouver « Séquences intelligentes » dans les réglages",
+          "Appuyez sur les points de suspension inférieurs et utilisez le bouton de recherche en haut à droite de Réglages. Recherchez « Séquences intelligentes ». Appuyez sur « Afficher le bouton Séquences intelligentes » pour ouvrir « Réglages Vidéo ».",
+          "Le résultat de la recherche pointe vers le commutateur « Séquences intelligentes »."
+        ],
+        [
+          "Activer le bouton et ouvrir une vidéo",
+          "Activez « Afficher le bouton Séquences intelligentes ». Revenez au lecteur et ouvrez un fichier local complet ou une vidéo Photos. Si l’original se trouve dans iCloud, laissez-le d’abord se télécharger.",
+          "Le commutateur « Séquences intelligentes » est activé dans « Réglages Vidéo »."
+        ],
+        [
+          "Ouvrir le panneau d’analyse",
+          "Appuyez sur la vidéo et ouvrez « Séquences intelligentes ». Pour ajuster les valeurs par défaut, ouvrez « Règles des séquences » en bas à gauche. Pour utiliser les valeurs par défaut, appuyez sur « Télécharger et analyser ». La première utilisation télécharge un modèle d’environ 12 MB Les images sont analysées sur l’appareil.",
+          "« Règles des séquences » et « Télécharger et analyser » apparaissent en bas de la fenêtre vidéo."
+        ],
+        [
+          "Définir les règles et vérifier les séquences détectées",
+          "Utilisez « Fusionner les séquences proches » pour joindre des espaces courts et « Ignorer les séquences courtes » pour filtrer les correspondances brèves. Augmentez « Conserver avant et après » pour le contexte. Retournez et démarrez l’analyse. Appuyez sur un aperçu pour y accéder, puis faites-le glisser pour trouver un moment précis.",
+          "« Règles des séquences » incluent également la sensibilité de détection et l’intervalle d’échantillonnage."
+        ],
+        [
+          "Sélectionner les extraits à garder",
+          "Appuyez sur « Sélectionner des séquences », marquez les plages souhaitées et appuyez sur Exporter. Sur l’écran « Exporter les segments », vérifiez le nombre, la durée totale et les limites. Appuyez sur une plage pour l’ajuster.",
+          "Cet exemple d’exportation par lots utilise trois plages prédéfinies à partir d’un fichier source."
+        ],
+        [
+          "Vérifier le nombre de fichiers à exporter",
+          "Choisissez « Qualité originale · Export rapide » ou Personnalisé. Appuyez sur « Exporter 3 vidéos », vérifiez la durée estimée et appuyez sur « Démarrer l’exportation ». L’application transcode automatiquement si l’exportation rapide n’est pas disponible.",
+          "La confirmation indique le nombre de vidéos, la durée estimée et le mode d’exportation."
+        ],
+        [
+          "Prévisualiser et enregistrer les résultats",
+          "Vérifiez le nombre de fichiers générés. Prévisualisez les résultats, puis enregistrez-les dans Photos ou Fichiers. Chaque segment produit sa propre vidéo. Utilisez « Réessayer les segments inachevés » si un clip échoue.",
+          "Les trois plages d’échantillons affichent Terminé, avec un aperçu ci-dessous."
+        ]
+      ],
+      "more": [
+        "Examinez d’abord, exportez si nécessaire",
+        "Vous pouvez vérifier les correspondances dans l’enregistrement original avant de créer des fichiers."
+      ],
+      "tips": [
+        [
+          "Évitez les lacunes",
+          "Activez « Uniquement les séquences ». Excluez les faux positifs et restaurez-les plus tard si nécessaire. Laissez d’abord « Verrouillage de la synchronisation », le pas à pas de cadre ou l’édition d’annotations."
+        ],
+        [
+          "Comparez deux segments",
+          "Sélectionnez au moins deux plages et choisissez « Lire en écran partagé » pour voir ensemble différentes parties d’un enregistrement. Utilisez l’exportation vidéo sur écran partagé si vous souhaitez un fichier combiné."
+        ],
+        [
+          "Modifier l’intervalle d’échantillonnage",
+          "La valeur par défaut est 6 secondes, réglable de 2 à 30 secondes. Des intervalles plus larges peuvent manquer des segments courts. « Continuer l’analyse » conserve l’intervalle d’origine. Choisissez « Analyser depuis le début » pour appliquer un nouvel intervalle à l’enregistrement en cours."
+        ]
+      ],
+      "faq": [
+        [
+          "Pourquoi la liste est-elle vide ?",
+          "Vérifiez si les images incluent les caractéristiques visuelles reconnues par le modèle. Les correspondances nécessitent des échantillons positifs consécutifs. Essayez d’augmenter la sensibilité ou de réduire la longueur minimale, puis vérifiez à nouveau. La lecture normale continue s’il n’y a aucune correspondance."
+        ],
+        [
+          "Quelles sources sont exclues ?",
+          "Les lecteurs Web, les flux distants, les flux en direct et les médias protégés ne sont pas pris en charge. Utilisez une vidéo locale ou Photos avec des images originales accessibles."
+        ],
+        [
+          "Le redémarrage utilise-t-il une autre vidéo gratuite ?",
+          "Vous pouvez essayer 10 vidéos différentes sans VIP. Continuer ou redémarrer la même vidéo ne compte pas deux fois. L’essai des sous-titres est séparé."
+        ]
+      ],
+      "closing": [
+        "Exportez d’abord quelques clips",
+        "Vérifiez les limites et exportez deux clips pour voir si chaque fichier a suffisamment de contexte."
+      ]
+    },
+    "live-camera-and-video-iphone-ipad": {
+      "title": "Afficher la caméra à côté d’une vidéo de référence sur iPhone et iPad",
+      "keywords": [
+        "Caméra en direct",
+        "Vidéo de référence",
+        "Entraînement"
+      ],
+      "summary": "Suivez la démonstration tout en observant votre posture et vos mains en direct. Ajustez le cadrage avec la grille et le zoom.",
+      "answer": "Choisissez deux fenêtres vidéo et ouvrez une démonstration dans la première. Ouvrez le menu source à partir de la deuxième fenêtre vide, choisissez « Appareil photo » et autorisez l’accès. La référence reste en place tandis que la deuxième fenêtre affiche votre vue en direct.",
+      "note": "L’aperçu en direct nécessite un appareil physique doté d’une caméra disponible et d’une autorisation de caméra. La démo couvre le menu source et les instructions de l’appareil photo de l’application.",
+      "demoLabel": "Voir le réglage de la caméra",
+      "demo": "Conservez un enregistrement de référence dans une fenêtre et recherchez « Appareil photo » et son panneau d’aide dans l’autre fenêtre.",
+      "steps": [
+        [
+          "Choisir une disposition à deux fenêtres",
+          "Appuyez sur le bouton de grille dans la barre d’outils pour ouvrir « Choisir la mise en page ». Essayez des fenêtres vidéo empilées pour obtenir des images larges sur un téléphone en mode portrait. Pour une pose debout, tournez l’appareil sur le côté et essayez deux grandes fenêtres vidéo côte à côte.",
+          "Les dispositions par défaut incluent des paires empilées et côte à côte."
+        ],
+        [
+          "Ouvrir la démonstration en premier",
+          "Utilisez le plus dans la première fenêtre pour ouvrir Fichiers ou des vidéos. Choisissez une démonstration et faites une pause à la pose de départ. Vérifiez que la tête, les mains et les pieds sont visibles. Gardez la deuxième fenêtre vide.",
+          "La référence est mise en pause au début d’un swing de golf avec une fenêtre vide en dessous."
+        ],
+        [
+          "Ouvrir la caméra dans la fenêtre vide",
+          "Appuyez sur la deuxième fenêtre et utilisez son bouton plus. Choisissez « Appareil photo » dans le menu Ouvrir et accordez l’accès lorsque vous y êtes invité. Ouvrez-le à partir de cette fenêtre car « Ouvrir plusieurs » dans la barre d’outils inférieure peut remplacer votre configuration actuelle.",
+          "« Appareil photo » apparaît à gauche de la deuxième ligne dans le menu source de la fenêtre."
+        ],
+        [
+          "Ajuster le cadrage et s’entraîner",
+          "Passez à la caméra avant ou arrière pour vous cadrer. Appuyez pour faire la mise au point, faites glisser le curseur d’exposition à côté de la zone de mise au point et pincez pour zoomer. Utilisez la grille pour aligner vos épaules et votre position, puis jouez la référence.",
+          "Ouvrez le panneau d’informations du menu source et sélectionnez « Appareil photo » pour obtenir de l’aide sur les commandes de mise au point, d’exposition et d’objectif."
+        ]
+      ],
+      "more": [
+        "Réglez l’angle de la caméra avant de juger le mouvement",
+        "Essayez de donner à la personne dans chaque fenêtre une taille similaire afin que les changements de perspective soient plus faciles à repérer."
+      ],
+      "tips": [
+        [
+          "Utiliser une vue en direct",
+          "Un enregistrement de référence plus une fenêtre en direct ne nécessitent qu’une seule caméra. Appuyez ou faites glisser votre doigt sur les grossissements d’objectif disponibles ou effectuez un zoom continu."
+        ],
+        [
+          "Ajouter une autre vue en direct",
+          "Chaque fenêtre de caméra simultanée nécessite un objectif physique différent. L’appareil détermine les combinaisons prises en charge et la limite. Les objectifs occupés ou incompatibles ne sont pas disponibles."
+        ],
+        [
+          "Étudier une seule position du corps",
+          "Mettez la référence en pause à une position clé et ajustez votre position dans la vue en direct. Pour l’alignement image par image de deux enregistrements, utilisez deux enregistrements en lecture synchronisée."
+        ]
+      ],
+      "faq": [
+        [
+          "Que faire s’il n’y a pas d’image en direct ?",
+          "Vérifiez l’autorisation de la caméra pour Split Screen Player dans les paramètres système. Commencez par une seule fenêtre de caméra pour vérifier qu’un objectif est disponible, puis ouvrez votre référence dans l’autre fenêtre."
+        ],
+        [
+          "Pourquoi n’y a-t-il plus de caméras disponibles ?",
+          "L’appareil peut ne pas prendre en charge les caméras simultanées ou avoir atteint sa limite matérielle. Fermez les fenêtres vidéo supplémentaires de la caméra et conservez une vue en direct parallèlement à l’enregistrement."
+        ],
+        [
+          "Puis-je rembobiner la fenêtre de la caméra ?",
+          "Une caméra en direct n’a pas de chronologie consultable. Utilisez des prises enregistrées pour une image antérieure, une revue multi-angle ou « Comparaison des mouvements »."
+        ]
+      ],
+      "closing": [
+        "Commencez par une pose immobile",
+        "Mettez la référence en pause et faites correspondre le cadrage et la position dans votre vue en direct avant de lire le mouvement."
+      ]
+    },
+    "picture-in-picture-iphone-ipad": {
+      "title": "Regarder une vidéo en mode Image dans l’image sur iPhone et iPad",
+      "keywords": [
+        "Image dans l’image",
+        "PiP",
+        "Démarrage automatique"
+      ],
+      "summary": "Continuez à regarder une vidéo pendant que vous prenez des notes. Choisissez la vue à garder ou laissez l’app la sélectionner à votre départ.",
+      "answer": "Dans « Réglages Vidéo », activez « Afficher le bouton Image dans l’image ». Touchez ensuite l’icône PiP de la vidéo voulue. Si le démarrage automatique est activé, seule la première vidéo compatible en cours de lecture, dans l’ordre des fenêtres, passe en mode PiP.",
+      "note": "Vous avez besoin d’un appareil physique prenant en charge le système Image dans l’image. La démo montre les paramètres. La dernière capture d’écran utilise deux vidéos en pause pour illustrer l’ordre de mise en page.",
+      "demoLabel": "Voir les réglages",
+      "demo": "Recherchez Réglages d' Image dans l’image et localisez les commutateurs séparés pour le bouton du lecteur et le démarrage automatique.",
+      "steps": [
+        [
+          "Ouvrir une vidéo locale",
+          "Ouvrez une vidéo complète à partir Fichiers ou Photos dans une disposition divisée standard. Vérifiez qu’il joue avec le lecteur système. Appuyez sur les points de suspension dans la barre d’outils inférieure pour ouvrir Réglages, où vous pouvez accéder directement à « Réglages Vidéo ».",
+          "« Réglages Vidéo » apparaissent dans la liste, avec un bouton de recherche en haut à droite."
+        ],
+        [
+          "Repérer les deux options",
+          "Appuyez sur la loupe et recherchez Image dans l’image. Le premier résultat contrôle le bouton de chaque vidéo. Le second contrôle le démarrage automatique. Appuyez sur un résultat pour accéder à ce paramètre.",
+          "La recherche répertorie séparément le bouton du lecteur et le démarrage automatique."
+        ],
+        [
+          "Choisir la vidéo à afficher",
+          "Activez « Afficher le bouton Image dans l’image ». Revenez à la vue partagée, lisez la vidéo souhaitée, appuyez sur son image et appuyez sur son icône PiP. Lorsque la fenêtre flottante apparaît, ouvrez vos notes.",
+          "L’interrupteur supérieur active le bouton. Laissez l’interrupteur inférieur éteint pour une saisie manuelle uniquement."
+        ],
+        [
+          "Tester le passage automatique en mode PiP",
+          "Activez « Activer automatiquement l’image dans l’image en quittant l’app ». Fermez Réglages. Dans cette présentation, si les deux vidéos sont en cours de lecture et éligibles, celle du haut s’ouvre dans PiP. Pour prendre celle du bas, mettez en pause la vidéo du haut et lisez celle du bas avant de changer d’application.",
+          "La mise en page comporte une fenêtre supérieure et inférieure. La saisie automatique ignore les vidéos en pause."
+        ]
+      ],
+      "more": [
+        "Se déplacer entre une petite fenêtre et une vue fractionnée",
+        "Gardez l’instructeur en vue pendant que vous rédigez des notes, puis revenez aux deux enregistrements pour comparer."
+      ],
+      "tips": [
+        [
+          "Continuer une leçon",
+          "Placez les enregistrements locaux compatibles dans la liste de lecture de la même fenêtre. Le joueur flottant peut passer à l’élément éligible suivant lorsque celui en cours se termine."
+        ],
+        [
+          "Revenir à la vue fractionnée",
+          "Les autres fenêtres vidéo en cours de lecture se mettent en pause au démarrage PiP. Appuyez sur la fenêtre flottante et utilisez son contrôle de retour pour rouvrir l’application."
+        ]
+      ],
+      "faq": [
+        [
+          "Pourquoi le bouton manque-t-il ?",
+          "Essayez un fichier local pris en charge par le lecteur système. Les vidéos Web, les flux en direct, la lecture de clips et les formats nécessitant un décodeur spécial sont exclus. L’appareil doit prendre en charge le système PiP."
+        ],
+        [
+          "Pourquoi PiP n’a-t-il pas démarré lorsque j’ai changé d’application ?",
+          "Démarrez une vidéo compatible, fermez les boîtes de dialogue ouvertes et revenez à une mise en page standard à partir de « Lecture avec vue principale », « Mode magazine » ou d’une comparaison de superposition. Vérifiez également PiP automatique dans les paramètres de l’appareil."
+        ],
+        [
+          "Puis-je placer les deux fenêtres vidéo dans la fenêtre flottante ?",
+          "Sur iPhone et iPad la fenêtre système affiche une vidéo à la fois. Gardez l’application ouverte en vue fractionnée pour comparer les deux."
+        ]
+      ],
+      "closing": [
+        "Prendre des notes pendant une leçon",
+        "Choisissez d’abord la leçon manuellement afin de pouvoir vérifier quelle fenêtre vous suit dans vos notes."
+      ]
+    },
+    "picture-in-picture-android": {
+      "title": "Afficher une vidéo ou tout l’écran partagé en mode Picture-in-picture sur Android",
+      "keywords": [
+        "Picture-in-picture",
+        "PiP",
+        "Écran partagé"
+      ],
+      "summary": "Le bouton de la vidéo ouvre une seule vue dans la fenêtre flottante. Celui de la barre du bas conserve les deux vues. Essayez les deux avec des swings de golf.",
+      "answer": "Dans les paramètres Android, autorisez le mode Picture-in-picture pour Split Screen Player. Utilisez le bouton PiP sur une vidéo pour la regarder seule. Pour garder tout l’écran partagé, ne laissez que des vidéos et des cases vides dans une disposition standard, puis touchez le bouton PiP de la barre du bas.",
+      "note": "Nécessite Android 8.0 ou version ultérieure, la prise en charge des appareils et l’autorisation PiP. Les paramètres système et les commandes de fenêtre flottantes varient selon l’appareil.",
+      "demo": "Affichez l’enregistrement supérieur en mode image dans l’image sur Android, revenez à l’application et placez les deux enregistrements dans la même fenêtre flottante.",
+      "steps": [
+        [
+          "Autoriser le mode PiP et afficher le bouton sur chaque vidéo",
+          "Recherchez les paramètres Android pour Picture-in-picture et autorisez Split Screen Player à l’utiliser. Dans l’application, appuyez sur les points de suspension du bas, ouvrez Vidéo et activez « Afficher le bouton Picture-in-picture ».",
+          "L’interrupteur est activé et l’aperçu du contrôle ci-dessus inclut l’icône PiP."
+        ],
+        [
+          "Utiliser le bouton de la vidéo",
+          "Appuyez sur la vidéo supérieure et recherchez les rectangles qui se chevauchent dans ses commandes en haut à gauche. Si les contrôles sont repliés, développez les outils ou la carte de contrôle flottante et choisissez « Lire cette vidéo en mode Picture-in-picture ».",
+          "La vidéo supérieure a une icône PiP entre Rotation et le drapeau."
+        ],
+        [
+          "Vérifier que seule la vidéo choisie apparaît",
+          "Seul l’enregistrement sélectionné apparaît sur l’écran d’accueil. Les autres fenêtres vidéo se mettent en pause. Appuyez sur la petite fenêtre des commandes de lecture, puis développez-la pour revenir à la vue fractionnée avant d’essayer la deuxième option.",
+          "La large fenêtre flottante montre uniquement le swing de golf supérieur."
+        ],
+        [
+          "Ajouter le bouton PiP de l’écran partagé à la barre d’outils",
+          "Dans Réglages, choisissez « Personnaliser les boutons du bas de l’accueil ». Sous « Non ajoutés », appuyez sur le plus à côté Picture-in-picture et confirmez avec la coche en haut à droite. Ignorez ceci s’il figure déjà dans la barre d’outils.",
+          "Le plus bleu à côté Picture-in-picture ajoute le contrôle de mise en page."
+        ],
+        [
+          "Utiliser le bouton du bas en écran partagé",
+          "Ouvrez deux vidéos dans une mise en page standard. Les fenêtres vidéo vides conviennent. Supprimez toutes les pages Web, images ou documents. Restaurez la disposition en écran partagé si une vidéo est agrandie, puis appuyez sur PiP dans la barre d’outils inférieure.",
+          "Le bouton de mise en page se trouve à côté des points de suspension en bas de l’écran."
+        ],
+        [
+          "Vérifier que les deux vidéos sont visibles",
+          "La fenêtre flottante conserve la disposition empilée. Appuyez dessus pour lire ou mettre en pause les deux vidéos ensemble. Développez-le pour modifier la disposition dans l’application.",
+          "La grande fenêtre flottante sur la droite affiche les deux enregistrements à la fois."
+        ]
+      ],
+      "more": [
+        "La saisie automatique utilise la mise en page actuelle",
+        "Si vous revenez fréquemment à l’accueil, vous pouvez éviter d’appuyer sur le bouton de la barre d’outils à chaque fois."
+      ],
+      "tips": [
+        [
+          "Démarrer la lecture avant de quitter",
+          "Dans les paramètres vidéo, activez « Activer le mode Picture-in-picture au retour à l’écran d’accueil ». Lisez au moins une vidéo dans une mise en page vidéo standard, fermez tous les paramètres ou sélecteurs et retournez à l’accueil."
+        ],
+        [
+          "Vérifier la confidentialité de l’arrière-plan",
+          "La couverture de confidentialité en arrière-plan est prioritaire et empêche le démarrage automatique. Utilisez le contrôle PiP manuel lorsque vous souhaitez garder la vidéo visible."
+        ]
+      ],
+      "faq": [
+        [
+          "Pourquoi une seule vidéo est-elle visible ?",
+          "Vérifiez sur quel bouton vous avez appuyé. Pour conserver l’intégralité de la mise en page, restaurez n’importe quelle fenêtre agrandie et utilisez PiP dans la barre d’outils inférieure."
+        ],
+        [
+          "Que se passe-t-il s’il y a une page Web dans la division ?",
+          "Utilisez le bouton PiP d’une vidéo individuelle. PiP à mise en page complète nécessite une mise en page standard contenant uniquement des vidéos et des fenêtres vidéo vides. Quittez d’abord le flux vidéo ou le mode de comparaison."
+        ],
+        [
+          "Que faire si aucun des deux boutons ne fonctionne ?",
+          "Vérifiez que l’appareil prend en charge PiP et Android l’autorise pour cette application. Le commutateur intégré à l’application contrôle uniquement la visibilité des boutons. L’autorisation est un paramètre système distinct."
+        ]
+      ],
+      "closing": [
+        "Essayez les deux boutons sur la même paire",
+        "Faites d’abord flotter une vidéo. Revenez à la vue fractionnée et utilisez le bouton du bas pour voir quelle fenêtre correspond à votre tâche."
+      ]
+    }
+  },
+  "additions": {
+    "export-split-screen-video": {
+      "searchTerms": "photos en vidéo grille de photos exporter diaporama Images par page Lancer le diaporama Exporter la vidéo en écran partagé",
+      "sections": [
+        [
+          "Créer une vidéo à partir d’une photo ou d’une grille",
+          "Ouvrez une photo dans une fenêtre pour une image de référence statique. Pour afficher plusieurs photos à la fois, choisissez une grille sous « Images par page ». Faites une pause sur la page souhaitée, ouvrez « Exporter la vidéo en écran partagé » et vérifiez l’aperçu et la durée du canevas."
+        ],
+        [
+          "Maintenir un diaporama en mouvement lors de l’exportation",
+          "Définissez l’ordre et l’heure d’affichage de vos photos et démarrez le diaporama. Ouvrez l’exportation pendant son exécution. Prévisualisez au moins un changement de photo. Les vidéos locales peuvent être lues simultanément dans d’autres fenêtres vidéo.",
+          "independent-photo-slideshows-iphone-ipad"
+        ]
+      ]
+    },
+    "independent-photo-slideshows-iphone-ipad": {
+      "searchTerms": "photos en vidéo grille de photos exporter diaporama Images par page Lancer le diaporama Exporter la vidéo en écran partagé",
+      "sections": [
+        [
+          "Tenez immobile un côté",
+          "Mettez une photo de référence à gauche ou mettez une grille en pause sur la page souhaitée. Ouvrez un groupe sur la droite et choisissez « Lancer le diaporama ». Vérifiez le cadrage et attendez le premier changement à droite."
+        ],
+        [
+          "Enregistrez le diaporama sous forme de vidéo",
+          "Ouvrez « Exporter la vidéo en écran partagé » à partir Réglages. Définissez une durée suffisamment longue pour inclure une modification de photo, prévisualisez le résultat et enregistrez. Ajoutez l’espace de travail à vos favoris pour reprendre l’édition plus tard. Partagez le fichier exporté pour afficher la séquence terminée.",
+          "export-split-screen-video"
+        ]
+      ]
+    },
+    "switch-multiple-video-playlists-iphone-ipad": {
+      "searchTerms": "sélection rapide déplacer copier lecture automatique départ aléatoire orientation Changement de vidéo minuté Associer les vidéos par orientation Adapter et lire Démarrer les vidéos à un moment aléatoire Copier vers… Déplacer vers…",
+      "heading": [
+        "Organisez un lot et automatisez la lecture",
+        "Basculez en fonction de l’heure de visionnage ou laissez les vidéos paysage et portrait tourner dans des groupes séparés."
+      ],
+      "demo": {
+        "file": "playlist-select",
+        "label": "Regarder la sélection rapide",
+        "description": "Faites glisser la colonne des cases à cocher, maintenez une case à cocher tout en faisant défiler une longue liste et continuez la sélection."
+      },
+      "sections": [
+        [
+          "Sélectionnez plusieurs vidéos d’un seul coup",
+          "Ouvrez la liste de lecture d’une fenêtre et entrez en mode de sélection. Faites glisser vers le haut ou vers le bas les cases à cocher à gauche. Pour une longue liste, maintenez une case à cocher, faites défiler avec un autre doigt et continuez à faire glisser le premier doigt le long des cases à cocher."
+        ],
+        [
+          "Déplacer ou copier la sélection",
+          "Appuyez sur « Déplacer vers… » ou « Copier vers… » et choisissez la fenêtre de destination. Copier conserve les éléments dans la liste d’origine. L’option « Ajouter à la fin » les place à la fin. Si une invite de remplacement apparaît, vérifiez que vous pouvez fermer le contenu actuel de la destination. Les fichiers « Original » restent dans Photos ou Fichiers."
+        ],
+        [
+          "Changer après une durée de visionnage définie",
+          "Activez « Changement de vidéo minuté » dans « Réglages Vidéo ». Définissez « Durée par vidéo » et choisissez « Reprendre à la dernière position » ou « Lire depuis le début ». Chaque fenêtre compte le temps de visionnage indépendamment, à l’exclusion des pauses, de la mise en mémoire tampon et du temps d’arrière-plan. Les positions sont en dernier pour la liste de lecture ou le pool partagé actuel."
+        ],
+        [
+          "Vérifiez ce qui met le minuteur en pause",
+          "La mise en boucle d’une seule vidéo, la lecture de clips et la comparaison synchronisée mettent le minuteur en pause. Choisissez soit une commutation temporisée, soit un échantillonnage multi-segments. En l’absence d’autre vidéo disponible, la lecture de la vidéo actuelle continue.",
+          "loop-video-clips-iphone-ipad"
+        ],
+        [
+          "Enregistrements de paysages et de portraits de groupe",
+          "Utilisez une disposition avec des fenêtres vidéo larges et hautes. Appuyez sur le plus du bas, sélectionnez des vidéos et choisissez « Adapter et lire ». Les fenêtres vidéo ayant la même orientation partagent une liste de lecture. Les groupes bouclent indépendamment. Choisissez « Lecture normale » pour inclure des vidéos carrées ou des dimensions inconnues. Si l’option est manquante, définissez « Associer les vidéos par orientation » sur « Toujours afficher les options »."
+        ],
+        [
+          "Commencer à un point aléatoire",
+          "Activez « Démarrer les vidéos à un moment aléatoire » dans « Réglages Vidéo » pour faire varier l’heure de démarrage lors de l’ouverture ou du changement de vidéo. Un saut de temps explicite ou un saut de point de contrôle automatique est prioritaire."
+        ]
+      ]
+    },
+    "save-restore-video-workspace-iphone-ipad": {
+      "searchTerms": "recherche signets filtrer épinglés gestion par lot Type de groupe Épinglés uniquement Mettre à jour ce signet",
+      "sections": [
+        [
+          "Rechercher une configuration par contenu",
+          "« Nommer » un signet avec quelque chose de spécifique, comme « Swing du mercredi, vue latérale ». Recherchez le signet ou un nom de fichier multimédia, puis filtrez par « Type de groupe » et « Médias inclus ». Trier par « Vus récemment » pour trouver une session récente. Effacez les filtres si la liste est vide."
+        ],
+        [
+          "Épinglez, mettez à jour et organisez par lots",
+          "Sélectionnez vos configurations habituelles, épinglez-les ensemble et utilisez « Épinglés uniquement ». « Mettre à jour ce signet » conserve le nom et le code PIN. Dupliquez-le ou enregistrez un nouveau signet pour conserver les deux mises en page. Vérifiez le nombre de sélections avant de supprimer un lot. Les supports « Original » restent en place. La sauvegarde et l’organisation sont gratuites. La restauration nécessite VIP."
+        ]
+      ]
+    },
+    "resize-rearrange-split-screen-videos-iphone-ipad": {
+      "searchTerms": "glisser à un doigt deux doigts réorganiser Réorganiser avec deux doigts Mode de glissement vidéo Faites glisser les vidéos pour les réorganiser",
+      "sections": [
+        [
+          "Déplacez-vous avec deux doigts et conservez les gestes de lecture",
+          "Dans « Réglages Vidéo », définissez « Mode de glissement vidéo » sur « Réorganiser avec deux doigts ». Commencez les deux doigts dans une zone claire de la même vidéo. Gardez-les à la même distance les uns des autres et glissez vers la fenêtre de destination. Le pincement effectue toujours un zoom et un doigt effectue un panoramique sur une image agrandie."
+        ],
+        [
+          "Échangez avec un seul doigt",
+          "Choisissez « Faites glisser les vidéos pour les réorganiser » et faites-les glisser d’une vidéo vers une autre fenêtre. Cela désactive la recherche par balayage, le contrôle de la luminosité verticale ou du volume et les changements de vitesse en appuyant longuement. Restaurez-les avec « Commandes de lecture » ou la réorganisation à deux doigts. Pour démarrer un échange à partir d’une page Web ou PDF, utilisez « Réorganiser le contenu » dans la barre d’outils."
+        ]
+      ]
+    },
+    "maximize-one-video-and-return-iphone-ipad": {
+      "searchTerms": "son de la vidéo principale Lecture avec vue principale Le son suit la vidéo principale",
+      "sections": [
+        [
+          "Changez l’angle principal tout en gardant les autres visibles",
+          "Ouvrez « Lecture avec vue principale » dans la barre d’outils. Faites défiler la bande et appuyez sur une vidéo plus petite pour en faire la vue principale. Appuyez à nouveau sur « Lecture avec vue principale » et activez « Le son suit la vidéo principale » pour changer le son avec l’image. Essayez deux vidéos gratuitement. Plus de deux nécessitent VIP."
+        ]
+      ],
+      "demo": {
+        "file": "focus-playback",
+        "label": "Voir la lecture avec vue principale",
+        "description": "Changez la vue principale tout en gardant les autres vidéos visibles, puis ouvrez « Réglages de la vue principale » pour trouver l’option audio."
+      }
+    },
+    "multi-camera-review-ipad": {
+      "searchTerms": "son de la vidéo principale caméra en direct file d’attente extraits Lecture avec vue principale Le son suit la vidéo principale Appareil photo Boucle et file de clips",
+      "sections": [
+        [
+          "Changez l’angle principal tout en gardant les autres visibles",
+          "Ouvrez « Lecture avec vue principale » dans la barre d’outils. Faites défiler la bande et appuyez sur une vidéo plus petite pour en faire la vue principale. Appuyez à nouveau sur « Lecture avec vue principale » et activez « Le son suit la vidéo principale » pour changer le son avec l’image. Essayez deux vidéos gratuitement. Plus de deux nécessitent VIP."
+        ],
+        [
+          "Mettez en file d’attente la même action sous différents angles",
+          "Après avoir vérifié la synchronisation, quittez le mode de synchronisation. Ouvrez les angles tour à tour dans une fenêtre et ajoutez chaque plage à la file d’attente des clips. Donnez à la partie difficile un nombre de parties plus élevé."
+        ],
+        [
+          "Comparez un angle en direct avec un enregistrement",
+          "Ouvrez une référence dans l’une des deux fenêtres vidéo. Utilisez le plus dans l’autre fenêtre et choisissez « Appareil photo ». Une seule vue en direct suffit pour faire correspondre le cadrage actuel à un enregistrement antérieur."
+        ]
+      ]
+    },
+    "filter-album-videos-iphone-ipad": {
+      "searchTerms": "version originale modifiée Version originale Version modifiée Version des vidéos de Photos",
+      "sections": [
+        [
+          "Choisissez la version originale ou la version éditée",
+          "Pour une vidéo modifiée dans Photos, choisissez « Version originale » pour voir la séquence non rognée ou « Version modifiée » pour voir les modifications. Seules les vidéos éditées sont concernées. Si vous avez utilisé « Mémoriser mon choix », réinitialisez « Version des vidéos de Photos » sur « Toujours demander » sous « Réglages Vidéo ». Les signets existants conservent la version sélectionnée lors de l’enregistrement."
+        ]
+      ]
+    },
+    "customize-bottom-toolbar-iphone-ipad": {
+      "searchTerms": "recherche dans les réglages trouver un bouton Réglages",
+      "sections": [
+        [
+          "Rechercher un contrôle avec la recherche Réglages",
+          "Appuyez sur les points de suspension inférieurs et sur la loupe en haut à droite de Réglages. Recherchez un outil tel que « Lecture avec vue principale ». Appuyez sur un résultat pour accéder au paramètre en surbrillance. Ajoutez des actions de barre d’outils à la liste sélectionnée. Pour les contrôles à l’intérieur d’une vidéo, activez le commutateur correspondant.",
+          "maximize-one-video-and-return-iphone-ipad"
+        ]
+      ]
+    }
+  },
+  "updates": {
+    "pricingQuestion": "L’app est-elle gratuite ?",
+    "basic": "La lecture de base et certaines dispositions sont gratuites. Un abonnement est nécessaire pour utiliser les dispositions personnalisées ou marquées VIP.",
+    "layout": "Déplacer des vidéos sans grille",
+    "layoutText": "Pour placer une vidéo n’importe où, ouvrez « Écran partagé libre » à partir du sélecteur de mise en page. Redimensionnez-la avec la poignée d’angle ou utilisez « Placement auto. ». Pour un flux continu de clips, choisissez « Mode magazine ». Les deux modes nécessitent VIP.",
+    "export": "Exporter chaque élément d’une playlist",
+    "exportText": "Avec plusieurs clips locaux dans une fenêtre, choisissez « Liste entière » dans « Plage d’exportation ». Chaque fenêtre lit ses éléments dans l’ordre. Pour enregistrer uniquement le son, ouvrez le menu en haut à droite et choisissez « Mixage audio ».",
+    "replay": "Comparer les angles articulaires",
+    "replayText": "Dans « Comparaison des mouvements », alignez deux vidéos locales et suivez chaque articulation sur le graphique. Le dessin de base est gratuit. La mesure des angles et l’exportation des annotations nécessitent VIP.",
+    "link": "Consulter le guide"
+  },
+  "edition": {
+    "demos": {
+      "multi-video-player": {
+        "summary": "Lisez jusqu’à 36 vidéos ensemble. Sur iPhone et iPad, organisez les clips à la main avec « Écran partagé libre » ou laissez « Mode magazine » remplir automatiquement chaque espace.",
+        "detailTitle": "Placez les vidéos à la main ou laissez-les s’enchaîner",
+        "detailIntro": "Ouvrez le sélecteur de mise en page et choisissez la manière dont vous souhaitez regarder. Conservez un clip de référence au même endroit ou laissez toute une collection être diffusée sans interrompre les autres vidéos.",
+        "bullets": [
+          [
+            "Écran partagé libre",
+            "Faites glisser et redimensionnez chaque vidéo, ou appuyez sur « Placement auto. ». Enregistrez le résultat sous forme de signet."
+          ],
+          [
+            "Mode magazine",
+            "Lorsqu’un clip se termine, le suivant prend sa place. Modifiez la disposition ou verrouillez-la en place."
+          ]
+        ],
+        "clips": [
+          {
+            "file": "free-split",
+            "label": "Écran partagé libre",
+            "description": "Faites glisser et redimensionnez les vidéos sur le même canevas."
+          },
+          {
+            "file": "magazine-split",
+            "label": "Mode magazine",
+            "description": "Regardez de nouveaux clips remplir les espaces à mesure que les vidéos se terminent."
+          }
+        ],
+        "note": "« Écran partagé libre » et « Mode magazine » nécessitent VIP sur iPhone et iPad.",
+        "features": [
+          "Écran partagé libre",
+          "Mode magazine"
+        ]
+      },
+      "video-sync-comparison": {
+        "summary": "Synchronisez les enregistrements image par image. Sur iPhone et iPad, utilisez « Comparaison des mouvements » pour suivre les angles des articulations et dessiner sur la vidéo avec « Annotations vidéo ».",
+        "detailTitle": "Repérez ce qui distingue deux swings",
+        "detailIntro": "Choisissez deux vidéos locales et alignez-les par mouvement ou à la main. Suivez une articulation tout au long du swing et exportez une vidéo de révision ou les données de l’articulation.",
+        "bullets": [
+          [
+            "Comparaison des mouvements",
+            "Superposez un squelette sur chaque enregistrement et comparez les angles des articulations sur un graphique pendant que vous jouez."
+          ],
+          [
+            "Annotations vidéo",
+            "Dessinez des flèches et des lignes, mesurez des angles ou des distances et incluez des annotations dans la vidéo exportée."
+          ]
+        ],
+        "clips": [
+          {
+            "file": "pose-compare",
+            "label": "Comparaison des mouvements",
+            "description": "Deux golfeurs se déplacent à côté de graphiques d’angles articulaires en direct."
+          },
+          {
+            "file": "annotations",
+            "label": "Annotations",
+            "description": "Marquez deux angles sur un tir de basket-ball."
+          }
+        ],
+        "note": "Essayez « Comparaison des mouvements » gratuitement avec trois paires de vidéos différentes. La réutilisation d’une paire ne coûte aucun crédit supplémentaire. Le dessin de base est gratuit. La mesure et l’exportation d’annotations nécessitent VIP.",
+        "features": [
+          "Suivi de la pose du corps",
+          "Comparaison des angles articulaires",
+          "Annotations vidéo"
+        ]
+      },
+      "split-screen-export": {
+        "summary": "Exportez une vidéo en écran partagé sur iPhone, iPad ou Android. Sur iPhone et iPad, vous pouvez également exporter des listes de lecture entières, mixer de l’audio ou transformer des photos en vidéo.",
+        "detailTitle": "Une liste de lecture par fenêtre",
+        "detailIntro": "Ouvrez deux ou plusieurs clips locaux sous forme de liste de lecture dans une fenêtre. Dans « Plage d’exportation », choisissez « Liste entière ». Utilisez le menu en haut à droite pour basculer entre « Vidéo en écran partagé » et « Mixage audio ».",
+        "bullets": [
+          [
+            "Liste entière",
+            "Les fenêtres démarrent ensemble. Dans chacune, les vidéos se succèdent à partir du premier élément."
+          ],
+          [
+            "Mixage audio",
+            "Prévisualisez ensemble les bandes sonores de musique et de vidéo, équilibrez les niveaux et enregistrez un seul fichier audio."
+          ],
+          [
+            "Photos en vidéo",
+            "Transformez une seule photo, une grille de photos ou un diaporama en vidéo."
+          ]
+        ],
+        "clips": [
+          {
+            "file": "export-en",
+            "label": "Vidéo et audio",
+            "description": "Sélectionnez « Liste entière », puis passez à l’exportation du mixage audio."
+          }
+        ],
+        "note": "Utilisez des médias locaux prenant en charge l’exportation. L’exportation en écran partagé n’est pas disponible sur Mac.",
+        "features": [
+          "Exportation « Liste entière »",
+          "Exportation du mixage audio",
+          "Export de grilles de photos et de diaporamas en vidéo"
+        ]
+      }
+    },
+    "sports": "Synchronisez deux swings. Sur iPhone et iPad, comparez les angles des articulations et annotez la vidéo en la revoyant.",
+    "bookmarks": {
+      "ios": "Sur iPhone et iPad, vous pouvez enregistrer et organiser vos signets gratuitement. La restauration d’un espace de travail nécessite un abonnement VIP.",
+      "android": "Sur Android, l’enregistrement et la restauration des signets nécessitent un abonnement Premium."
+    },
+    "pip": {
+      "question": "Puis-je continuer à regarder une vidéo en mode Image dans l’image ?",
+      "answer": "Sur iPhone et iPad, la fenêtre flottante affiche une vidéo compatible de Photos ou de Fichiers et peut enchaîner les vidéos de sa liste de lecture. Les vidéos web, les directs et la lecture d’extraits sont exclus. Sur les appareils compatibles sous Android 8.0 ou version ultérieure, autorisez le mode Picture-in-picture pour afficher une seule vidéo ou la totalité d’une disposition standard composée uniquement de vidéos et de cases vides."
+    },
+    "exportAnswer": "L’exportation d’une vidéo en écran partagé est disponible sur iPhone, iPad et Android. Sur iPhone et iPad, vous pouvez aussi exporter des listes de lecture entières, mixer plusieurs pistes dans un fichier audio ou convertir une grille de photos ou un diaporama en vidéo. L’exportation en écran partagé est indisponible sur Mac.",
+    "pipColumn": "PiP du système seul",
+    "pipCapacity": "Selon l’application",
+    "controls": {
+      "title": "Boutons communs de la barre d’outils inférieure",
+      "note": "La colonne d’accès décrit les commandes iPhone et iPad. Les boutons disponibles et les conditions d’adhésion varient selon la plateforme.",
+      "save": "Enregistrez la disposition actuelle, les médias et les positions de lecture.",
+      "bookmark": "Parcourez et organisez les mises en page enregistrées. La restauration nécessite un abonnement VIP.",
+      "export": "Ouvrez les paramètres d’exportation pour une vidéo en écran partagé ou un mixage audio. Certaines options nécessitent VIP."
+    }
+  }
+}

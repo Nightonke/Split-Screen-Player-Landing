@@ -10,17 +10,20 @@ export const appFacts = {
 	googlePlayUrl: "https://play.google.com/store/apps/details?id=com.nightonke.android.splitscreenplayer",
 	maxVideos: 36,
 	layoutCount: 144,
+	// US storefront snapshots (App Store and Google Play).
+	ratingsRegion: "US",
+	ratingsAsOf: "2026-12-15",
 	rating: {
-		score: 4.9,
-		count: 166,
+		score: 4.7,
+		count: 62,
 	},
 	googlePlayRating: {
-		score: 4.5,
-		reviewCount: 23,
+		score: 4.6,
+		reviewCount: 55,
 	},
-	ageRating: "4+",
-	version: "1.0.26",
+	ageRating: "16+",
+	version: "1.0.36",
 	minimumOS: "15.0",
-	releaseDateISO: "2026-08-03",
-	releaseDateLabel: "August 3, 2026",
+	releaseDateISO: "2026-12-15",
+	releaseDateLabel: "December 15, 2026",
 } as const;

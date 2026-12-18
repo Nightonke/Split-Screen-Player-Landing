@@ -4,7 +4,7 @@
     "description": "iPhone・iPadの分割画面をブックマークに保存し、動画を閉じた後で元の配置を開いて確認作業を続けます。",
     "summary": "便利な配置を残しておけば、次回は動画とレイアウトを最初から組み直さずに済みます。",
     "answer": "星形のFavoriteをタップして保存確認を待ちます。後で下のツールバーからFavorites Listを開き、保存した項目を選びます。",
-    "requirement": "ワークスペースの保存と復元にはPremiumが必要です。元ファイルとアクセス権を保持してください。ブックマークは全素材のコピーではありません。",
+    "requirement": "{bookmarkAccess} 元のファイルとアクセス権限を維持し、メディアは別途バックアップしてください。",
     "steps": [
       {
         "title": "現在のワークスペースを保存する",
@@ -53,7 +53,7 @@
     "description": "Enregistrez votre écran partagé comme signet sur iPhone ou iPad, fermez les vidéos affichées puis retrouvez la disposition pour poursuivre votre analyse.",
     "summary": "Gardez une disposition utile afin de retrouver ses vidéos et son organisation sans tout reconstruire.",
     "answer": "Touchez l’étoile Favorite et attendez la confirmation. Plus tard, ouvrez Favorites List dans la barre du bas et sélectionnez l’entrée enregistrée.",
-    "requirement": "L’enregistrement et la restauration des signets nécessitent Premium. Conservez les fichiers sources et leurs autorisations : le signet ne contient pas une copie de tous les médias.",
+    "requirement": "{bookmarkAccess} Conservez les fichiers d’origine et leurs autorisations d’accès. Sauvegardez vos médias séparément.",
     "steps": [
       {
         "title": "Enregistrer l’espace actuel",
@@ -102,7 +102,7 @@
     "description": "Save a split-screen video workspace as a bookmark on iPhone or iPad, close the visible clips, and reopen the saved arrangement to continue reviewing.",
     "summary": "Keep a useful arrangement so that you can return to its videos and layout without rebuilding the workspace.",
     "answer": "Tap the star-shaped Favorite button and wait for confirmation. Later, open Favorites List from the bottom toolbar and choose the saved entry to restore it.",
-    "requirement": "Saving and restoring workspace bookmarks requires Premium. Keep source files available and retain access permissions; a bookmark does not contain copies of all your media.",
+    "requirement": "{bookmarkAccess} Keep your original files and their access permissions. Back up your media separately.",
     "steps": [
       {
         "title": "Save the current workspace",
@@ -151,7 +151,7 @@
     "description": "Salve a tela dividida como favorito no iPhone ou iPad, feche os vídeos visíveis e reabra o layout para continuar a análise.",
     "summary": "Guarde uma organização útil para retornar aos vídeos e ao layout sem reconstruir o espaço de trabalho.",
     "answer": "Toque na estrela Favorite e espere a confirmação. Depois, abra Favorites List na barra inferior e selecione a entrada salva.",
-    "requirement": "Salvar e restaurar favoritos exige Premium. Mantenha os arquivos originais e as permissões de acesso; um favorito não contém cópias de toda a mídia.",
+    "requirement": "{bookmarkAccess} Mantenha os arquivos originais e as permissões de acesso. Faça uma cópia de segurança das mídias separadamente.",
     "steps": [
       {
         "title": "Salvar o espaço atual",
@@ -200,7 +200,7 @@
     "description": "iPhone 또는 iPad 분할 화면을 북마크로 저장하고 현재 영상을 닫은 뒤 저장된 배치를 다시 열어 검토를 계속하세요.",
     "summary": "유용한 배치를 저장하면 다음에 영상과 화면 구성을 처음부터 다시 만들 필요가 없습니다.",
     "answer": "별 모양 Favorite 버튼을 누르고 저장 확인을 기다리세요. 나중에 아래 도구 모음의 Favorites List를 열고 저장한 항목을 선택합니다.",
-    "requirement": "작업 공간 북마크 저장과 복원은 Premium이 필요합니다. 원본 파일과 접근 권한을 유지하세요. 북마크는 모든 미디어를 복사해 보관하지 않습니다.",
+    "requirement": "{bookmarkAccess} 원본 파일과 접근 권한을 유지하고 미디어는 별도로 백업하세요.",
     "steps": [
       {
         "title": "현재 작업 공간 저장하기",
@@ -249,7 +249,7 @@
     "description": "Guarda la pantalla dividida como marcador en iPhone o iPad, cierra los vídeos visibles y recupera la distribución para seguir revisándolos.",
     "summary": "Conserva una distribución útil para volver a sus vídeos y organización sin reconstruir el espacio de trabajo.",
     "answer": "Toca la estrella Favorite y espera la confirmación. Después, abre Favorites List en la barra inferior y selecciona la entrada guardada.",
-    "requirement": "Guardar y restaurar marcadores requiere Premium. Conserva los archivos originales y sus permisos; un marcador no contiene copias de todos los contenidos.",
+    "requirement": "{bookmarkAccess} Conserva los archivos originales y sus permisos de acceso. Haz una copia de seguridad de los archivos multimedia por separado.",
     "steps": [
       {
         "title": "Guardar el espacio actual",
@@ -298,7 +298,7 @@
     "description": "将 iPhone 或 iPad 分屏视频工作区保存为书签，关闭当前视频后重新打开布局，继续查看原来的素材与复看标记。",
     "summary": "保留有用的分屏安排，下次直接回到视频与布局，无需重新搭建工作区。",
     "answer": "点按星形 Favorite 按钮并等待保存提示。之后从底部工具栏打开 Favorites List，选择对应条目即可恢复。",
-    "requirement": "保存和恢复工作区书签需要 Premium。请保留原文件及访问权限，书签不会复制全部媒体素材。",
+    "requirement": "{bookmarkAccess} 请保留原文件和访问权限，并单独备份素材。",
     "steps": [
       {
         "title": "保存当前工作区",
@@ -347,7 +347,7 @@
     "description": "Speichern Sie einen geteilten Video-Arbeitsbereich als Lesezeichen auf dem iPhone oder iPad, schließen Sie die Videos und öffnen Sie später die gespeicherte Anordnung.",
     "summary": "Bewahren Sie eine nützliche Anordnung auf, um Videos und Layout später ohne erneuten Aufbau wiederzufinden.",
     "answer": "Tippen Sie auf den Stern Favorite und warten Sie auf die Bestätigung. Öffnen Sie später Favorites List in der unteren Werkzeugleiste und wählen Sie den Eintrag.",
-    "requirement": "Speichern und Wiederherstellen von Lesezeichen benötigen Premium. Behalten Sie Quelldateien und Zugriffsrechte; ein Lesezeichen enthält keine Kopien aller Medien.",
+    "requirement": "{bookmarkAccess} Behalten Sie die Originaldateien und die Zugriffsrechte bei. Sichern Sie Ihre Medien separat.",
     "steps": [
       {
         "title": "Den aktuellen Arbeitsbereich speichern",

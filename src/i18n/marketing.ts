@@ -3,7 +3,6 @@ import platformCopy from "./platformCopy.json";
 import type { Locale } from "./locales";
 import { localizeDeep, type ExtendedLocale } from "./translation";
 import { mediaAsset } from "@config/media";
-import { appFacts } from "@config/appFacts";
 import * as OpenCC from "opencc-js";
 
 export const featureSlugs = [
@@ -52,7 +51,6 @@ export interface MarketingContent {
 		title: string;
 		description: string;
 		primaryCta: string;
-		ratingText: string;
 		privacyText: string;
 		soundHint: string;
 	};
@@ -129,7 +127,6 @@ const en: MarketingContent = {
 		description:
 			"Play, align, compare, and export up to 36 videos on one screen. Choose from 144 portrait and landscape layouts, then mix in images, live streams, web pages, PDFs, and music.",
 		primaryCta: "Download free",
-		ratingText: `${appFacts.rating.score} ★ from ${appFacts.rating.count} ratings`,
 		privacyText: "No data collected",
 		soundHint: "Watch 3 videos at once with Split Screen Player",
 	},
@@ -513,7 +510,6 @@ const zhHans: MarketingContent = {
 		title: "一屏看多片\n体验爽翻天",
 		description: "在一个屏幕上播放、对齐、对比和导出最多 36 个视频。横屏、竖屏共 144 种布局，想怎么看就怎么看。还可以同时查看图片、直播、网页和 PDF，边看边听音乐。",
 		primaryCta: "免费下载",
-		ratingText: `${appFacts.rating.score} ★ · ${appFacts.rating.count} 个评分`,
 		privacyText: "不收集数据",
 		soundHint: "使用分屏播放器同时观看3个视频",
 	},
@@ -814,7 +810,6 @@ const zhHant: MarketingContent = {
 		title: "一屏看多片\n體驗爽翻天",
 		description: "在一個畫面上播放、對齊、比較並匯出最多 36 支影片。橫屏、直屏共 144 種排版，想怎麼看就怎麼看。還可以同時查看圖片、直播串流、網頁和 PDF，邊看邊聽音樂。",
 		primaryCta: "免費下載",
-		ratingText: `${appFacts.rating.score} ★ · ${appFacts.rating.count} 個評分`,
 		privacyText: "不收集資料",
 		soundHint: "使用分屏播放器同時觀看 3 個影片",
 	},
@@ -1008,25 +1003,8 @@ const coreMarketingContent = {
 	"zh-Hant": zhHant,
 };
 
-const localizedRatingText: Record<ExtendedLocale, string> = {
-	ja: `${appFacts.rating.count}件の評価で ${appFacts.rating.score} ★`,
-	ko: `평가 ${appFacts.rating.count}개에서 ${appFacts.rating.score} ★`,
-	fr: `${appFacts.rating.score} ★ sur ${appFacts.rating.count} notes`,
-	de: `${appFacts.rating.score} ★ aus ${appFacts.rating.count} Bewertungen`,
-	es: `${appFacts.rating.score} ★ de ${appFacts.rating.count} valoraciones`,
-	"pt-BR": `${appFacts.rating.score} ★ em ${appFacts.rating.count} avaliações`,
-};
-
-const createExtendedMarketing = (locale: ExtendedLocale): MarketingContent => {
-	const localized = localizeDeep(en, locale);
-	return {
-		...localized,
-		hero: {
-			...localized.hero,
-			ratingText: localizedRatingText[locale],
-		},
-	};
-};
+const createExtendedMarketing = (locale: ExtendedLocale): MarketingContent =>
+  localizeDeep(en, locale);
 
 const existingMarketingContent: Record<string, MarketingContent> = {
 	...coreMarketingContent,
@@ -1042,7 +1020,6 @@ for (const [locale, copy] of Object.entries(platformCopy)) {
   const page = existingMarketingContent[locale as Locale];
   page.hero.eyebrow = "iPhone / iPad / Android";
   page.hero.description = copy.description;
-  page.hero.ratingText = `App Store · ${page.hero.ratingText}`;
   page.hero.privacyText = copy.mediaLabel;
   page.closing.description = copy.description;
   const play = page.chapters.find(chapter => chapter.id === "play");

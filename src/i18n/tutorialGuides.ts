@@ -1,3 +1,5 @@
+import type { FeatureSlug } from "./marketing";
+import { getEdition } from "./featureDemos";
 import type { GuidePage, GuideImage } from "./guides";
 import type { GuideLocale as Locale } from "./locales";
 import { tutorialTopics, tutorialSlug, type TutorialTopic } from "./tutorialTopics";
@@ -48,6 +50,14 @@ const physicalIphoneCaptures: Record<CopyLocale, string> = {
   "pt-BR": "um {model}",
 };
 
+const featureByTopic: Partial<Record<TutorialTopic, FeatureSlug>> = {
+  export: "split-screen-export",
+  sync: "video-sync-comparison",
+  toolbar: "global-video-controls",
+  global: "global-video-controls",
+  playlists: "global-video-controls",
+};
+
 function makeGuide(topic: TutorialTopic, platform: "ios" | "android", locale: Locale): GuidePage {
   const sourceLocale = locale === "zh-Hant" ? "zh-Hans" : locale;
   const copy = (copies[`./tutorials/${topic}-${platform}.json`] ?? copies[`./tutorials/${topic}.json`])?.[sourceLocale];
@@ -55,6 +65,7 @@ function makeGuide(topic: TutorialTopic, platform: "ios" | "android", locale: Lo
   const meta = tutorialTopics[topic];
   const ios = platform === "ios";
   const labels = chrome[sourceLocale];
+  const edition = getEdition(locale);
   const captureModel = ios ? ("iosCapture" in meta ? meta.iosCapture : "iPhone 17 Pro") : "Pixel 8";
   const tokens: Record<string, string> = {
     device: ios ? labels[0] : "Android",
@@ -65,6 +76,7 @@ function makeGuide(topic: TutorialTopic, platform: "ios" | "android", locale: Lo
     sync: ios ? "Synchronized playback" : "Sync Playback",
     showGuides: ios ? "Show Guides" : "Show or Hide Guides",
     gallery: ios ? "Gallery Wall" : "Gallery",
+    bookmarkAccess: edition.bookmarks[platform],
     templateTab: ios ? "Templates" : "Template",
     galleryMute: ios ? "Mute" : "Mute all",
     capture: ios && "iosCapture" in meta
@@ -104,7 +116,9 @@ function makeGuide(topic: TutorialTopic, platform: "ios" | "android", locale: Lo
     eyebrow: ios ? "iPhone / iPad" : "Android",
     title: t(copy.title), seoTitle: t(copy.title), metaDescription: t(copy.description),
     summary: t(copy.summary), answer: t(copy.answer), note: `${t(copy.requirement)} ${t(labels[1])}`,
-    heroImage: "hero" in meta ? image(meta.hero, copy.summary) : steps.at(-1)!.image, steps, tips: [], relatedFeature: "multi-video-player",
+    heroImage: "hero" in meta ? image(meta.hero, copy.summary) : steps.at(-1)!.image, steps, tips: [],
+    relatedFeature: featureByTopic[topic] ?? "multi-video-player",
+    ...(topic === "frames" && { relatedUseCase: "sports-motion-analysis" }),
     article: {
       featuresHeading: t(labels[2]), featuresIntro: t(labels[3]),
       features: copy.features.map(item => ({ title: t(item.title), description: t(item.description) })),

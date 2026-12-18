@@ -1,3 +1,4 @@
+import type rollout from "./guideRollout.json";
 import platformCopy from "./platformCopy.json";
 import type { GuideLocale as Locale } from "./locales";
 import type { macGuideSlugs } from "./macGuides";
@@ -33,7 +34,7 @@ export interface GuideImage {
 }
 
 export interface GuidePage {
-	slug: (typeof macGuideSlugs)[number] | TutorialSlug | GuideSlug | "play-multiple-videos-android" | "browse-two-websites-iphone-ipad" | "browse-two-websites-android" | "watch-video-and-browse-web-iphone-ipad" | "watch-video-and-browse-web-android" | "auto-arrange-portrait-landscape-videos-iphone-ipad" | "auto-arrange-portrait-landscape-videos-android" | "resize-rearrange-split-screen-videos-iphone-ipad" | "resize-rearrange-split-screen-videos-android" | "overlay-two-videos-iphone-ipad" | "overlay-two-videos-android";
+	slug: keyof typeof rollout | (typeof macGuideSlugs)[number] | TutorialSlug | GuideSlug | "play-multiple-videos-android" | "browse-two-websites-iphone-ipad" | "browse-two-websites-android" | "watch-video-and-browse-web-iphone-ipad" | "watch-video-and-browse-web-android" | "auto-arrange-portrait-landscape-videos-iphone-ipad" | "auto-arrange-portrait-landscape-videos-android" | "resize-rearrange-split-screen-videos-iphone-ipad" | "resize-rearrange-split-screen-videos-android" | "overlay-two-videos-iphone-ipad" | "overlay-two-videos-android";
 	platform?: "ios" | "android" | "mac";
 	topic?: GuideTopic;
 	relatedSlugs?: GuidePage["slug"][];
@@ -54,6 +55,7 @@ export interface GuidePage {
 		closingDescription: string;
 	};
 	heroImage?: GuideImage;
+	demo?: { file: string; label: string; description: string };
 	stepsHeading?: string;
 	note?: string;
 	tips: Array<{ title: string; description: string }>;

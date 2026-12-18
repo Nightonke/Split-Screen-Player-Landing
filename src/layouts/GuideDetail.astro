@@ -28,7 +28,10 @@ const homeHref = localizedPath(locale);
 const guidesHref = localizedPath(locale, "guides");
 const pageHref = localizedPath(locale, `guides/${slug}`);
 const siteURL = Astro.site ?? new URL("https://splitscreenplayer.com");
-const relatedGuides = getGuides(locale).filter(page => page.slug !== slug).slice(0, 3);
+const pages = guide.article ? [] : getGuides(locale).filter(page => page.slug !== slug);
+const relatedGuides = guide.relatedSlugs
+	? guide.relatedSlugs.flatMap(slug => pages.filter(page => page.slug === slug)).slice(0, 3)
+	: pages.slice(0, 3);
 const feature = marketing.details.features[guide.relatedFeature];
 const showAppPreview = slug === "play-multiple-videos-iphone-ipad" && !guide.heroImage;
 const playChapter = marketing.chapters.find((chapter) => chapter.id === "play");

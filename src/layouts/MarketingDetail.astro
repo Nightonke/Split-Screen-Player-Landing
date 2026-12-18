@@ -14,9 +14,12 @@ import {
 	type UseCaseSlug,
 	useCaseSlugs,
 } from "@/i18n/marketing";
-import { localizedPath, type Locale } from "@/i18n/locales";
+import { isGuideLocale, localizedPath, type Locale } from "@/i18n/locales";
+import { guideLabels } from "@/i18n/guideReleases";
 import type { LanguageLink } from "@/types/content";
 import PlatformDownloads from "../components/guides/PlatformDownloads.astro";
+import FeatureDemo from "../components/sections/FeatureDemo.astro";
+import { getDemo, getEdition } from "@/i18n/featureDemos";
 import Layout from "./Layout.astro";
 
 interface Props {
@@ -29,6 +32,9 @@ interface Props {
 
 const { locale, category, slug, page, languageLinks } = Astro.props;
 const content = landingContent[locale];
+const edition = getEdition(locale);
+const demo = getDemo(edition, slug);
+const summary = slug === "sports-motion-analysis" ? edition.sports : demo?.summary;
 const chrome = pageChrome[locale];
 const marketing = marketingContent[locale];
 const platform = platformCopy[locale];
@@ -40,17 +46,19 @@ const categoryLabel =
 const siteURL = Astro.site ?? new URL("https://splitscreenplayer.com");
 const relatedFeatureSlugs = featureSlugs.filter((item) => item !== slug);
 const relatedUseCaseSlugs = useCaseSlugs.filter((item) => item !== slug).slice(0, 3);
-const relatedGuides = getGuides(locale)
-	.filter((guide) => {
-		return category === "features"
-			? guide.relatedFeature === slug
-			: guide.relatedUseCase === slug;
-	})
-	.slice(0, 3);
+const matchingGuides = getGuides(locale).filter(guide =>
+  category === "features" ? guide.relatedFeature === slug : guide.relatedUseCase === slug,
+);
+const guideLabel = isGuideLocale(locale) ? guideLabels[locale].guide : undefined;
+const walkthroughs = matchingGuides.filter(guide => guide.walkthrough === "featured");
+const relatedGuides = matchingGuides.filter(guide => !guide.walkthrough)
+  .slice(0, slug === "sports-motion-analysis" ? 4 : 3)
+  .concat(matchingGuides.filter(guide => guide.walkthrough === "related"));
 const richPage =
 	category === "features"
 		? featureDetails[locale][slug as FeatureSlug]
 		: undefined;
+const controls = edition.controls;
 const useCaseHeroImages: Record<UseCaseSlug, string> = {
 	"sports-motion-analysis": mediaAsset("use-cases/sports-multi-view.jpg"),
 	"multi-angle-review": mediaAsset("use-cases/music-multi-view.jpg"),
@@ -73,7 +81,7 @@ const structuredData = [
 		"@context": "https://schema.org",
 		"@type": "WebPage",
 		name: page.title,
-		description: page.metaDescription,
+		description: summary ?? page.metaDescription,
 		url: new URL(pageHref, siteURL).href,
 		inLanguage: content.htmlLang,
 		isPartOf: {
@@ -122,7 +130,7 @@ const structuredData = [
 
 <Layout
 	title={page.seoTitle}
-	description={page.metaDescription}
+	description={summary ?? page.metaDescription}
 	lang={content.htmlLang}
 	alternates={languageLinks}
 	appData={content}
@@ -147,8 +155,8 @@ const structuredData = [
 				<div>
 					<p class="eyebrow">{page.kindLabel}</p>
 					<h1 class="display-title">{page.title}</h1>
-					<p class="detail-intro">{page.intro}</p>
-					<p class="detail-promise">{page.promise}</p>
+					<p class="detail-intro">{summary ?? page.intro}</p>
+					{!summary && <p class="detail-promise">{page.promise}</p>}
           <p class="platform-support">{slug === "iptv-streaming" ? platform.streams : platform.compatibilityAnswer}</p>
 					<div class="hero-actions">
 						<PlatformDownloads locale={locale} />
@@ -189,6 +197,17 @@ const structuredData = [
 			</section>
 		</div>
 
+		{demo && (
+			<section class="detail-section" id="iphone-ipad">
+				<FeatureDemo demo={demo}>
+					{guideLabel && walkthroughs.map(guide => (
+						<a class="text-link chapter-link" href={localizedPath(locale, `guides/${guide.slug}`)}>
+							{guideLabel.replace("{name}", guide.keywords[0])}
+						</a>
+					))}
+				</FeatureDemo>
+			</section>
+		)}
 		{
 			richPage ? (
 				richPage.sections.map((section, sectionIndex) => (
@@ -344,8 +363,8 @@ const structuredData = [
 							<p class="section-kicker">
 								{chrome.bottomButtons}
 							</p>
-							<h2 class="section-title">{richPage.buttonTable.title}</h2>
-							<p class="section-lede">{richPage.buttonTable.description}</p>
+							<h2 class="section-title">{controls.title}</h2>
+							<p class="section-lede">{controls.note}</p>
 						</div>
 						<div class="feature-table-scroll feature-button-table-wrap" data-reveal>
 							<table class="feature-table feature-button-table">
@@ -361,7 +380,7 @@ const structuredData = [
 												<span class="feature-table-index">{String(rowIndex + 1).padStart(2, "0")}</span>
 												{row.action}
 											</th>
-											<td>{row.description}</td>
+											<td>{row.id ? controls[row.id] : row.description}</td>
 											<td>
 												<span class:list={["access-badge", row.vip && "access-badge--vip"]}>
 													{row.vip ? richPage.buttonTable?.vipLabel : richPage.buttonTable?.freeLabel}
@@ -372,7 +391,7 @@ const structuredData = [
 								</tbody>
 							</table>
 						</div>
-						<p class="feature-note">{richPage.buttonTable.note}</p>
+						<p class="feature-note">{edition.bookmarks.ios} {edition.bookmarks.android}</p>
 					</div>
 				</section>
 			)

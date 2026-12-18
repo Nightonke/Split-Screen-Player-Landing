@@ -5,6 +5,7 @@ import { getGuideHub, getGuideEntry } from "@/i18n/guideHub";
 import { featureSlugs, marketingContent } from "@/i18n/marketing";
 import { isGuideLocale, localizedPath, type Locale } from "@/i18n/locales";
 import type { LanguageLink } from "@/types/content";
+import { getGuideAddition } from "@/i18n/guideAdditions";
 import { getGuides } from "@/i18n/guideCatalog";
 import { getGuideNavigation, getGuideTopic } from "@/i18n/guideNavigation";
 import { macEntryCopy } from "@/i18n/macEntryCopy";
@@ -115,7 +116,7 @@ const structuredData = [
 							data-guide-card
 							data-platform={guide.platform ?? (guide.slug.endsWith("android") ? "android" : "ios")}
 							data-topic={getGuideTopic(guide)}
-							data-search={`${guide.title} ${guide.summary} ${guide.keywords.join(" ")}`}
+							data-search={[guide.title, guide.summary, ...guide.keywords, getGuideAddition(locale, guide.slug)?.searchTerms].filter(Boolean).join(" ")}
 							href={localizedPath(locale, `guides/${guide.slug}`)}
 							data-reveal
 						>

@@ -53,7 +53,7 @@ export interface RichFeaturePage {
 		columns: [string, string, string];
 		freeLabel: string;
 		vipLabel: string;
-		rows: Array<{ action: string; description: string; vip: boolean }>;
+		rows: Array<{ id?: "save" | "bookmark" | "export"; action: string; description: string; vip: boolean }>;
 		note: string;
 	};
 }
@@ -89,10 +89,10 @@ const enButtons: RichFeaturePage["buttonTable"] = {
 		{ action: "Batch open", description: "Choose and fill multiple player regions in one operation.", vip: false },
 		{ action: "Close all", description: "Close every currently open source.", vip: false },
 		{ action: "Select layout", description: "Open the preset, favorite, and custom layout library.", vip: false },
-		{ action: "Add bookmark", description: "Save the current sources, layout, playback positions, and related state.", vip: false },
-		{ action: "Bookmark list", description: "Open saved workspaces and restore them later.", vip: false },
+		{ id: "save", action: "Add bookmark", description: "Save the current sources, layout, playback positions, and related state.", vip: false },
+		{ id: "bookmark", action: "Bookmark list", description: "Open saved workspaces and restore them later.", vip: false },
 		{ action: "Lock", description: "Lock the workspace to prevent accidental edits.", vip: false },
-		{ action: "Export", description: "Open split-screen video export.", vip: false },
+		{ id: "export", action: "Export", description: "Open split-screen video export.", vip: false },
 		{ action: "Comparison snapshot", description: "Capture the current multi-view comparison as an image.", vip: false },
 		{ action: "Download", description: "Open supported download actions; availability depends on region and source.", vip: false },
 		{ action: "More", description: "Open all commands that are not placed directly on the bottom bar.", vip: false },
@@ -138,10 +138,10 @@ const zhButtons: RichFeaturePage["buttonTable"] = {
 		{ action: "批量打开", description: "一次选择多个来源，并依次填入播放器区域。", vip: false },
 		{ action: "全部关闭", description: "关闭当前布局中的全部来源。", vip: false },
 		{ action: "选择布局", description: "打开默认、收藏和自定义布局库。", vip: false },
-		{ action: "添加书签", description: "保存当前来源、布局、播放位置和关联状态。", vip: false },
-		{ action: "书签列表", description: "查看并恢复已经保存的完整工作台。", vip: false },
+		{ id: "save", action: "添加书签", description: "保存当前来源、布局、播放位置和关联状态。", vip: false },
+		{ id: "bookmark", action: "书签列表", description: "查看并恢复已经保存的完整工作台。", vip: false },
 		{ action: "锁定", description: "锁定工作台，避免误触改变当前状态。", vip: false },
-		{ action: "导出", description: "打开分屏视频导出。", vip: false },
+		{ id: "export", action: "导出", description: "打开分屏视频导出。", vip: false },
 		{ action: "对比截图", description: "把当前多画面对比保存为一张图片。", vip: false },
 		{ action: "下载", description: "打开受支持的下载操作；是否可用取决于地区和来源。", vip: false },
 		{ action: "更多", description: "打开没有直接放在底栏上的全部命令。", vip: false },

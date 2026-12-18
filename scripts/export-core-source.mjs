@@ -17,6 +17,7 @@ try {
     landing: content.landingContent["en-US"],
     marketing: marketing.marketingContent["en-US"],
     features: features.featureDetails["en-US"],
+    featureDemos: (await load("featureDemos")).getEdition("en-US"),
     chrome: chrome.pageChrome["en-US"],
     article: article.articleChrome["en-US"],
     guideHub: hub.getGuideHub("en-US"),

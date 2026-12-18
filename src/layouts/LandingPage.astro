@@ -5,9 +5,11 @@ import { mediaAsset } from "@config/media";
 import { getGuideHub, getGuideEntry } from "@/i18n/guideHub";
 import { getGuideNavigation } from "@/i18n/guideNavigation";
 import { pageChrome } from "@/i18n/chrome";
-import { localizedPath } from "@/i18n/locales";
+import { isGuideLocale, localizedPath } from "@/i18n/locales";
+import { guideLabels } from "@/i18n/guideReleases";
 import { marketingContent } from "@/i18n/marketing";
-import { getGooglePlayRatingText } from "@/i18n/storeRatings";
+import { getEdition } from "@/i18n/featureDemos";
+import { getAppStoreRatingText, getGooglePlayRatingText } from "@/i18n/storeRatings";
 import { getGuides } from "@/i18n/guideCatalog";
 import { appFacts } from "@config/appFacts";
 import { macEntryCopy } from "@/i18n/macEntryCopy";
@@ -27,7 +29,9 @@ interface Props {
 
 const { content, languageLinks } = Astro.props;
 const marketing = marketingContent[content.locale];
-const storeRatingTexts = [marketing.hero.ratingText, getGooglePlayRatingText(content.locale)];
+const edition = getEdition(content.locale);
+const iosFeatures = Object.values(edition.demos).flatMap(demo => demo.features);
+const storeRatingTexts = [getAppStoreRatingText(content.locale), getGooglePlayRatingText(content.locale)];
 const mac = macEntryCopy[content.locale];
 const macEdition = getMacPageCopy(content.locale);
 const mobile = mac.mobilePlatforms;
@@ -50,12 +54,16 @@ const [, countFaq, exportFaq, ...mobileFaqs] = content.faqs;
 const faqs = [
   { question: mac.compatibilityQuestion, answer: mac.compatibilityAnswer },
   { question: countFaq.question, answer: `${mobile} — ${countFaq.answer} Mac — ${mac.macSummary}` },
-  { question: exportFaq.question, answer: mac.exportAnswer },
+  { question: exportFaq.question, answer: edition.exportAnswer },
+  edition.pip,
   ...mobileFaqs.map(item => ({ ...item, answer: `${mobile} — ${item.answer}` })),
-  ...macEdition.faq.slice(0, 2),
+  macEdition.faq[0],
+  { question: macEdition.faq[1].question, answer: `${edition.bookmarks.ios} ${edition.bookmarks.android} Mac — ${macEdition.faq[1].answer}` },
 ];
 const guides = getGuideHub(content.locale);
 const pages = getGuides(content.locale);
+const pipLabels = isGuideLocale(content.locale) ? guideLabels[content.locale].pip : undefined;
+const pipGuides = pages.filter(guide => guide.slug.startsWith("picture-in-picture-"));
 const guideEntry = pages.length ? undefined : getGuideEntry(content.locale);
 const chrome = pageChrome[content.locale];
 const homeHref = localizedPath(content.locale);
@@ -99,7 +107,7 @@ const structuredData: Array<Record<string, unknown>> = [
 		softwareVersion: content.version,
 		image: new URL(content.logo, siteURL).href,
 		screenshot: useCaseVisuals.map((src) => new URL(src, siteURL).href),
-		featureList: marketing.capabilities,
+		featureList: [...marketing.capabilities, ...iosFeatures],
 		offers: {
 			"@type": "Offer",
 			price: 0,
@@ -130,7 +138,7 @@ const structuredData: Array<Record<string, unknown>> = [
 structuredData.push({
   "@context": "https://schema.org", "@type": "MobileApplication",
   name: "Split Screen Player — Android", applicationCategory: "MultimediaApplication",
-  description: content.metaDescription,
+  description: marketing.hero.description,
   url: canonicalHome, downloadUrl: appFacts.googlePlayUrl, operatingSystem: "Android 6.0 or later",
   image: new URL(content.logo, siteURL).href,
   featureList: marketing.capabilities,
@@ -208,6 +216,7 @@ structuredData.push({
 							{storeRatingTexts.map(text => (
 								<span class="hero-proof-item"><span>{text.split("★").map((part, index) => <>{index > 0 && <FaStar className="hero-rating-star" aria-hidden="true" />}{part}</>)}</span></span>
 							))}
+							<span class="hero-proof-item"><time datetime={appFacts.ratingsAsOf}>{appFacts.ratingsRegion} · {appFacts.ratingsAsOf}</time></span>
 							<span class="hero-proof-item">{marketing.hero.privacyText}</span>
 						</p>
 					</div>
@@ -415,14 +424,14 @@ structuredData.push({
 					<table class="comparison-table">
 						<thead>
 							<tr>
-								{marketing.comparison.columns.map((column, index) => <th scope="col">{column}{index === marketing.comparison.columns.length - 1 && <small class="column-platforms">{mobile}</small>}</th>)}
+								{marketing.comparison.columns.map((column, index) => <th scope="col">{index === 1 ? edition.pipColumn : column}{index === marketing.comparison.columns.length - 1 && <small class="column-platforms">{mobile}</small>}</th>)}
 							</tr>
 						</thead>
 						<tbody>
-							{marketing.comparison.rows.map((row) => (
+							{marketing.comparison.rows.map((row, rowIndex) => (
 								<tr>
 									<th scope="row">{row.label}</th>
-									{row.values.map((value) => <td>{value}</td>)}
+									{row.values.map((value, columnIndex) => <td>{rowIndex === 0 && columnIndex === 0 ? edition.pipCapacity : value}</td>)}
 								</tr>
 							))}
 						</tbody>
@@ -444,7 +453,18 @@ structuredData.push({
 					{faqs.map((item) => (
 						<details class="faq-item">
 							<summary>{item.question}</summary>
-							<div class="faq-answer">{item.answer}</div>
+							<div class="faq-answer">
+								{item.answer}
+								{pipLabels && item === edition.pip && pipGuides.length > 0 && (
+									<div class="faq-guides">
+										{pipGuides.map(guide => (
+											<a class="text-link" href={localizedPath(content.locale, `guides/${guide.slug}`)}>
+												{pipLabels[guide.platform === "android" ? "android" : "ios"]}
+											</a>
+										))}
+									</div>
+								)}
+							</div>
 						</details>
 					))}
 				</div>

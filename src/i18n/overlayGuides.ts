@@ -184,7 +184,8 @@ function translatedOverlay(locale: Exclude<Locale, PilotLocale>, platform: Platf
 }
 
 export function getOverlayGuides(locale: Locale): GuidePage[] {
-  return (["ios", "android"] as const).map(platform =>
-    locale === "en-US" || locale === "zh-Hans" ? overlayGuide(locale, platform) : translatedOverlay(locale, platform),
-  );
+  return (["ios", "android"] as const).map(platform => ({
+    ...(locale === "en-US" || locale === "zh-Hans" ? overlayGuide(locale, platform) : translatedOverlay(locale, platform)),
+    relatedUseCase: "sports-motion-analysis",
+  }));
 }

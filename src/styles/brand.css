@@ -1304,6 +1304,13 @@ html[lang^="zh"] .hero-title {
 	transform: rotate(45deg);
 }
 
+.faq-guides {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem 1.5rem;
+	margin-top: 0.75rem;
+}
+
 .faq-answer {
 	padding: 0 24px 24px;
 	color: var(--ink-soft);
@@ -1623,6 +1630,7 @@ html[lang^="zh"] .hero-title {
 
 .feature-capability-card {
 	position: relative;
+	overflow-wrap: anywhere;
 	min-height: 245px;
 	border: 1.5px solid var(--ink);
 	border-radius: var(--radius-md);

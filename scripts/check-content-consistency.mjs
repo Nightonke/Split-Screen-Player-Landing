@@ -17,6 +17,9 @@ const layoutCount = readNumber("layoutCount");
 const maxVideos = readNumber("maxVideos");
 const ratingScore = readNumber("score");
 const ratingCount = readNumber("count");
+const playScore = factsSource.match(/googlePlayRating:\s*\{\s*score:\s*([\d.]+)/)?.[1];
+const version = factsSource.match(/version:\s*"([^"]+)"/)?.[1];
+const updated = factsSource.match(/releaseDateLabel:\s*"([^"]+)"/)?.[1];
 
 const contentFiles = [
 	"README.md",
@@ -47,6 +50,9 @@ const expectedFacts = [
 	[manifest.description.includes(`${maxVideos} videos`), "manifest max videos"],
 	[manifest.description.includes(`${layoutCount} layouts`), "manifest layouts"],
 	[readme.includes(`${ratingScore} / ${ratingCount} ratings`), "README rating"],
+	[readme.includes(`${playScore} / ${readNumber("reviewCount")} reviews`), "README Google Play rating"],
+	[readme.includes(`iPhone and iPad version: ${version}`), "README iPhone and iPad version"],
+	[readme.includes(`Updated: ${updated}`), "README release date"],
 	[readme.includes(`${maxVideos} videos with ${layoutCount} layouts`), "README product limits"],
 ];
 const missingFacts = expectedFacts.filter(([matches]) => !matches).map(([, label]) => label);

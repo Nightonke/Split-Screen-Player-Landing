@@ -1,0 +1,14 @@
+{
+  "free-split-iphone-ipad": ["en-US", "zh-Hans", "zh-Hant", "ja", "ko", "fr", "de", "es", "pt-BR"],
+  "magazine-split-iphone-ipad": ["en-US", "zh-Hans", "zh-Hant", "ja", "ko", "fr", "de", "es", "pt-BR"],
+  "export-full-playlists-iphone-ipad": ["en-US", "zh-Hans", "zh-Hant", "ja", "ko", "fr", "de", "es", "pt-BR"],
+  "compare-body-poses-iphone-ipad": ["en-US", "zh-Hans", "zh-Hant", "ja", "ko", "fr", "de", "es", "pt-BR"],
+  "annotate-measure-video-iphone-ipad": ["en-US", "zh-Hans", "zh-Hant", "ja", "ko", "fr", "de", "es", "pt-BR"],
+  "export-audio-mix-iphone-ipad": ["en-US", "zh-Hans", "zh-Hant", "ja", "ko", "fr", "de", "es", "pt-BR"],
+  "bilingual-subtitles-iphone-ipad": ["en-US", "zh-Hans", "zh-Hant", "ja", "ko", "fr", "de", "es", "pt-BR"],
+  "loop-video-clips-iphone-ipad": ["en-US", "zh-Hans", "zh-Hant", "ja", "ko", "fr", "de", "es", "pt-BR"],
+  "export-smart-segments-iphone-ipad": ["en-US", "zh-Hans", "zh-Hant", "ja", "ko", "fr", "de", "es", "pt-BR"],
+  "picture-in-picture-iphone-ipad": ["en-US", "zh-Hans", "zh-Hant", "ja", "ko", "fr", "de", "es", "pt-BR"],
+  "picture-in-picture-android": ["en-US", "zh-Hans", "zh-Hant", "ja", "ko", "fr", "de", "es", "pt-BR"],
+  "live-camera-and-video-iphone-ipad": ["en-US", "zh-Hans", "zh-Hant", "ja", "ko", "fr", "de", "es", "pt-BR"]
+}

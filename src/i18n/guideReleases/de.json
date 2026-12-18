@@ -1,0 +1,1162 @@
+{
+  "walkthroughs": {
+    "free-split-iphone-ipad": {
+      "title": "Videos auf dem iPhone oder iPad frei anordnen",
+      "keywords": [
+        "Freie Aufteilung",
+        "Verschieben und Skalieren",
+        "Lesezeichen"
+      ],
+      "summary": "Vergrößern Sie das Beispielvideo und platzieren Sie Ihre Aufnahme daneben. Speichern Sie die Anordnung, um beide Videos später wieder so zu öffnen.",
+      "answer": "Öffnen Sie „Layout auswählen“ und wählen Sie „Freie Aufteilung“. Ziehen Sie den Vierwegegriff in der Mitte eines Videos, um es zu verschieben. Ziehen Sie den diagonalen Pfeil unten rechts, um die Größe zu ändern. Platzieren Sie das Hauptvideo zuerst, damit die kleineren vom Geschehen fern bleiben.",
+      "note": "„Freie Aufteilung“ erfordert VIP. Das Beispiel verwendet lokale Videos auf einem iPhone. Die gleichen Steuerelemente sind auf iPad verfügbar.",
+      "demo": "Verschieben Sie mehrere Videos und ändern Sie ihre Größe mithilfe der mittleren Griffe und Eckpfeile.",
+      "steps": [
+        [
+          "„Freie Aufteilung“ öffnen",
+          "Tippen Sie auf das Rastersymbol in der unteren Symbolleiste, um „Layout auswählen“ zu öffnen. Wählen Sie unten links unterhalb der voreingestellten Layouts „Freie Aufteilung“.",
+          "„Freie Aufteilung“ und „Magazinansicht“ befinden sich unterhalb der Layoutfilter."
+        ],
+        [
+          "Clips auswählen",
+          "Wenn Sie bereits zwei Clips auf dem Bildschirm haben, tippen Sie auf „Geöffnete Videos verwenden“ um sie beizubehalten. Sie können auch Dateien für lokale Clips oder Videos für Ihre Fotobibliothek auswählen.",
+          "Das Quellmenü bietet „Geöffnete Videos verwenden“ an, wenn Videos bereits geöffnet sind."
+        ],
+        [
+          "Referenzvideo verschieben",
+          "Wählen Sie den Vier-Wege-Pfeil in der schwebenden Symbolleiste aus. Halten Sie den Griff in der Mitte eines Videos und ziehen Sie ihn in die richtige Position. Lassen Sie bei zwei Golfschwüngen genügend Platz, um den gesamten Weg des Schlägers zu sehen.",
+          "Jeder Golfclip verfügt über einen eigenen Vier-Wege-Griff."
+        ],
+        [
+          "Größe an der Ecke ändern",
+          "Ziehen Sie den diagonalen Pfeil unten rechts nach innen, um das Video zu verkleinern, oder nach außen, um es zu vergrößern. Für eine Mischung aus horizontalen und vertikalen Clips passen Sie zuerst die Größe der Hauptansicht an.",
+          "Der Pfeil unten rechts ändert die Größe des Videos. Das Kreuz oben rechts schließt es."
+        ],
+        [
+          "Überlappungen prüfen",
+          "Tippen Sie auf das Wiedergabesymbol, um zu sehen, ob ein Video eine der Aktionen abdeckt. Verwenden Sie die überlappenden Rechtecke, um einen vollständig ausgeblendeten Clip nach vorne zu bringen. Wenn zu viele Lücken vorhanden sind, tippen Sie auf „Auto-Layout“ und passen Sie einzelne Positionen an.",
+          "Jedes Video kann eine andere Größe haben, mit Abstand zwischen den Clips."
+        ],
+        [
+          "Bei Bedarf eine weitere Perspektive hinzufügen",
+          "Tippen Sie auf die Schieberegler in der schwebenden Symbolleiste und wählen Sie „Hinzufügen“, um einen anderen Kamerawinkel hinzuzufügen. Um nur die beiden Clips hier zu behalten, tippen Sie auf „Fertig“.",
+          "„Freie Aufteilung“ Einstellungen zeigen die Videoanzahl, die Layoutausrichtung und die Schaltfläche „Hinzufügen“."
+        ],
+        [
+          "Arbeitsbereich als Lesezeichen speichern",
+          "Tippen Sie auf den Stern in der unteren Symbolleiste. Wenn „Lesezeichen hinzugefügt“ angezeigt wird, tippen Sie auf „Benennen“, geben Sie einen einprägsamen Namen ein und tippen Sie auf „Fertig“. Behalten Sie die Quelldateien und ihre Zugriffsberechtigungen bei, damit Sie das Lesezeichen später erneut öffnen können.",
+          "Die Bestätigung beinhaltet eine Vorschau und eine Option zur Benennung des Lesezeichens."
+        ]
+      ],
+      "more": [
+        "Richten Sie zunächst die Hauptansicht ein",
+        "Entscheiden Sie, was im gesamten Clip sichtbar bleiben soll, bevor Sie weitere Winkel hinzufügen."
+      ],
+      "tips": [
+        [
+          "Machen Sie eine versehentliche Bewegung rückgängig",
+          "Tippen Sie auf den gebogenen Pfeil in der schwebenden Symbolleiste, um die letzte Anpassung rückgängig zu machen und den Clip von dort aus neu zu positionieren."
+        ],
+        [
+          "Halten Sie zwei Kanten zusammen",
+          "Für zwei Clips, die immer eine gemeinsame Kante haben sollen, verwenden Sie ein voreingestelltes Layout und ziehen Sie dessen Trennlinie."
+        ]
+      ],
+      "faq": [
+        [
+          "Warum steuert das Ziehen die Wiedergabe?",
+          "Wählen Sie den Vier-Wege-Pfeil in der schwebenden Symbolleiste aus und ziehen Sie ihn am mittleren Griff. Der Wiedergabemodus sendet Gesten an den Player."
+        ],
+        [
+          "Erstellt ein Lesezeichen ein Video, das ich senden kann?",
+          "Ein Lesezeichen öffnet den Arbeitsbereich in der App erneut. Um eine fertige Datei zu teilen, verwenden Sie den Videoexport mit geteiltem Bildschirm."
+        ],
+        [
+          "Erfordern Lesezeichen VIP?",
+          "Das Speichern und Verwalten von Lesezeichen ist auf iPhone und iPad kostenlos. Für die Wiederherstellung eines Arbeitsbereichs und die Verwendung von „Freie Aufteilung“ ist VIP erforderlich."
+        ]
+      ],
+      "closing": [
+        "Beginnen Sie mit zwei Clips",
+        "Machen Sie eine davon zur Hauptansicht und verschieben Sie die andere so, dass Sie sie bequem vergleichen können."
+      ]
+    },
+    "magazine-split-iphone-ipad": {
+      "title": "Videos auf dem iPhone oder iPad in der Magazinansicht fortlaufend abspielen",
+      "keywords": [
+        "Magazinansicht",
+        "Automatisches Layout",
+        "Fortlaufende Wiedergabe"
+      ],
+      "summary": "Sobald ein Video endet, rückt das nächste nach. Legen Sie fest, wie viele Videos gleichzeitig zu sehen sind, und passen Sie die Anordnung an.",
+      "answer": "Wählen Sie in der Layout-Auswahl die Option „Magazinansicht“ aus. Wählen Sie eine Gruppe von Videos aus und legen Sie sowohl „Minimum“ als auch „Maximum“ auf fünf fest. Tippen Sie auf „Fertig“ und beobachten Sie, was mit den anderen Ansichten passiert, wenn der kürzeste Clip endet.",
+      "note": "„Magazinansicht“ ist VIP erforderlich. Wählen Sie mehr Clips aus, als Sie gleichzeitig anzeigen möchten, damit ein weiteres Video abgespielt werden kann.",
+      "demo": "Reduzieren Sie die Anzahl der gleichzeitigen Videos von sechs auf fünf und beobachten Sie, wie sich das Layout füllt.",
+      "steps": [
+        [
+          "„Magazinansicht“ öffnen",
+          "Tippen Sie auf das Rastersymbol in der unteren Symbolleiste, um „Layout auswählen“ zu öffnen. Wählen Sie unten rechts „Magazinansicht“.",
+          "„Magazinansicht“ befindet sich rechts unter den Layout-Filtern."
+        ],
+        [
+          "Unterschiedlich lange Clips auswählen",
+          "Wählen Sie Videos aus Fotos oder Dateien aus. In diesem Beispiel werden acht Clips in einer Mischung aus Hoch- und Querformat verwendet. Sobald sie gestartet sind, tippen Sie auf die Schieberegler in der schwebenden Symbolleiste, um die Einstellungen zu öffnen.",
+          "Die Videos füllen ein Layout mit schwebenden Steuerelementen darunter."
+        ],
+        [
+          "Anzahl der gleichzeitig laufenden Videos festlegen",
+          "Stellen Sie „Minimum“ und „Maximum“ auf 5 ein und tippen Sie dann auf „Fertig“. Geben Sie den Schiebereglern unterschiedliche Werte, um einen Bereich zu ermöglichen. „Zufallswiedergabe“ ändert die Reihenfolge und Loop wiederholt die Sammlung.",
+          "Es werden acht Videos ausgewählt, wobei beide Grenzwerte auf fünf festgelegt sind."
+        ],
+        [
+          "Layout wählen und sperren",
+          "Tippen Sie auf die Layoutvorschau links in der schwebenden Symbolleiste, um eine andere Anordnung auszuprobieren. Sobald Ihnen die Positionen gefallen, öffnen Sie die Einstellungen, aktivieren Sie „Layout sperren“ und tippen Sie auf „Fertig“.",
+          "Die Layoutvorschau ändert die Anordnung. Der Doppelpfeil wechselt die Gruppe."
+        ],
+        [
+          "Abwarten, bis der kürzeste Clip endet",
+          "Warten Sie, bis ein kurzer Clip zu Ende ist. Das nächste verfügbare Video tritt an seine Stelle, während die anderen weitermachen. Benutzen Sie den Doppelpfeil, wenn Sie sofort eine neue Gruppe wünschen.",
+          "Einige der gleichen Clips werden weiterhin abgespielt, während neue erscheinen."
+        ]
+      ],
+      "more": [
+        "Steuern Sie, wie die Sammlung abgespielt wird",
+        "Die Anzahl der Videos, ihre Anordnung und die Wiedergabereihenfolge verfügen über separate Steuerelemente."
+      ],
+      "tips": [
+        [
+          "Behalten Sie die gleichen Slots bei",
+          "Für ein festes Raster mit Clips in unterschiedlichen Ausrichtungen stellen Sie beide Grenzwerte auf die gleiche Zahl ein und aktivieren Sie „Layout sperren“."
+        ],
+        [
+          "Erweitern Sie die Sammlung",
+          "Öffnen Sie die Einstellungen und tippen Sie auf „Hinzufügen“, um weitere Clips hinzuzufügen. Deaktivieren Sie „Zufallswiedergabe“, wenn Sie die Bestellung verfolgen möchten."
+        ]
+      ],
+      "faq": [
+        [
+          "Warum startete kein weiterer Clip?",
+          "Überprüfen Sie, ob Sie mehr Videos ausgewählt haben, als gerade abgespielt werden. Probieren Sie acht Clips mit fünf auf dem Bildschirm aus und lassen Sie den kürzesten fertig werden."
+        ],
+        [
+          "„Layout sperren“ sperren“ die Wiedergabe?",
+          "Es hält die Anordnung aufrecht. Videos werden weiter abgespielt und der nächste Clip kann immer noch eine Lücke füllen."
+        ],
+        [
+          "Kann ich jeden Clip selbst positionieren?",
+          "Wählen Sie „Freie Aufteilung“, um jedes Video individuell zu verschieben und seine Größe zu ändern."
+        ]
+      ],
+      "closing": [
+        "Probieren Sie acht Clips in fünf Slots aus",
+        "Schalten Sie „Zufallswiedergabe“ für Ihren ersten Lauf aus, damit Sie dem nächsten Clip an der richtigen Stelle folgen können."
+      ]
+    },
+    "export-full-playlists-iphone-ipad": {
+      "title": "Ganze Playlists als ein Video mit geteiltem Bildschirm auf dem iPhone oder iPad exportieren",
+      "keywords": [
+        "Ganze Playlist",
+        "Videoexport",
+        "Reihenfolge"
+      ],
+      "summary": "Ordnen Sie zwei Playlists neben- oder übereinander an. Beim Export laufen beide Listen gleichzeitig, die Videos jeder Liste nacheinander.",
+      "answer": "Tippen Sie in einem Fenster auf das Pluszeichen, aktivieren Sie die Wiedergabeliste und wählen Sie zwei lokale Clips aus. Wiederholen Sie den Vorgang in einem anderen Fenster und platzieren Sie die Clips in umgekehrter Reihenfolge. Öffnen Sie „Exportieren“ in der unteren Symbolleiste, wählen Sie „Splitscreen-Video“ und stellen Sie „Bereich exportieren“ auf „Ganze Playlist“ ein.",
+      "note": "Verwenden Sie lokale Medien, die den Export unterstützen. Für mindestens ein Fenster sind zwei geeignete Artikel erforderlich. In diesem Beispiel wird die Standardeinstellung 720p verwendet. Für VIP gekennzeichnete Optionen ist eine Mitgliedschaft erforderlich.",
+      "demo": "Wechseln Sie vom „Aktueller Titel“ zur „Ganze Playlist“ und rendern Sie ein 20 -sekündiges Video mit zwei gestapelten Ansichten.",
+      "steps": [
+        [
+          "Voreingestellten Bereich prüfen",
+          "Suchen Sie im Bildschirm „Split-Screen-Video exportieren“ „Bereich exportieren“. „Aktueller Titel“ übernimmt nur den Clip, der in jedem Fenster ausgewählt wurde, als Sie „Exportieren“ geöffnet haben. Überprüfen Sie, ob beide Ansichten in der Vorschau angezeigt werden.",
+          "Wenn „Aktueller Titel“ ausgewählt ist, haben diese beiden Clips noch etwa sieben bzw. acht Sekunden übrig."
+        ],
+        [
+          "„Ganze Playlist“ auswählen",
+          "Beide Videofenster beginnen mit ihrem ersten Element. Wenn ein Clip endet, beginnt der nächste Clip in diesem Fenster. Überprüfen Sie die Uhrzeit unterhalb der Vorschau. Das Beispiel läuft nun etwa 20 Sekunden.",
+          "„Ganze Playlist“ setzt den Start auf 00:00 zurück und zeigt eine Dauer von etwa 20 Sekunden."
+        ],
+        [
+          "Dauer prüfen und exportieren",
+          "Aktivieren Sie „Exportdauer“, damit eine kurze benutzerdefinierte Dauer nicht die längere Liste abschneidet. Scrollen Sie nach unten und tippen Sie auf „10s-Vorschau exportieren“ um den Rahmen zu überprüfen. Tippen Sie auf „Export starten“ und bestätigen Sie, wenn Sie dazu aufgefordert werden.",
+          "Die Kurzvorschau und „Export starten“ sind separate Aktionen."
+        ],
+        [
+          "Ersten Videowechsel prüfen",
+          "Drücken Sie beim Ergebnis auf „Play“ und versuchen Sie es kurz vor dem Ende des ersten Clips. Überprüfen Sie, ob jedes Fenster seinen zweiten Clip erreicht. Wählen Sie „Im Album speichern“ für Fotos speichern“ oder „In Dateien sichern“ um einen Ordner auszuwählen.",
+          "Das fertige Video zeigt zwei gestapelte Ansichten und bietet Steuerelemente zum Speichern und Teilen."
+        ]
+      ],
+      "more": [
+        "Zwei Playlists teilen sich eine Timeline",
+        "Die Videofenster können zu unterschiedlichen Zeiten wechseln, wenn ihre ersten Clips unterschiedlich lang sind."
+      ],
+      "tips": [
+        [
+          "Testen Sie die Bestellung mit denselben beiden Dateien",
+          "Platzieren Sie A und dann B im oberen Fenster und B und dann A im unteren. Nach beiden Übergängen sollten die Clips ihre Plätze getauscht haben."
+        ],
+        [
+          "Schauen Sie über die Vorschau hinaus",
+          "Wenn Ihr erster Clip länger als zehn Sekunden dauert, endet die Vorschau möglicherweise, bevor der nächste Clip beginnt. Überprüfen Sie den letzten Punkt im fertigen Video."
+        ]
+      ],
+      "faq": [
+        [
+          "Warum fehlt „Ganze Playlist“?",
+          "Möglicherweise haben Sie jeden Clip in einem separaten Fenster geöffnet. Aktivieren Sie die Wiedergabeliste in einem Fenster und wählen Sie mindestens zwei geeignete Elemente dafür aus. Öffnen Sie Export erneut, um den Bereich zu überprüfen."
+        ],
+        [
+          "Warum ergeben zwei 20 -Sekunden-Listen ein 20 -Sekunden-Video?",
+          "Beide Videofenster werden gleichzeitig abgespielt. Die Clips in jedem Fenster werden nacheinander abgespielt, sodass beide Listen in 20 Sekunden beendet sind."
+        ],
+        [
+          "Kann ich nur den Ton behalten?",
+          "Öffnen Sie das Modus-Menü oben rechts und wählen Sie „Audiomix“. Überprüfen Sie den Bereich und die Titel, die Sie einbinden möchten."
+        ]
+      ],
+      "closing": [
+        "Verwandeln Sie zwei Sequenzen in ein Video",
+        "Probieren Sie zunächst zwei kurze Clips aus und überprüfen Sie deren Reihenfolge, bevor Sie eine längere Playlist exportieren."
+      ]
+    },
+    "export-audio-mix-iphone-ipad": {
+      "title": "Tonspuren mehrerer Videos auf dem iPhone oder iPad in einer Datei mischen",
+      "keywords": [
+        "Audiomix",
+        "Videoton",
+        "M4A"
+      ],
+      "summary": "Hören Sie Musik und Videoton zusammen an, passen Sie die Lautstärke jeder Spur an und exportieren Sie den Mix als M4A-Datei.",
+      "answer": "Öffnen Sie lokale Clips mit Ton in zwei Videofenstern. Öffnen Sie im Export das Modusmenü oben rechts und wählen Sie „Audiomix“. Wählen Sie die Titel aus, sehen Sie sich den Mix in der Vorschau an, exportieren Sie ihn und tippen Sie auf „In Dateien sichern“.",
+      "note": "Das Beispiel verwendet zwei lokale Wiedergabelisten mit Testaudio. Die Bildschirmaufnahme ist stumm. Nutzen Sie die In-App-Vorschau, um Ihren eigenen Mix anzuhören.",
+      "demo": "Wechseln Sie zu „Audiomix“, erweitern Sie den ersten Track, überprüfen Sie die Ausgabeeinstellungen und generieren Sie eine M4A Datei.",
+      "steps": [
+        [
+          "Quellen und Bereich auswählen",
+          "Öffnen Sie „Exportieren“ in der unteren Symbolleiste. Wenn Sie eine Videovorschau sehen, tippen Sie oben rechts auf den Filmstreifen und wählen Sie „Audiomix“. Wählen Sie für Wiedergabelisten „Aktueller Titel“ für die ausgewählten Clips oder „Ganze Playlist“ für jedes Element nacheinander aus.",
+          "Die Filmstreifen-Schaltfläche oben rechts öffnet das Exportmodus-Menü."
+        ],
+        [
+          "Gewünschte Tonspuren auswählen",
+          "Suchen Sie unter „Tonspuren“ jede Quelle anhand ihrer Fensternummer. „Videoton“ identifiziert einen Video-Soundtrack. Schalten Sie alle Titel aus, die Sie nicht möchten. In diesem Beispiel bleiben beide Fenster eingeschaltet.",
+          "Beide Playlists sind aktiviert und mit ihren Fensternummern gekennzeichnet."
+        ],
+        [
+          "Spuren einzeln anhören",
+          "Tippen Sie auf den Pfeil neben dem Titelnamen und wählen Sie „Diese Spur anhören“ aus. Ziehen Sie „Lautstärke“, um den Pegel festzulegen. Wenn Sie Musik unter einem Voice-Over hören möchten, drehen Sie die Musik zuerst leiser und hören Sie sich dann beide zusammen an.",
+          "In der erweiterten Zeile werden Lautstärke, Wiedergabegeschwindigkeit und die individuelle Hörsteuerung angezeigt."
+        ],
+        [
+          "Audiomix vorhören",
+          "Stellen Sie „Format“ auf M4A (AAC) ein. Wählen Sie „Von Anfang an“ und „Längste Spur“, um die gesamte Länge der längsten Quelle anzuzeigen. Aktivieren Sie bei Bedarf „Kürzere Spuren wiederholen“ wiederholen“. Tippen Sie auf „10 Sekunden anhören“ und spielen Sie die Vorschau ab.",
+          "Zwei ausgewählte Titel ergeben einen etwa 20 Sekunden langen Mix mit separaten Vorschau- und Exportschaltflächen."
+        ],
+        [
+          "Audiodatei speichern",
+          "Tippen Sie auf „Export starten“. Wenn „Audiomix bereit“ angezeigt wird, spielen Sie das Ergebnis ab und überprüfen Sie Anfang und Ende. Tippen Sie auf „In Dateien sichern“, wählen Sie einen Ordner aus und öffnen Sie die.m4a unter Dateien, um zu überprüfen, ob sie abgespielt wird.",
+          "Der fertige M4A verfügt über Steuerelemente für Wiedergabe, Speichern und Teilen."
+        ]
+      ],
+      "more": [
+        "Hören Sie einzeln und dann gemeinsam zu",
+        "Die Solo-Wiedergabe hilft beim Auffinden von Störgeräuschen oder Doppelstimmen. Eine kombinierte Vorschau verrät Ihnen, ob die Musik die Worte überdeckt."
+      ],
+      "tips": [
+        [
+          "Vermeiden Sie einen doppelten Soundtrack",
+          "Zwei Kameras, die die gleiche Leistung aufzeichnen, können ein Echo erzeugen. Beginnen Sie mit dem Ton einer Kamera und fügen Sie nacheinander weitere Spuren hinzu."
+        ],
+        [
+          "Bleiben Sie mit Ihrer Musik im Bilde",
+          "Wechseln Sie zu „Splitscreen-Video“ und verwenden Sie die Audioeinstellungen für ein fertiges Video. „Audiomix“ erzeugt eine reine Tondatei."
+        ]
+      ],
+      "faq": [
+        [
+          "Warum gibt es keine Titel zur Auswahl?",
+          "Überprüfen Sie, ob die lokale Quelle Audio enthält und mit Ton abspielt. Speichern Sie Online-Medien in einer unterstützten lokalen Datei, bevor Sie den Export erneut öffnen."
+        ],
+        [
+          "Wo sind die Fade-Regler?",
+          "In Version 1.0.36 verfügt „Audiomix“ über Lautstärkeregler pro Spur und keinen separaten Fade-Schalter. Überprüfen Sie beim Erstellen eines Videos die Audioeinstellungen in „Splitscreen-Video“ auf verfügbare Überblendungsoptionen."
+        ],
+        [
+          "Warum kann ich nur den ersten Clip hören?",
+          "Überprüfen Sie, ob die „Ganze Playlist“ ausgewählt ist und die benutzerdefinierte Dauer lang genug ist. Die zehnsekündige Vorschau kann auch beendet werden, bevor die Wiedergabeliste weitergeht."
+        ],
+        [
+          "Wie kann Musik so lange halten wie ein Voice-Over?",
+          "Wählen Sie „Längste Spur“ und aktivieren Sie „Kürzere Spuren wiederholen“. Wenn Sie andere kurze Titel haben, prüfen Sie den Mix in der Vorschau, um zu prüfen, ob die Wiederholungen auch richtig klingen."
+        ]
+      ],
+      "closing": [
+        "Versuchen Sie es mit einer zehnsekündigen Vorschau",
+        "Beginnen Sie mit einer Stimme und einem Musiktitel. Passen Sie die Balance an, bevor Sie den gesamten Mix speichern."
+      ]
+    },
+    "compare-body-poses-iphone-ipad": {
+      "title": "Körperhaltungen und Gelenkwinkel auf dem iPhone oder iPad vergleichen",
+      "keywords": [
+        "Bewegungsvergleich",
+        "Körperskelett",
+        "Gelenkwinkel"
+      ],
+      "summary": "Richten Sie zwei Golfschwünge an derselben Bewegungsphase aus. Verfolgen Sie den Ellbogenwinkel im Diagramm und exportieren Sie das Vergleichsvideo oder die Messdaten.",
+      "answer": "Öffnen Sie zwei kompatible lokale Aufnahmen und wählen Sie „Bewegungsvergleich“. Richten Sie die Bewegung aus, wählen Sie ein Gelenk aus und scrollen Sie über dessen Diagramm, um die Winkel für A und B und den Unterschied zwischen ihnen anzuzeigen. Probieren Sie zunächst die integrierte Golf-Demo aus.",
+      "note": "Die Demo zählt nicht zum kostenlosen Kontingent von drei verschiedenen eigenen Videopaaren. Ein Paar wird erst gezählt, wenn beide Analysen erfolgreich sind. Mit VIP können Sie beliebig viele Paare vergleichen.",
+      "demo": "Zwei Golfschwünge spielen mit Skelettauflagen und wechselnden Ellbogen- und Schulterwinkeln.",
+      "steps": [
+        [
+          "Skelett in einem Video anzeigen",
+          "Um zunächst eine einzelne Aufnahme zu analysieren, aktivieren Sie „Schaltfläche „Körperskelett“ anzeigen“ in „Videoeinstellungen“. Tippen Sie auf ein lokales Video, dann auf das Personensymbol und warten Sie auf die Analyse. Ziehen Sie den Wiedergabeschieberegler, um Ihre Haltung zu überprüfen. Tippen Sie erneut auf das Symbol, um das Skelett auszublenden. Die kostenlose Testversion umfasst 10 verschiedene lokale Videos mit verwendbaren Posen, getrennt von den drei Paaren in „Bewegungsvergleich“.",
+          "Das Personensymbol im oberen Player analysiert nur dieses Fenster. Überspringen Sie diesen Schritt, um zwei Videos direkt zu vergleichen."
+        ],
+        [
+          "Zwei klare Aufnahmen auswählen",
+          "Öffnen Sie genau zwei lokale Aufzeichnungen in einem Standard-Split-Layout. Versuchen Sie, ähnliche Kamerawinkel zu verwenden, sodass der gesamte Körper sichtbar ist. Deaktivieren Sie „Synchronisationssperre“ und wählen Sie „Bewegungsvergleich“ aus der unteren Symbolleiste oder „Mehr“. Warten Sie sowohl auf Skelette als auch auf Diagramme.",
+          "In der Golf-Demo werden A und B nebeneinander über den gemeinsamen Diagrammen platziert."
+        ],
+        [
+          "Dieselbe Bewegung zeitlich abgleichen",
+          "Öffnen Sie unten links das Synchronisierungsmenü. Probieren Sie zuerst „Bewegungen synchronisieren“ aus. Um den Aufprall selbst auszurichten, wählen Sie „Ausrichtungspunkt hinzufügen“ aus. Passen Sie die A- und B-Schieberegler separat an und nehmen Sie die Feinabstimmung mit den Rahmentasten vor. Tippen Sie auf „Ausrichtung vorab ansehen“ und dann auf Speichern.",
+          "Mit separaten Schiebereglern und Rahmenschaltflächen können Sie für jeden Clip den passenden Rahmen auswählen."
+        ],
+        [
+          "Ein Gelenk auswählen",
+          "Tippen Sie auf „Linker Ellenbogen“, um ihn hervorzuheben. Links und rechts beziehen sich auf die Person auf dem Bildschirm. Ziehen Sie über das Diagramm, um die Beugung und Streckung des Ellenbogens zu verfolgen. Tippen Sie erneut auf die Zeile, um die Markierung zu löschen.",
+          "Durch Auswahl des linken Ellenbogens werden dessen Reihe und die passenden Gelenke in beiden Ansichten hervorgehoben."
+        ],
+        [
+          "Winkeldifferenz ablesen",
+          "Machen Sie an einem interessanten Punkt eine Pause. Hier zeigt der linke Ellbogen 169° in A und 128° in B an. Die Differenz beträgt B minus A oder −41°. Ziehen Sie den Wiedergabeschieberegler in beide Richtungen, um zu sehen, wie lange die Lücke dauert.",
+          "Die linken Ellenbogenwinkel unterscheiden sich bei diesem Rahmen um 41°. Die Grafik zeigt, wie sich die Lücke verändert."
+        ],
+        [
+          "Vergleich exportieren",
+          "Tippen Sie unten rechts „Analyse exportieren“. Wählen Sie „Vergleichsvideo exportieren (stumm)“ um die Wiederholung an einen Trainer zu senden. Wählen Sie „Daten und Schlüsselbilder exportieren“, um mit den gemeinsamen Daten in einer Tabelle zu arbeiten. Speichern Sie Ihre Auswahl aus dem Freigabeblatt.",
+          "Die „Analyse exportieren“ befindet sich rechts unterhalb der Wiedergabesteuerung."
+        ]
+      ],
+      "more": [
+        "Vergleichen Sie die gleiche Phase jeder Bewegung",
+        "Passen Sie die Bewegungsphase an, bevor Sie die Winkel ablesen. „Kamera“, Okklusion und Trackingfehler wirken sich alle auf die Schätzungen aus."
+      ],
+      "tips": [
+        [
+          "Fügen Sie die Punkte der Reihe nach hinzu",
+          "Markieren Sie zuerst die Spitze des Rückschwungs und dann den Aufprall. Halten Sie diese Ereignisse in beiden Aufzeichnungen in der gleichen Reihenfolge, ohne Punkte zu überschneiden oder zu duplizieren."
+        ],
+        [
+          "Suchen Sie nach Lücken",
+          "Eine verdeckte Verbindung kann eine Lücke im Diagramm hinterlassen. Ein Bindestrich bedeutet, dass für diesen Frame kein brauchbarer Messwert vorhanden ist. Wechseln Sie zu einem klareren Rahmen."
+        ]
+      ],
+      "faq": [
+        [
+          "Warum wird „Bewegungsvergleich“ nicht geöffnet?",
+          "Halten Sie genau zwei kompatible lokale Videos geöffnet. Beenden Sie spezielle Modi wie Overlay-Vergleich oder „Magazinansicht“, deaktivieren Sie „Synchronisationssperre“ und versuchen Sie es erneut."
+        ],
+        [
+          "Was passiert, wenn „Bewegungen synchronisieren“ den Moment verpasst?",
+          "Automatisches Matching erfordert sichtbare Gelenke, die sich während der Aktion bewegen. Wenn sich die Kamerawinkel unterscheiden oder das Motiv verdeckt ist, richten Sie einen gemeinsamen Moment manuell aus."
+        ],
+        [
+          "Zählt die erneute Überprüfung desselben Paares?",
+          "Nein. Wenn Sie A und B austauschen, die Synchronisierung anpassen oder erneut exportieren, wird dasselbe Paar verwendet. Durch das Ersetzen eines Clips wird ein neues Paar erstellt, sobald beide Analysen erfolgreich sind. Für die Einzelvideo-Body-Tracking gibt es eigene Möglichkeiten."
+        ]
+      ],
+      "closing": [
+        "Beginnen Sie mit dem Moment des Aufpralls",
+        "Verwenden Sie das integrierte Beispiel, um eine Änderung des Ellenbogenwinkels zu ermitteln, und probieren Sie dann zwei eigene Aufnahmen aus."
+      ]
+    },
+    "annotate-measure-video-iphone-ipad": {
+      "title": "Auf dem iPhone oder iPad in Videos zeichnen und Winkel messen",
+      "keywords": [
+        "Videoanmerkungen",
+        "Winkelmessung",
+        "Zeichnen"
+      ],
+      "summary": "Zeichnen Sie Hilfslinien in die Aufnahme eines Korbwurfs, messen Sie die Winkel und legen Sie fest, wann die Anmerkungen im exportierten Video erscheinen.",
+      "answer": "Aktivieren Sie „Schaltfläche „Anmerkungen anzeigen“.“ in „Videoeinstellungen“ und tippen Sie auf den Stift oben links im Video. Wählen Sie ein Werkzeug und ziehen Sie es über das Bild. Tippen Sie zum Speichern auf das Häkchen und aktivieren Sie dann „Anmerkungen exportieren“ wenn Sie ein Video zum Teilen erstellen.",
+      "note": "Die grundlegenden Einstellungen zum Zeichnen, Bearbeiten, Speichern und für die Dauer sind kostenlos. „Winkel“ und Entfernungsmessungen, Wiedergabebetonung und Anmerkungsexport erfordern VIP.",
+      "demo": "Platzieren Sie zwei Winkelmarkierungen auf einem angehaltenen Basketballwurf und passen Sie deren Griffe an.",
+      "steps": [
+        [
+          "An der gewünschten Stelle pausieren",
+          "Öffnen Sie ein lokales Video und aktivieren Sie „Schaltfläche „Anmerkungen anzeigen“.“ in „Videoeinstellungen“. Wenn der Ball die Hand des Spielers verlässt, tippen Sie oben links auf den Stift. Die Wiedergabe wird angehalten und die Zeichenwerkzeuge werden unter dem Bild angezeigt.",
+          "Der hervorgehobene Stift oben links öffnet die Anmerkungswerkzeuge."
+        ],
+        [
+          "Linie zeichnen oder „Winkel“ auswählen",
+          "Wählen Sie unten eine Linie oder einen Pfeil aus und ziehen Sie in die Richtung, die Sie hervorheben möchten. Drücken Sie lange auf ein Werkzeug, um seinen Typ zu ändern. Um einen Winkel zu messen, wählen Sie „Winkel“ und ziehen Sie in die Nähe der beiden Richtungen, die Sie vergleichen möchten.",
+          "Die grüne Markierung zeigt einen Messwert und gepunktete Kreise für die Griffe."
+        ],
+        [
+          "Drei Griffe ausrichten",
+          "Wählen Sie den Winkel aus und verschieben Sie seinen Scheitelpunkt an den Punkt, an dem sich die beiden Richtungen treffen. Ziehen Sie an jedem Ende, um die Arme des Winkels auszurichten. Verwenden Sie für eine zweite Messung eine andere Farbe.",
+          "Zwei manuelle Messungen am Schuss ergaben 84° in Gelb und 73° in Grün."
+        ],
+        [
+          "Anzeigedauer einstellen und abspielen",
+          "Tippen Sie erneut auf das aktuelle Werkzeug oder öffnen Sie die Einstellungen, um Farbe, Linienbreite und Dauer anzupassen. Wählen Sie drei Sekunden, fünf Sekunden oder das gesamte Video. Tippen Sie auf das Häkchen und wiederholen Sie die Wiedergabe einige Sekunden vor der Markierung.",
+          "Beide Winkel bleiben während der Wiedergabe sichtbar, nachdem die Zeichenwerkzeuge geschlossen wurden."
+        ],
+        [
+          "Markierungen mitexportieren",
+          "Öffnen Sie den Videoexport mit geteiltem Bildschirm. Suchen Sie nach „Videoanmerkungen“ und aktivieren Sie „Anmerkungen exportieren“. Zeigen Sie eine Vorschau eines Bereichs an, der den markierten Moment umfasst. Überprüfen Sie das Timing und die Platzierung, exportieren und speichern Sie dann das fertige Video.",
+          "Das Beispiel für Exporteinstellungen zeigt den aktivierten VIP Schalter für „Anmerkungen exportieren“."
+        ]
+      ],
+      "more": [
+        "Halten Sie die Aktion sichtbar",
+        "Markieren Sie jeweils ein oder zwei Details. Platzieren Sie die Zahlen nach Möglichkeit außerhalb der Umrisse der Person."
+      ],
+      "tips": [
+        [
+          "Passen Sie eine vorhandene Form an",
+          "Tippen Sie auf eine Zeitleistenmarkierung, um zur Anmerkung zurückzukehren. Wählen Sie die Form aus, ziehen Sie ihre Griffe, um sie zu ändern, oder ziehen Sie die Form selbst, um sie neu zu positionieren."
+        ],
+        [
+          "Messen Sie eine Distanz",
+          "Um einen Messwert in realen Einheiten zu erhalten, kalibrieren Sie anhand einer bekannten Länge im Bild. Verwenden Sie eine Referenz in derselben Ebene wie das Objekt, das Sie messen möchten."
+        ]
+      ],
+      "faq": [
+        [
+          "Wo ist der Bleistift?",
+          "Aktivieren Sie in „Videoeinstellungen“ „Schaltfläche „Anmerkungen anzeigen“.“ und tippen Sie dann auf das Video, um dessen Steuerelemente anzuzeigen. Verwenden Sie ein unterstütztes lokales Video."
+        ],
+        [
+          "Wird ein gezeichneter Winkel der Person folgen?",
+          "Eine manuelle Anmerkung bleibt dort, wo Sie sie im Bild platziert haben. Verwenden Sie Body Tracking und „Bewegungsvergleich“, um Gelenke während einer Bewegung zu verfolgen."
+        ],
+        [
+          "Warum fehlen meine Noten im geteilten Video?",
+          "Das Häkchen speichert Ihre Arbeit in der App. Aktivieren Sie „Anmerkungen exportieren“, schließen Sie den markierten Moment in den Exportbereich ein und geben Sie die neu generierte Datei frei."
+        ]
+      ],
+      "closing": [
+        "Erklären Sie eine Bewegung mit einem Pfeil",
+        "Markieren Sie einen kurzen Clip und spielen Sie ihn ab, um zu sehen, ob die Anmerkung im richtigen Moment eintrifft."
+      ]
+    },
+    "bilingual-subtitles-iphone-ipad": {
+      "title": "Zweisprachige Untertitel auf dem iPhone oder iPad erstellen und durchsuchen",
+      "keywords": [
+        "Automatische Untertitel",
+        "Übersetzung",
+        "Untertitelsuche"
+      ],
+      "summary": "Eine Aussage im Unterricht verpasst? Suchen Sie nach der Übersetzung, um die Stelle erneut zu hören. Im Beispiel sehen Sie japanische und chinesische Untertitel zusammen.",
+      "answer": "Tippen Sie im Video auf CC, legen Sie die gesprochene Sprache und die Übersetzungssprache fest und tippen Sie dann auf „Untertitel erstellen“. Wählen Sie „Zweisprachig“. Um eine Zeile erneut anzuhören, öffnen Sie „Untertitelliste anzeigen“, suchen Sie nach Sprache oder Zeit und tippen Sie auf ein Ergebnis.",
+      "note": "Für automatische Untertitel sind ein unterstütztes Gerät mit iOS 26 oder iPadOS 26 oder höher und ein vollständiges lokales Video erforderlich. Für den Download der ersten Sprache ist möglicherweise eine Internetverbindung erforderlich.",
+      "demo": "Wählen Sie Japanisch für den Ton und Chinesisch für die Übersetzung. Sobald die Sprachdaten bereitstehen, spielen Sie das Video mit beiden Untertitelzeilen ab.",
+      "steps": [
+        [
+          "Untertitel für ein Video öffnen",
+          "Öffnen Sie eine lokale Aufnahme. Tippen Sie auf das Bild, um dessen Steuerelemente anzuzeigen, und tippen Sie dann auf CC. Wenn es fehlt, suchen Sie Einstellungen nach „Untertitelbutton anzeigen“ und aktivieren Sie es.",
+          "Der CC Button oben links öffnet Untertitel für dieses Video."
+        ],
+        [
+          "Gesprochene Sprache einstellen",
+          "Stellen Sie unter „Videosprache“ die gesprochene Sprache ein, hier Japanisch. Wählen Sie unter „Übersetzen in“ Chinesisch. Für ein Transkript ohne Übersetzung wählen Sie „Nur Original“.",
+          "Die Ausgangssprache ist Japanisch (Japan), die Zielsprache Chinesisch."
+        ],
+        [
+          "Untertitel erstellen",
+          "Tippen Sie auf „Untertitel erstellen“. Bleiben Sie in Verbindung, wenn das Gerät Sprachressourcen benötigt. Die Generierung beginnt, sobald der Download abgeschlossen ist. Sowohl die Erkennung als auch die Übersetzung laufen auf dem Gerät.",
+          "Eine Meldung zeigt an, dass die Untertitel beginnen, wenn die Sprachen bereit sind."
+        ],
+        [
+          "Beide Zeilen zusammen anzeigen",
+          "Wählen Sie unter „Anzeige“ die Option „Zweisprachig“ und tippen Sie auf das Häkchen, um zur Wiedergabe zurückzukehren. Lesen Sie die Übersetzung einmal und versuchen Sie dann, dem Dialog ohne „Original“ zu folgen.",
+          "Die japanische Zeile und ihre chinesische Übersetzung erscheinen gemeinsam unter dem Bild."
+        ],
+        [
+          "Zu einem Satz zurückspringen",
+          "Tippen Sie erneut auf CC und öffnen Sie „Untertitelliste anzeigen“. Suchen Sie nach einem Wort in der Übersetzung, einem Teil des Originaldialogs oder einer Zeit. Tippen Sie auf ein Spiel, um es von dieser Linie aus zu spielen.",
+          "Jeder Untertitel ist an die Stelle gebunden, an der diese Zeile gesprochen wird."
+        ]
+      ],
+      "more": [
+        "Passen Sie die Platzierung der Untertitel für Ihre Lektion an",
+        "Halten Sie den Text lesbar, wenn das Video den Bildschirm mit Ihren Notizen teilt."
+      ],
+      "tips": [
+        [
+          "Halten Sie die Folien lesbar",
+          "Passen Sie die Position und die Ränder der Untertiteldarstellung an, wenn der Text den unteren Rand einer Folie bedeckt. Geben Sie den beiden Sprachen unterschiedliche Farben, um das Scannen zu erleichtern."
+        ],
+        [
+          "Übe einen Satz",
+          "Verwenden Sie die Liste, um das erste Wort zu finden, hören Sie sich das letzte Wort an und legen Sie dann in „Clip-Schleife & Warteschlange“ die Grenzen fest, um die Phrase zu wiederholen."
+        ]
+      ],
+      "faq": [
+        [
+          "Kann ich suchen, bevor die Generierung abgeschlossen ist?",
+          "Ja. Abgeschlossene Zeilen werden in der Liste angezeigt, sobald sie verfügbar sind. Wenn ein anderes Video Untertitel generiert, wird dieses Video möglicherweise zuerst in die Warteschlange gestellt."
+        ],
+        [
+          "Wird beim Ändern der Sprache ein anderes kostenloses Video verwendet?",
+          "Nein. Sie können auf diesem Gerät 10 verschiedene Videos ausprobieren. Ein Video zählt, wenn brauchbare Untertitel erstmals gespeichert werden. Das Ändern der Sprache, das Fortsetzen oder erneute Generieren desselben Videos zählt nicht erneut. Gespeicherte Untertitel bleiben auch nach der Testversion verfügbar."
+        ],
+        [
+          "Kann ich einen Live-Webstream mit Untertiteln versehen?",
+          "Automatische Untertitel funktionieren bei vollständigen lokalen Videos. Verlassen Sie die Clip-Wiedergabe, öffnen Sie eine kompatible lokale Aufnahme und prüfen Sie, ob das Gerät die ausgewählten Sprachen unterstützt."
+        ]
+      ],
+      "closing": [
+        "Finden Sie eine Zeile, die Sie verpasst haben",
+        "Versuchen Sie es mit einer kurzen Aufnahme mit klarer Sprache. Generieren Sie beide Sprachen und suchen Sie dann nach einem Wort aus der Übersetzung, um die Originalzeile zu hören."
+      ]
+    },
+    "loop-video-clips-iphone-ipad": {
+      "title": "Videoausschnitte auf dem iPhone oder iPad wiederholen und in eine Warteschlange stellen",
+      "keywords": [
+        "Videoschleife",
+        "A–B-Wiederholung",
+        "Warteschlange"
+      ],
+      "summary": "Üben Sie einen Satz, eine Bewegung oder ein paar Takte. Wählen Sie Ausschnitte aus mehreren Videos, legen Sie die Reihenfolge fest und bestimmen Sie die Anzahl der Wiederholungen.",
+      "answer": "Öffnen Sie „Clip-Schleife & Warteschlange“ und ziehen Sie die gelben Griffe. Tippen Sie auf „Clip wiederholen“, um einen Bereich zu wiederholen. Verwenden Sie für eine Sequenz für jeden Bereich „Zur Warteschlange hinzufügen“ und öffnen Sie dann „Warteschlange“, um die Reihenfolge zu überprüfen und die Wiedergabe zu starten.",
+      "note": "Verwenden Sie durchsuchbare lokale Dateien oder Fotos Videos. Belassen Sie zunächst die Synchronisierungs-, Frame-Stepping- und speziellen Anzeigemodi. Die Demo wählt drei Bereiche im selben Video aus.",
+      "demo": "Legen Sie Clipgrenzen auf der Timeline fest, fügen Sie drei Bereiche zu einer Warteschlange hinzu und spielen Sie die Sequenz ab.",
+      "steps": [
+        [
+          "Clipauswahl öffnen",
+          "Aktivieren Sie in „Videoeinstellungen“ „Taste für Clip-Schleife & Warteschlange anzeigen“. Kehren Sie zum Video zurück, tippen Sie auf die Clip-Schaltfläche und öffnen Sie „Clip auswählen“. Nutzen Sie die Vorschau, um den Moment zu finden, in dem Sie üben möchten.",
+          "Die gelbe Auswahl markiert den Anfang und das Ende, darunter die Dauer."
+        ],
+        [
+          "Anfang und Ende der ersten Passage anpassen",
+          "Ziehen Sie den linken Rand bis kurz vor das erste Wort und den rechten Rand bis kurz nach dem letzten. Zur besseren Kontrolle kurz stillhalten. Tippen Sie auf „Clip wiederholen“, um diesen Bereich einzeln zu wiederholen.",
+          "Während Sie den Start festlegen, folgt dem linken Griff eine Zeitangabe."
+        ],
+        [
+          "Clips in die Warteschlange stellen",
+          "Tippen Sie „Zur Warteschlange hinzufügen“. Wählen Sie einen anderen Bereich aus und fügen Sie ihn ebenfalls hinzu. Um eine zweite Aufnahme hinzuzufügen, wechseln Sie im selben Fenster zwischen den Videos, öffnen Sie die Clipauswahl erneut und fügen Sie den nächsten Bereich zu dieser Warteschlange hinzu.",
+          "Die Zahl auf der Registerkarte „Warteschlange“ erhöht sich, wenn Clips hinzugefügt werden."
+        ],
+        [
+          "Reihenfolge und Wiederholungen festlegen",
+          "Öffnen Sie die Warteschlange und überprüfen Sie die Miniaturansichten, Dateinamen und Zeiten. Verwenden Sie die Neuordnungssteuerung, um die Reihenfolge zu ändern. Öffnen Sie zum zusätzlichen Üben das Auslassungspunkte-Menü eines Clips, wählen Sie „Clip bearbeiten“, legen Sie die Wiedergabeanzahl fest und speichern Sie.",
+          "Drei Bereiche werden der Reihe nach angezeigt, jeder mit seinem eigenen Menü auf der rechten Seite."
+        ],
+        [
+          "Bereich für die Wiederholung auswählen",
+          "Tippen Sie auf „Warteschlange abspielen“. Aktivieren Sie „Warteschlange wiederholen“, um nach dem letzten Clip erneut zu beginnen. Verwenden Sie „Aktuellen Clip wiederholen“, um bei einer Phrase zu bleiben, und deaktivieren Sie diese Option, um fortzufahren.",
+          "Während der Wiedergabe zeigen die Clip-Steuerelemente die Position in der Warteschlange an."
+        ]
+      ],
+      "more": [
+        "Setzen Sie Ihre Übungseinheit fort",
+        "Die App speichert Auswahlen, Warteschlangen und deren Aktivierungsstatus automatisch. Sie können sie auch mit einem Lesezeichen in Ihrem Arbeitsbereich aufbewahren."
+      ],
+      "tips": [
+        [
+          "Zurück zum vollständigen Video",
+          "Wählen Sie „Clip-Wiedergabe ausschalten“, um die Warteschlange für später aufzubewahren. Löschen Sie die Warteschlange erst, wenn Sie mit jedem Bereich fertig sind."
+        ],
+        [
+          "Bewahren Sie die Originalaufnahmen auf",
+          "Clips beziehen sich auf Zeiten in den Originaldateien. Das Verschieben oder Löschen einer Aufnahme kann dazu führen, dass ihre Clips nicht mehr verfügbar sind."
+        ]
+      ],
+      "faq": [
+        [
+          "Wie wiederhole ich eine Zeile genau dreimal?",
+          "Bearbeiten Sie den Clip in der Warteschlange, setzen Sie die Wiedergabeanzahl auf 3 und speichern Sie ihn. Deaktivieren Sie „Aktuellen Clip wiederholen“ und „Warteschlange wiederholen“. Nach dem dritten Spiel geht die Warteschlange weiter."
+        ],
+        [
+          "Kann ich einen Teil eines Livestreams schleifen?",
+          "Verwenden Sie ein suchbares lokales oder Fotos Video. Livestreams und Formate, die einen speziellen Decoder erfordern, unterstützen die Clipauswahl nicht."
+        ],
+        [
+          "Soll ich Checkpoints, Clips oder eine Playlist verwenden?",
+          "Ein Kontrollpunkt bringt Sie zu einem Augenblick. Ein Clip merkt sich beide Grenzen zum Üben. Eine Playlist spielt ganze Videos nacheinander ab."
+        ]
+      ],
+      "closing": [
+        "Probieren Sie zwei kurze Clips aus",
+        "Stellen Sie einen schwierigen Satz in die Warteschlange, gefolgt vom nächsten Satz. Wiederholen Sie zuerst den Satz und hören Sie sich dann beide im Kontext an."
+      ]
+    },
+    "export-smart-segments-iphone-ipad": {
+      "title": "Intelligente Abschnitte auf dem iPhone oder iPad prüfen und einzeln exportieren",
+      "keywords": [
+        "Intelligente Abschnitte",
+        "Nur Abschnitte",
+        "Stapelexport"
+      ],
+      "summary": "Prüfen Sie erkannte Abschnitte in einer lokalen Aufnahme oder einem Video aus Fotos. Überspringen Sie die Lücken und speichern Sie mehrere Ausschnitte in einem Durchgang als einzelne Dateien.",
+      "answer": "„Intelligente Abschnitte“ prüft einzelne Bilder stichprobenartig auf Nacktheit. Dabei können Szenen übersehen oder fälschlich markiert werden. Prüfen Sie die Vorschau, wählen Sie „Abschnitte auswählen“ und starten Sie den Export. Um eine bestimmte Dialogzeile oder einen Golfschwung auszuschneiden, legen Sie Anfang und Ende unter „Clip-Schleife & Warteschlange“ selbst fest.",
+      "note": "Die Demo zeigt das Videofenster und die Regeln. Die letzten drei Screenshots verwenden drei manuell festgelegte Bereiche von Golfmaterial, um den Batch-Export zu veranschaulichen. Die Schwungerkennung ist nicht Gegenstand dieses Tools.",
+      "demoLabel": "Regeln einrichten",
+      "demo": "Öffnen Sie „Intelligente Abschnitte“ in einem lokalen Video und ermitteln Sie den Modell-Download, die Erkennungsempfindlichkeit und das Abtastintervall.",
+      "steps": [
+        [
+          "„Intelligente Abschnitte“ in den Einstellungen finden",
+          "Tippen Sie auf die unteren Auslassungspunkte und verwenden Sie die Suchschaltfläche oben rechts in Einstellungen. Suchen Sie nach „Intelligente Abschnitte“. Tippen Sie auf „Schaltfläche „Intelligente Abschnitte“ anzeigen“, um „Videoeinstellungen“ zu öffnen.",
+          "Das Suchergebnis verweist auf den Schalter „Intelligente Abschnitte“."
+        ],
+        [
+          "Schaltfläche aktivieren und Video öffnen",
+          "Aktivieren Sie „Schaltfläche „Intelligente Abschnitte“ anzeigen“. Kehren Sie zum Player zurück und öffnen Sie eine vollständige lokale Datei oder Fotos. Wenn sich das Original in iCloud befindet, laden Sie es zunächst herunter.",
+          "Der Schalter „Intelligente Abschnitte“ ist in „Videoeinstellungen“ aktiviert."
+        ],
+        [
+          "Analysefenster öffnen",
+          "Tippen Sie auf das Video und öffnen Sie „Intelligente Abschnitte“. Um die Standardeinstellungen anzupassen, öffnen Sie unten links „Abschnittsregeln“. Um die Standardeinstellungen zu verwenden, tippen Sie auf „Herunterladen und analysieren“. Bei der ersten Nutzung wird ein Modell von ca. 12 MB heruntergeladen. Frames werden auf dem Gerät analysiert.",
+          "„Abschnittsregeln“ und „Herunterladen und analysieren“ werden unten im Videofenster angezeigt."
+        ],
+        [
+          "Regeln festlegen und Treffer prüfen",
+          "Verwenden Sie „Benachbarte Abschnitte verbinden“, um kurze Lücken zu verbinden, und „Kurze Abschnitte ignorieren“, um kurze Übereinstimmungen zu filtern. Erhöhen Sie „Vorher und Nachher behalten“ um den Kontext zu erhalten. Zurückkehren und Analyse starten. Tippen Sie auf eine Vorschau, um dorthin zu springen, und streichen Sie dann darüber, um einen genauen Moment zu finden.",
+          "„Abschnittsregeln“ gehören auch die Erkennungsempfindlichkeit und das Abtastintervall."
+        ],
+        [
+          "Gewünschte Clips auswählen",
+          "Tippen Sie auf „Abschnitte auswählen“, markieren Sie die gewünschten Bereiche und tippen Sie auf Exportieren. Überprüfen Sie auf dem Bildschirm „Abschnitte exportieren“ die Anzahl, die Gesamtdauer und die Grenzen. Tippen Sie auf einen Bereich, um ihn anzupassen.",
+          "In diesem Batch-Export-Beispiel werden drei voreingestellte Bereiche aus einer Quelldatei verwendet."
+        ],
+        [
+          "Anzahl der Ausgabedateien prüfen",
+          "Wählen Sie „Originalqualität · Schnellexport“ oder Benutzerdefiniert. Tippen Sie auf „3 Videos exportieren“, überprüfen Sie die geschätzte Dauer und tippen Sie auf „Export starten“. Die App transkodiert automatisch, wenn der schnelle Export nicht verfügbar ist.",
+          "Die Bestätigung zeigt die Anzahl der Videos, die geschätzte Dauer und den Exportmodus."
+        ],
+        [
+          "Ergebnisse in der Vorschau ansehen und speichern",
+          "Überprüfen Sie die Anzahl der generierten Dateien. Sehen Sie sich die Ergebnisse in der Vorschau an und speichern Sie sie dann unter Fotos oder Dateien. Jedes Segment produziert sein eigenes Video. Verwenden Sie „Unfertige Abschnitte erneut versuchen“ wenn ein Clip fehlschlägt.",
+          "Für alle drei Beispielbereiche wird „Abgeschlossen“ angezeigt, mit einer Vorschau unten."
+        ]
+      ],
+      "more": [
+        "Zuerst überprüfen und bei Bedarf exportieren",
+        "Sie können Übereinstimmungen in der Originalaufnahme überprüfen, bevor Sie Dateien erstellen."
+      ],
+      "tips": [
+        [
+          "Überspringen Sie die Lücken",
+          "Aktivieren Sie „Nur Abschnitte“. Schließen Sie Fehlalarme aus und stellen Sie sie bei Bedarf später wieder her. Belassen Sie zunächst „Synchronisationssperre“, das Frame-Stepping oder die Bearbeitung von Anmerkungen."
+        ],
+        [
+          "Vergleichen Sie zwei Segmente",
+          "Wählen Sie mindestens zwei Bereiche aus und wählen Sie „Im geteilten Bildschirm abspielen“ um verschiedene Teile einer Aufnahme zusammen anzuzeigen. Verwenden Sie den Videoexport mit geteiltem Bildschirm, wenn Sie eine kombinierte Datei wünschen."
+        ],
+        [
+          "Ändern Sie das Abtastintervall",
+          "Der Standardwert beträgt 6 Sekunden, einstellbar von 2 bis 30 Sekunden. Bei größeren Intervallen können kurze Abschnitte fehlen. „Analyse fortsetzen“ bleibt das ursprüngliche Intervall erhalten. Wählen Sie „Von Anfang an analysieren“, um ein neues Intervall auf die aktuelle Aufnahme anzuwenden."
+        ]
+      ],
+      "faq": [
+        [
+          "Warum ist die Liste leer?",
+          "Überprüfen Sie, ob das Filmmaterial die visuellen Merkmale enthält, die das Modell erkennt. Übereinstimmungen erfordern aufeinanderfolgende positive Proben. Versuchen Sie, die Empfindlichkeit zu erhöhen oder die Mindestlänge zu verringern, und überprüfen Sie es dann noch einmal. Wenn keine Übereinstimmungen vorliegen, wird die normale Wiedergabe fortgesetzt."
+        ],
+        [
+          "Welche Quellen sind ausgeschlossen?",
+          "Web-Player, Remote-Streams, Live-Feeds und geschützte Medien werden nicht unterstützt. Verwenden Sie ein lokales Video oder ein Fotos mit zugänglichen Originalbildern."
+        ],
+        [
+          "Wird beim Neustart ein weiteres kostenloses Video verwendet?",
+          "Sie können 10 verschiedene Videos ohne VIP ausprobieren. Das Fortsetzen oder Neustarten desselben Videos zählt nicht doppelt. Der Testzeitraum für Untertitel ist separat."
+        ]
+      ],
+      "closing": [
+        "Exportieren Sie zunächst einige Clips",
+        "Überprüfen Sie die Grenzen und exportieren Sie zwei Clips, um zu sehen, ob jede Datei über genügend Kontext verfügt."
+      ]
+    },
+    "live-camera-and-video-iphone-ipad": {
+      "title": "Live-Kamerabild und Referenzvideo auf dem iPhone oder iPad nebeneinander anzeigen",
+      "keywords": [
+        "Live-Kamera",
+        "Referenzvideo",
+        "Training"
+      ],
+      "summary": "Vergleichen Sie Ihre Haltung und Handposition live mit einer Aufnahme. Richten Sie den Bildausschnitt mit Raster und Zoom aus.",
+      "answer": "Wählen Sie zwei Videofenster und öffnen Sie im ersten eine Demonstration. Öffnen Sie das Quellmenü im leeren zweiten Fenster, wählen Sie „Kamera“ und erlauben Sie den Zugriff. Die Referenz bleibt an Ort und Stelle, während das zweite Fenster Ihre Live-Ansicht zeigt.",
+      "note": "Für die Live-Vorschau ist ein physisches Gerät mit einer verfügbaren Kamera und Kameraberechtigung erforderlich. Die Demo umfasst das Quellmenü und die Kameraanweisungen der App.",
+      "demoLabel": "Kamera einrichten",
+      "demo": "Bewahren Sie eine Referenzaufnahme in einem Fenster auf und suchen Sie im anderen Fenster nach „Kamera“ und ihrem Hilfebereich.",
+      "steps": [
+        [
+          "Layout mit zwei Fenstern auswählen",
+          "Tippen Sie auf die Rasterschaltfläche in der Symbolleiste, um „Layout auswählen“ zu öffnen. Versuchen Sie es mit gestapelten Videofenstern für Breitbildaufnahmen auf einem Telefon im Hochformat. Für eine stehende Pose drehen Sie das Gerät zur Seite und probieren Sie zwei hohe Videofenster nebeneinander aus.",
+          "Die Standardlayouts umfassen gestapelte und nebeneinander liegende Paare."
+        ],
+        [
+          "Referenzvideo zuerst öffnen",
+          "Verwenden Sie das Pluszeichen im ersten Fenster, um Dateien oder Videos zu öffnen. Wählen Sie eine Demonstration und halten Sie in der Ausgangspose inne. Überprüfen Sie, ob Kopf, Hände und Füße sichtbar sind. Lassen Sie das zweite Fenster leer.",
+          "Die Referenz wird zu Beginn eines Golfschwungs mit einem leeren Fenster unten angehalten."
+        ],
+        [
+          "Kamera im leeren Fenster öffnen",
+          "Tippen Sie auf das zweite Fenster und verwenden Sie die Plus-Schaltfläche. Wählen Sie im Menü „Öffnen“ „Kamera“ und gewähren Sie Zugriff, wenn Sie dazu aufgefordert werden. Öffnen Sie es in diesem Fenster, da „Mehrere öffnen“ in der unteren Symbolleiste Ihr aktuelles Setup ersetzen kann.",
+          "„Kamera“ erscheint links in der zweiten Zeile im Quellmenü des Fensters."
+        ],
+        [
+          "Bildausschnitt anpassen und üben",
+          "Wechseln Sie zur Vorder- oder Rückkamera, um sich selbst einzufangen. Tippen Sie zum Fokussieren, ziehen Sie den Belichtungsregler neben dem Fokusfeld und ziehen Sie die Finger zusammen, um zu zoomen. Verwenden Sie das Raster, um Ihre Schultern und Haltung auszurichten, und spielen Sie dann die Referenz ab.",
+          "Öffnen Sie das Infofeld des Quellenmenüs und wählen Sie „Kamera“, um Hilfe zu Fokus, Belichtung und Objektivsteuerung zu erhalten."
+        ]
+      ],
+      "more": [
+        "Stellen Sie den Kamerawinkel ein, bevor Sie die Bewegung beurteilen",
+        "Versuchen Sie, die Personen in jedem Fenster auf eine ähnliche Größe zu bringen, damit Perspektivwechsel leichter zu erkennen sind."
+      ],
+      "tips": [
+        [
+          "Verwenden Sie eine Live-Ansicht",
+          "Für eine Referenzaufnahme plus ein Live-Fenster ist nur eine Kamera erforderlich. Tippen oder wischen Sie die verfügbaren Objektivvergrößerungen oder zoomen Sie kontinuierlich."
+        ],
+        [
+          "Fügen Sie eine weitere Live-Ansicht hinzu",
+          "Jedes gleichzeitige Kamerafenster erfordert ein anderes physisches Objektiv. Das Gerät bestimmt die unterstützten Kombinationen und Grenzwerte. Besetzte oder inkompatible Objektive sind nicht verfügbar."
+        ],
+        [
+          "Studieren Sie eine einzelne Körperposition",
+          "Halten Sie die Referenz an einer wichtigen Position an und passen Sie Ihre Haltung in der Live-Ansicht an. Für die Bild-für-Bild-Ausrichtung zweier Aufnahmen verwenden Sie zwei Aufnahmen in synchronisierter Wiedergabe."
+        ]
+      ],
+      "faq": [
+        [
+          "Was ist, wenn kein Livebild vorhanden ist?",
+          "Überprüfen Sie in den Systemeinstellungen die Kameraberechtigung für Split Screen Player. Beginnen Sie mit einem einzelnen Kamerafenster, um zu prüfen, ob ein Objektiv verfügbar ist, und öffnen Sie dann Ihre Referenz im anderen Fenster."
+        ],
+        [
+          "Warum sind keine Kameras mehr verfügbar?",
+          "Das Gerät unterstützt möglicherweise keine gleichzeitige Kamera oder hat sein Hardware-Limit erreicht. Schließen Sie zusätzliche Kamera-Videofenster und behalten Sie eine Live-Ansicht neben der Aufnahme bei."
+        ],
+        [
+          "Kann ich das Kamerafenster zurückspulen?",
+          "Eine Live-Kamera hat keine suchbare Zeitleiste. Verwenden Sie aufgezeichnete Takes für ein früheres Bild, eine Überprüfung aus mehreren Blickwinkeln oder „Bewegungsvergleich“."
+        ]
+      ],
+      "closing": [
+        "Beginnen Sie mit einer ruhigen Pose",
+        "Halten Sie die Referenz an und passen Sie den Bildausschnitt und die Haltung in Ihrer Live-Ansicht an, bevor Sie die Bewegung abspielen."
+      ]
+    },
+    "picture-in-picture-iphone-ipad": {
+      "title": "Ein Video auf dem iPhone oder iPad mit Bild-in-Bild weiter ansehen",
+      "keywords": [
+        "Bild-in-Bild",
+        "PiP",
+        "Automatischer Start"
+      ],
+      "summary": "Lassen Sie ein Video beim Wechsel zur Notizen-App weiterlaufen. Wählen Sie selbst ein Fenster oder lassen Sie die App automatisch entscheiden.",
+      "answer": "Aktivieren Sie in den „Videoeinstellungen“ die Option „Bild-in-Bild-Taste anzeigen“. Tippen Sie dann auf das PiP-Symbol im gewünschten Video. Beim automatischen Start erscheint nur das erste laufende, kompatible Video in der Reihenfolge des Layouts im kleinen Fenster.",
+      "note": "Sie benötigen ein physisches Gerät, das Bild-in-Bild System unterstützt. Die Demo zeigt die Einstellungen. Der letzte Screenshot verwendet zwei angehaltene Videos, um die Layoutreihenfolge zu veranschaulichen.",
+      "demoLabel": "Einrichtung ansehen",
+      "demo": "Suchen Sie in Einstellungen nach Bild-in-Bild und suchen Sie die separaten Schalter für die Player-Taste und den automatischen Eintrag.",
+      "steps": [
+        [
+          "Lokale Aufnahme öffnen",
+          "Öffnen Sie ein vollständiges Video aus Dateien oder Fotos in einem Standard-Split-Layout. Überprüfen Sie, ob es mit dem Systemplayer abgespielt wird. Tippen Sie auf die Auslassungspunkte in der unteren Symbolleiste, um Einstellungen zu öffnen. Dort können Sie direkt zu „Videoeinstellungen“ wechseln.",
+          "„Videoeinstellungen“ werden in der Liste angezeigt, mit einer Suchschaltfläche oben rechts."
+        ],
+        [
+          "Beide Optionen finden",
+          "Tippen Sie auf die Lupe und suchen Sie nach Bild-in-Bild. Das erste Ergebnis steuert die Schaltfläche in jedem Video. Der zweite steuert die automatische Aktivierung. Tippen Sie auf ein Ergebnis, um zu dieser Einstellung zu gelangen.",
+          "Die Suche listet die Player-Schaltfläche und den automatischen Eintrag separat auf."
+        ],
+        [
+          "Video selbst auswählen",
+          "Aktivieren Sie „Bild-in-Bild-Taste anzeigen“. Kehren Sie zur geteilten Ansicht zurück, spielen Sie das gewünschte Video ab, tippen Sie auf das Bild und dann auf das PiP Symbol. Wenn das schwebende Fenster erscheint, öffnen Sie Ihre Notizen.",
+          "Der obere Schalter aktiviert die Taste. Lassen Sie den unteren Schalter nur für die manuelle Aktivierung ausgeschaltet."
+        ],
+        [
+          "Automatischen Wechsel in den PiP-Modus testen",
+          "Aktivieren Sie „Bild-in-Bild beim Verlassen der App automatisch starten“. Schließen Sie Einstellungen. Wenn in diesem Layout beide Videos abgespielt werden und ausgewählt werden können, wird das oberste Video im PiP geöffnet. Um stattdessen das untere Video aufzunehmen, pausieren Sie das obere Video und spielen Sie das untere ab, bevor Sie die App wechseln.",
+          "Das Layout verfügt über ein oberes und ein unteres Fenster. Der automatische Eintrag überspringt pausierte Videos."
+        ]
+      ],
+      "more": [
+        "Wechseln Sie zwischen einem kleinen Fenster und einer geteilten Ansicht",
+        "Behalten Sie den Lehrer im Blick, während Sie Notizen schreiben, und kehren Sie dann zum Vergleich zu beiden Aufzeichnungen zurück."
+      ],
+      "tips": [
+        [
+          "Setzen Sie eine Lektion fort",
+          "Fügen Sie kompatible lokale Aufnahmen in die Wiedergabeliste desselben Fensters ein. Der schwebende Spieler kann mit dem nächsten berechtigten Gegenstand fortfahren, wenn der aktuelle endet."
+        ],
+        [
+          "Zurück zur geteilten Ansicht",
+          "Andere Fenster zur Wiedergabe von Videos werden angehalten, wenn PiP gestartet wird. Tippen Sie auf das schwebende Fenster und verwenden Sie die Return-Steuerung, um die App erneut zu öffnen."
+        ]
+      ],
+      "faq": [
+        [
+          "Warum fehlt der Knopf?",
+          "Versuchen Sie es mit einer lokalen Datei, die der Systemplayer unterstützt. Ausgenommen sind Webvideos, Livestreams, Clip-Wiedergabe und Formate, die einen speziellen Decoder benötigen. Das Gerät muss das System PiP unterstützen."
+        ],
+        [
+          "Warum startete PiP nicht, als ich die App wechselte?",
+          "Starten Sie ein kompatibles Video, schließen Sie geöffnete Dialoge und kehren Sie von „Fokuswiedergabe“, „Magazinansicht“ oder dem Overlay-Vergleich zum Standardlayout zurück. Überprüfen Sie auch die automatische PiP in den Geräteeinstellungen."
+        ],
+        [
+          "Kann ich beide Videofenster in das schwebende Fenster einfügen?",
+          "Auf iPhone und iPad zeigt das Systemfenster jeweils ein Video an. Lassen Sie die App in der geteilten Ansicht geöffnet, um beide zu vergleichen."
+        ]
+      ],
+      "closing": [
+        "Machen Sie sich neben einer Unterrichtsstunde Notizen",
+        "Wählen Sie die Lektion zuerst manuell aus, damit Sie überprüfen können, welches Fenster Ihnen in Ihre Notizen folgt."
+      ]
+    },
+    "picture-in-picture-android": {
+      "title": "Ein Video oder die ganze geteilte Ansicht unter Android im Bild-im-Bild-Modus ansehen",
+      "keywords": [
+        "Bild im Bild",
+        "PiP",
+        "Gesamtes Layout"
+      ],
+      "summary": "Die Taste im Video öffnet nur dieses Video im kleinen Fenster. Die untere Symbolleiste übernimmt die gesamte Ansicht. Probieren Sie beides mit zwei Golfschwüngen aus.",
+      "answer": "Erlauben Sie in den Android-Einstellungen „Bild im Bild“ für Split Screen Player. Für ein einzelnes Video tippen Sie auf die PiP-Schaltfläche im Video. Für die gesamte Ansicht lassen Sie im Standardlayout nur Videos und leere Felder stehen und tippen unten in der Symbolleiste auf „Bild im Bild“.",
+      "note": "Erfordert Android 8.0 oder höher, Geräteunterstützung und PiP Berechtigung. Systemeinstellungen und schwebende Fenstersteuerungen variieren je nach Gerät.",
+      "demo": "Zeigen Sie die obere Aufnahme im Bild-in-Bild-Modus auf Android an, kehren Sie zur App zurück und platzieren Sie beide Aufnahmen im selben schwebenden Fenster.",
+      "steps": [
+        [
+          "PiP erlauben und Schaltfläche im Video aktivieren",
+          "Durchsuchen Sie Android-Einstellungen nach Bild im Bild und erlauben Sie Split Screen Player die Verwendung. Tippen Sie in der App auf die unteren Auslassungspunkte, öffnen Sie „Video“ und aktivieren Sie „Bild-im-Bild-Taste anzeigen“.",
+          "Der Schalter ist eingeschaltet und die Steuerungsvorschau oben enthält das PiP Symbol."
+        ],
+        [
+          "Schaltfläche im Video antippen",
+          "Tippen Sie auf das obere Video und suchen Sie in den Steuerelementen oben links nach den überlappenden Rechtecken. Wenn die Steuerelemente eingeklappt sind, erweitern Sie die Werkzeuge oder die schwebende Steuerkarte und wählen Sie „Dieses Video im Bild-im-Bild-Modus abspielen“ aus.",
+          "Das obere Video hat ein PiP Symbol zwischen Drehen und der Flagge."
+        ],
+        [
+          "Einzelnes Video prüfen",
+          "Auf dem Startbildschirm wird nur die ausgewählte Aufnahme angezeigt. Andere Videofenster werden angehalten. Tippen Sie auf das kleine Fenster für die Wiedergabesteuerung und erweitern Sie es, um zur geteilten Ansicht zurückzukehren, bevor Sie die zweite Option ausprobieren.",
+          "Das breite schwebende Fenster zeigt nur den oberen Golfschwung."
+        ],
+        [
+          "PiP für das gesamte Layout zur Symbolleiste hinzufügen",
+          "Wählen Sie in Einstellungen die „Untere Startseiten-Schaltflächen anpassen“ aus. Tippen Sie unter „Nicht hinzugefügt“ auf das Pluszeichen neben Bild im Bild und bestätigen Sie mit dem Häkchen oben rechts. Überspringen Sie dies, wenn es bereits in der Symbolleiste vorhanden ist.",
+          "Das blaue Plus neben Bild im Bild fügt die Layoutsteuerung hinzu."
+        ],
+        [
+          "Untere Schaltfläche in der geteilten Ansicht verwenden",
+          "Öffnen Sie zwei Videos in einem Standardlayout. Leere Videofenster sind in Ordnung. Entfernen Sie alle Webseiten, Bilder oder Dokumente. Stellen Sie das Split-Screen-Layout wieder her, wenn ein Video maximiert ist, und tippen Sie dann in der unteren Symbolleiste auf PiP.",
+          "Die Layout-Schaltfläche befindet sich neben den Auslassungspunkten am unteren Bildschirmrand."
+        ],
+        [
+          "Beide Aufnahmen im kleinen Fenster prüfen",
+          "Das schwebende Fenster behält die gestapelte Anordnung bei. Tippen Sie darauf, um beide Videos gleichzeitig abzuspielen oder anzuhalten. Erweitern Sie es, um das Layout in der App zu ändern.",
+          "Das große schwebende Fenster rechts zeigt beide Aufnahmen gleichzeitig."
+        ]
+      ],
+      "more": [
+        "Bei der automatischen Aktivierung wird das aktuelle Layout verwendet",
+        "Wenn Sie häufig zur Startseite zurückkehren, können Sie es überspringen, jedes Mal auf die Schaltfläche in der Symbolleiste zu tippen."
+      ],
+      "tips": [
+        [
+          "Starten Sie die Wiedergabe, bevor Sie gehen",
+          "Aktivieren Sie in den Videoeinstellungen „Beim Wechsel zum Startbildschirm automatisch Bild im Bild aktivieren“. Spielen Sie mindestens ein Video in einem Standard-Videolayout ab, schließen Sie alle Einstellungen oder Auswahlmöglichkeiten und gehen Sie nach Hause."
+        ],
+        [
+          "Überprüfen Sie die Privatsphäre im Hintergrund",
+          "Die Hintergrund-Sichtschutzabdeckung hat Vorrang und verhindert den automatischen Zutritt. Verwenden Sie die manuelle PiP-Steuerung, wenn Sie das Video sichtbar halten möchten."
+        ]
+      ],
+      "faq": [
+        [
+          "Warum ist nur ein Video sichtbar?",
+          "Überprüfen Sie, auf welche Schaltfläche Sie getippt haben. Um das gesamte Layout beizubehalten, stellen Sie ein beliebiges maximiertes Fenster wieder her und verwenden Sie PiP in der unteren Symbolleiste."
+        ],
+        [
+          "Was passiert, wenn sich in der Aufteilung eine Webseite befindet?",
+          "Verwenden Sie die PiP Schaltfläche eines einzelnen Videos. PiP im gesamten Layout benötigt ein Standardlayout, das nur Videos und leere Videofenster enthält. Verlassen Sie zunächst den Videofluss- oder Vergleichsmodus."
+        ],
+        [
+          "Was passiert, wenn keine der beiden Tasten funktioniert?",
+          "Überprüfen Sie, ob das Gerät PiP unterstützt und ob Android dies für diese App zulässt. Der In-App-Schalter steuert nur die Sichtbarkeit der Schaltflächen. Die Berechtigung ist eine separate Systemeinstellung."
+        ]
+      ],
+      "closing": [
+        "Probieren Sie beide Tasten desselben Paares aus",
+        "Floaten Sie zuerst ein Video. Kehren Sie zur geteilten Ansicht zurück und verwenden Sie die untere Schaltfläche, um zu sehen, welches Fenster zu Ihrer Aufgabe passt."
+      ]
+    }
+  },
+  "additions": {
+    "export-split-screen-video": {
+      "searchTerms": "Fotos als Video Fotoraster Diashow exportieren Bilder pro Seite Diashow starten Split-Screen-Video exportieren",
+      "sections": [
+        [
+          "Erstellen Sie ein Video aus einem Foto oder einem Raster",
+          "Öffnen Sie ein Foto in einem Fenster, um ein statisches Referenzbild zu erhalten. Um mehrere Fotos gleichzeitig anzuzeigen, wählen Sie unter „Bilder pro Seite“ ein Raster aus. Halten Sie auf der gewünschten Seite an, öffnen Sie „Split-Screen-Video exportieren“ und überprüfen Sie die Leinwandvorschau und die Dauer."
+        ],
+        [
+          "Halten Sie beim Export eine Diashow in Bewegung",
+          "Legen Sie die Reihenfolge und Anzeigedauer Ihrer Fotos fest und starten Sie die Diashow. Öffnen Sie den Export, während er ausgeführt wird. Sehen Sie sich mindestens eine Fotoänderung in der Vorschau an. Lokale Videos können gleichzeitig in anderen Videofenstern abgespielt werden.",
+          "independent-photo-slideshows-iphone-ipad"
+        ]
+      ]
+    },
+    "independent-photo-slideshows-iphone-ipad": {
+      "searchTerms": "Fotos als Video Fotoraster Diashow exportieren Bilder pro Seite Diashow starten Split-Screen-Video exportieren",
+      "sections": [
+        [
+          "Halten Sie eine Seite ruhig",
+          "Platzieren Sie links ein Referenzfoto oder pausieren Sie ein Raster auf der gewünschten Seite. Öffnen Sie rechts eine Gruppe und wählen Sie „Diashow starten“ aus. Überprüfen Sie den Rahmen und warten Sie auf die erste Änderung rechts."
+        ],
+        [
+          "Speichern Sie die Diashow als Video",
+          "Öffnen Sie „Split-Screen-Video exportieren“ in Einstellungen. Stellen Sie eine Dauer ein, die lang genug ist, um einen Fotowechsel einzuschließen, sehen Sie sich das Ergebnis in der Vorschau an und speichern Sie es. Setzen Sie ein Lesezeichen für den Arbeitsbereich, um die Bearbeitung später fortzusetzen. Geben Sie die exportierte Datei frei, um die fertige Sequenz anzuzeigen.",
+          "export-split-screen-video"
+        ]
+      ]
+    },
+    "switch-multiple-video-playlists-iphone-ipad": {
+      "searchTerms": "Schnellauswahl verschieben kopieren Autoplay zufälliger Start Ausrichtung Zeitgesteuerter Videowechsel Videos nach Ausrichtung zuordnen Passend abspielen Videos an einer zufälligen Stelle starten Kopieren… Verschieben…",
+      "heading": [
+        "Organisieren Sie einen Stapel und automatisieren Sie die Wiedergabe",
+        "Wechseln Sie nach Betrachtungszeit oder lassen Sie Videos im Quer- und Hochformat in separaten Gruppen rotieren."
+      ],
+      "demo": {
+        "file": "playlist-select",
+        "label": "Schnellauswahl ansehen",
+        "description": "Schieben Sie die Kontrollkästchenspalte nach unten, halten Sie ein Kontrollkästchen gedrückt, während Sie durch eine lange Liste scrollen, und fahren Sie mit der Auswahl fort."
+      },
+      "sections": [
+        [
+          "Wählen Sie mehrere Videos mit einem Wisch aus",
+          "Öffnen Sie die Wiedergabeliste eines Fensters und wechseln Sie in den Auswahlmodus. Schieben Sie die Kontrollkästchen links nach oben oder unten. Halten Sie für eine lange Liste ein Kontrollkästchen gedrückt, scrollen Sie mit einem anderen Finger und streichen Sie mit dem ersten Finger weiter über die Kontrollkästchen."
+        ],
+        [
+          "Verschieben oder kopieren Sie die Auswahl",
+          "Tippen Sie auf „Verschieben…“ oder „Kopieren…“ und wählen Sie das Zielfenster aus. Beim Kopieren bleiben die Elemente in der Originalliste erhalten. „Anhängen“ fügt sie am Ende hinzu. Wenn eine Aufforderung zum Ersetzen angezeigt wird, prüfen Sie, ob Sie den aktuellen Inhalt des Ziels schließen können. „Original“ bleiben in Fotos oder Dateien."
+        ],
+        [
+          "Wechseln Sie nach einer festgelegten Betrachtungszeit",
+          "Aktivieren Sie „Zeitgesteuerter Videowechsel“ in „Videoeinstellungen“. Stellen Sie „Wiedergabezeit pro Video“ ein und wählen Sie „An letzter Stelle fortsetzen“ oder „Von Anfang an abspielen“. Jedes Fenster zählt die Betrachtungszeit unabhängig, ohne Pausen, Pufferung und Hintergrundzeit. Die letzten Positionen für die aktuelle Playlist oder den gemeinsamen Pool."
+        ],
+        [
+          "Überprüfen Sie, was den Timer anhält",
+          "Durch Einzelvideo-Looping, Clip-Wiedergabe und synchronisierten Vergleich wird der Timer angehalten. Wählen Sie entweder zeitgesteuertes Umschalten oder Multisegment-Sampling. Da kein anderes Video verfügbar ist, wird das aktuelle weiter abgespielt.",
+          "loop-video-clips-iphone-ipad"
+        ],
+        [
+          "Gruppenaufnahmen im Quer- und Hochformat",
+          "Verwenden Sie ein Layout mit breiten und hohen Videofenstern. Tippen Sie auf das untere Pluszeichen, wählen Sie Videos aus und wählen Sie „Passend abspielen“ aus. Videofenster mit derselben Ausrichtung teilen sich eine Wiedergabeliste. Die Gruppen durchlaufen unabhängig voneinander eine Schleife. Wählen Sie „Normal abspielen“, um quadratische Videos oder unbekannte Abmessungen einzuschließen. Wenn die Option fehlt, stellen Sie „Videos nach Ausrichtung zuordnen“ auf „Optionen immer anzeigen“ ein."
+        ],
+        [
+          "Beginnen Sie an einem zufälligen Punkt",
+          "Aktivieren Sie „Videos an einer zufälligen Stelle starten“ in „Videoeinstellungen“, um die Startzeit beim Öffnen oder Wechseln von Videos zu variieren. Ein expliziter Zeit- oder automatischer Checkpoint-Sprung hat Vorrang."
+        ]
+      ]
+    },
+    "save-restore-video-workspace-iphone-ipad": {
+      "searchTerms": "Lesezeichen suchen filtern angeheftet mehrere verwalten Gruppentyp Nur angeheftete Dieses Lesezeichen aktualisieren",
+      "sections": [
+        [
+          "Finden Sie ein Setup nach Inhalt",
+          "„Benennen“ ein Lesezeichen mit einem bestimmten Namen, beispielsweise „Golfschwung am Mittwoch, Seitenansicht“. Suchen Sie nach dem Lesezeichen oder einem Mediendateinamen und filtern Sie dann nach „Gruppentyp“ und „Enthaltene Medien“. Sortieren Sie nach „Zuletzt angesehen“, um eine aktuelle Sitzung zu finden. Löschen Sie die Filter, wenn die Liste leer ist."
+        ],
+        [
+          "Anheften, Aktualisieren und Organisieren in Stapeln",
+          "Wählen Sie Ihre regulären Setups aus, heften Sie sie zusammen und verwenden Sie „Nur angeheftete“. „Dieses Lesezeichen aktualisieren“ behält den Namen und die PIN bei. Duplizieren Sie es oder speichern Sie ein neues Lesezeichen, um beide Layouts beizubehalten. Überprüfen Sie die Auswahlanzahl, bevor Sie einen Stapel löschen. Das „Original“ bleibt an Ort und Stelle. Speichern und Organisieren sind kostenlos. Für die Wiederherstellung ist VIP erforderlich."
+        ]
+      ]
+    },
+    "resize-rearrange-split-screen-videos-iphone-ipad": {
+      "searchTerms": "mit einem Finger ziehen zwei Finger umordnen Mit zwei Fingern umordnen Video-Ziehmodus Ziehen Sie Videos, um sie neu anzuordnen",
+      "sections": [
+        [
+          "Bewegen Sie sich mit zwei Fingern und behalten Sie die Wiedergabegesten bei",
+          "Stellen Sie in „Videoeinstellungen“ „Video-Ziehmodus“ auf „Mit zwei Fingern umordnen“ ein. Beginnen Sie mit beiden Fingern in einem freien Bereich desselben Videos. Halten Sie den gleichen Abstand voneinander und schieben Sie sie zum Zielfenster. Durch Drücken wird immer noch gezoomt, und ein Finger schwenkt ein gezoomtes Bild."
+        ],
+        [
+          "Mit einem Finger tauschen",
+          "Wählen Sie „Ziehen Sie Videos, um sie neu anzuordnen“ und ziehen Sie sie von einem Video in ein anderes Fenster. Dadurch werden die Wischsuche, die vertikale Helligkeits- oder Lautstärkeregelung und Geschwindigkeitsänderungen durch langes Drücken deaktiviert. Stellen Sie sie mit „Wiedergabesteuerung“ oder der Neuanordnung mit zwei Fingern wieder her. Um einen Austausch von einer Webseite oder PDF aus zu starten, verwenden Sie „Inhalte neu anordnen“ in der Symbolleiste."
+        ]
+      ]
+    },
+    "maximize-one-video-and-return-iphone-ipad": {
+      "searchTerms": "Ton des Hauptvideos Fokuswiedergabe Ton folgt dem Hauptvideo",
+      "sections": [
+        [
+          "Wechseln Sie den Hauptwinkel, während die anderen sichtbar bleiben",
+          "Öffnen Sie „Fokuswiedergabe“ in der Symbolleiste. Scrollen Sie durch den Streifen und tippen Sie auf ein kleineres Video, um es zur Hauptansicht zu machen. Tippen Sie erneut auf „Fokuswiedergabe“ und aktivieren Sie „Ton folgt dem Hauptvideo“, um den Ton mit dem Bild zu vertauschen. Probieren Sie zwei Videos kostenlos aus. Für mehr als zwei Personen ist VIP erforderlich."
+        ]
+      ],
+      "demo": {
+        "file": "focus-playback",
+        "label": "Fokuswiedergabe ansehen",
+        "description": "Wechseln Sie die Hauptansicht, während die anderen Videos sichtbar bleiben, und öffnen Sie dann „Fokuswiedergabe-Einstellungen“ um die Audiooption zu finden."
+      }
+    },
+    "multi-camera-review-ipad": {
+      "searchTerms": "Ton des Hauptvideos Livekamera Clip-Warteschlange Fokuswiedergabe Ton folgt dem Hauptvideo Kamera Clip-Schleife & Warteschlange",
+      "sections": [
+        [
+          "Wechseln Sie den Hauptwinkel, während die anderen sichtbar bleiben",
+          "Öffnen Sie „Fokuswiedergabe“ in der Symbolleiste. Scrollen Sie durch den Streifen und tippen Sie auf ein kleineres Video, um es zur Hauptansicht zu machen. Tippen Sie erneut auf „Fokuswiedergabe“ und aktivieren Sie „Ton folgt dem Hauptvideo“, um den Ton mit dem Bild zu vertauschen. Probieren Sie zwei Videos kostenlos aus. Für mehr als zwei Personen ist VIP erforderlich."
+        ],
+        [
+          "Stellen Sie dieselbe Aktion aus verschiedenen Blickwinkeln in die Warteschlange",
+          "Verlassen Sie den Synchronisierungsmodus, nachdem Sie die Synchronisierung überprüft haben. Öffnen Sie die Winkel nacheinander in einem Fenster und fügen Sie jeden Bereich zur Clip-Warteschlange hinzu. Geben Sie dem schwierigen Teil eine höhere Anzahl an Spielen."
+        ],
+        [
+          "Vergleichen Sie einen Live-Winkel mit einer Aufnahme",
+          "Öffnen Sie eine Referenz in einem von zwei Videofenstern. Benutzen Sie das Pluszeichen im anderen Fenster und wählen Sie „Kamera“. Eine Live-Ansicht reicht aus, um den heutigen Bildausschnitt einer früheren Aufnahme zuzuordnen."
+        ]
+      ]
+    },
+    "filter-album-videos-iphone-ipad": {
+      "searchTerms": "Original bearbeitete Fassung Original Bearbeitet Videoversion aus „Fotos“",
+      "sections": [
+        [
+          "Wählen Sie das Original oder die bearbeitete Version",
+          "Wählen Sie für ein in Fotos bearbeitetes Video „Original“, um das unbeschnittene Filmmaterial anzuzeigen, oder „Bearbeitet“, um die Änderungen anzuzeigen. Es sind nur bearbeitete Videos betroffen. Wenn Sie „Auswahl merken“ verwendet haben, setzen Sie „Videoversion aus „Fotos““ unter „Videoeinstellungen“ auf „Jedes Mal fragen“ zurück. Vorhandene Lesezeichen behalten beim Speichern die ausgewählte Version bei."
+        ]
+      ]
+    },
+    "customize-bottom-toolbar-iphone-ipad": {
+      "searchTerms": "Einstellungen durchsuchen Schaltflächen finden Einstellungen",
+      "sections": [
+        [
+          "Suchen Sie mit Einstellungen nach einem Steuerelement",
+          "Tippen Sie auf die unteren Auslassungspunkte und die Lupe oben rechts in Einstellungen. Suchen Sie nach einem Tool wie „Fokuswiedergabe“. Tippen Sie auf ein Ergebnis, um zur hervorgehobenen Einstellung zu springen. Fügen Sie Symbolleistenaktionen zur ausgewählten Liste hinzu. Aktivieren Sie für Steuerelemente innerhalb eines Videos den entsprechenden Schalter.",
+          "maximize-one-video-and-return-iphone-ipad"
+        ]
+      ]
+    }
+  },
+  "updates": {
+    "pricingQuestion": "Ist die App kostenlos?",
+    "basic": "Die grundlegende Wiedergabe und einige Layouts sind kostenlos. Für eigene Layouts und Layouts mit VIP-Kennzeichnung benötigen Sie eine Mitgliedschaft.",
+    "layout": "Verschieben Sie Videos ohne Raster",
+    "layoutText": "Um ein Video an einer beliebigen Stelle zu platzieren, öffnen Sie „Freie Aufteilung“ in der Layoutauswahl. Ändern Sie die Größe mit dem Eckgriff oder verwenden Sie „Auto-Layout“. Für einen kontinuierlichen Stream von Clips wählen Sie „Magazinansicht“ aus. Für beide Modi ist VIP erforderlich.",
+    "export": "Exportieren Sie jedes Element in einer Wiedergabeliste",
+    "exportText": "Wählen Sie bei mehreren lokalen Clips in einem Fenster die „Ganze Playlist“ unter „Bereich exportieren“ aus. Jedes Fenster spielt seine Elemente der Reihe nach ab. Um nur den Ton zu speichern, öffnen Sie das Menü oben rechts und wählen Sie „Audiomix“ aus.",
+    "replay": "Gelenkwinkel vergleichen",
+    "replayText": "Richten Sie in „Bewegungsvergleich“ zwei lokale Videos aus und verfolgen Sie jede Verbindung im Diagramm. Das einfache Zeichnen ist kostenlos. Für das Messen von Winkeln und das Exportieren von Anmerkungen ist VIP erforderlich.",
+    "link": "Zur Anleitung"
+  },
+  "edition": {
+    "demos": {
+      "multi-video-player": {
+        "summary": "Spielen Sie bis zu 36 Videos gleichzeitig ab. Ordnen Sie Clips auf iPhone und iPad mit „Freie Aufteilung“ manuell an oder lassen Sie „Magazinansicht“ jeden Platz automatisch füllen.",
+        "detailTitle": "Videos von Hand anordnen oder automatisch wechseln lassen",
+        "detailIntro": "Öffnen Sie die Layoutauswahl und wählen Sie aus, wie Sie die Inhalte ansehen möchten. Behalten Sie einen Referenzclip an einer Stelle oder lassen Sie eine ganze Sammlung abspielen, ohne die anderen Videos zu unterbrechen.",
+        "bullets": [
+          [
+            "Freie Aufteilung",
+            "Ziehen Sie die einzelnen Videos und ändern Sie ihre Größe oder tippen Sie auf „Auto-Layout“. Speichern Sie das Ergebnis als Lesezeichen."
+          ],
+          [
+            "Magazinansicht",
+            "Wenn ein Clip endet, tritt der nächste an seine Stelle. Ändern Sie das Layout oder fixieren Sie es."
+          ]
+        ],
+        "clips": [
+          {
+            "file": "free-split",
+            "label": "Freie Aufteilung",
+            "description": "Ziehen Sie Videos auf dieselbe Leinwand und ändern Sie ihre Größe."
+          },
+          {
+            "file": "magazine-split",
+            "label": "Magazinansicht",
+            "description": "Sehen Sie, wie neue Clips die Lücken füllen, wenn die Videos fertig sind."
+          }
+        ],
+        "note": "„Freie Aufteilung“ und „Magazinansicht“ erfordern VIP auf iPhone und iPad.",
+        "features": [
+          "Freie Aufteilung",
+          "Magazinansicht"
+        ]
+      },
+      "video-sync-comparison": {
+        "summary": "Synchronisieren Sie Aufnahmen Bild für Bild. Verwenden Sie „Bewegungsvergleich“ auf iPhone und iPad, um Gelenkwinkel zu verfolgen und mit „Videoanmerkungen“ auf der Wiedergabe zu zeichnen.",
+        "detailTitle": "Unterschiede zwischen zwei Golfschwüngen erkennen",
+        "detailIntro": "Wählen Sie zwei lokale Videos aus und ordnen Sie sie per Bewegung oder per Hand aneinander. Folgen Sie einem Gelenk durch den Schwung und exportieren Sie ein Überprüfungsvideo oder die Gelenkdaten.",
+        "bullets": [
+          [
+            "Bewegungsvergleich",
+            "Überlagern Sie jede Aufnahme mit einem Skelett und vergleichen Sie die Gelenkwinkel während des Spielens in einem Diagramm."
+          ],
+          [
+            "Videoanmerkungen",
+            "Zeichnen Sie Pfeile und Linien, messen Sie Winkel oder Abstände und fügen Sie Anmerkungen in das exportierte Video ein."
+          ]
+        ],
+        "clips": [
+          {
+            "file": "pose-compare",
+            "label": "Bewegungsvergleich",
+            "description": "Zwei Golfer bewegen sich neben Live-Gelenkwinkeldiagrammen."
+          },
+          {
+            "file": "annotations",
+            "label": "Anmerkungen",
+            "description": "Markieren Sie zwei Winkel bei einem Basketballwurf."
+          }
+        ],
+        "note": "Testen Sie „Bewegungsvergleich“ kostenlos mit drei verschiedenen Videopaaren. Die Wiederverwendung eines Paares kostet kein zusätzliches Guthaben. Das einfache Zeichnen ist kostenlos. Für das Messen und Exportieren von Anmerkungen ist VIP erforderlich.",
+        "features": [
+          "Verfolgung der Körperhaltung",
+          "Vergleich der Gelenkwinkel",
+          "Videoanmerkungen"
+        ]
+      },
+      "split-screen-export": {
+        "summary": "Exportieren Sie ein Splitscreen-Video auf iPhone, iPad oder Android. Auf iPhone und iPad können Sie außerdem ganze Playlists exportieren, Audio abmischen oder Fotos in Videos umwandeln.",
+        "detailTitle": "Eine Playlist pro Fenster",
+        "detailIntro": "Öffnen Sie zwei oder mehr lokale Clips als Playlist in einem Fenster. Wählen Sie unter „Bereich exportieren“ die „Ganze Playlist“ aus. Verwenden Sie das Menü oben rechts, um zwischen „Splitscreen-Video“ und „Audiomix“ zu wechseln.",
+        "bullets": [
+          [
+            "Ganze Playlist",
+            "Alle Fenster starten gleichzeitig. In jedem Fenster werden die Clips vom ersten Eintrag an der Reihe nach abgespielt."
+          ],
+          [
+            "Audiomix",
+            "Sehen Sie sich Musik- und Video-Soundtracks gleichzeitig in der Vorschau an, gleichen Sie die Pegel aus und speichern Sie eine einzelne Audiodatei."
+          ],
+          [
+            "Fotos zum Video",
+            "Verwandeln Sie ein einzelnes Foto, ein Fotoraster oder eine Diashow in ein Video."
+          ]
+        ],
+        "clips": [
+          {
+            "file": "export-en",
+            "label": "Video und Audio",
+            "description": "Wählen Sie „Ganze Playlist“ und wechseln Sie dann zum Export des Audiomixes."
+          }
+        ],
+        "note": "Verwenden Sie lokale Medien, die den Export unterstützen. Der Split-Screen-Export ist auf dem Mac nicht verfügbar.",
+        "features": [
+          "Export ganzer Playlists",
+          "Audio-Mix-Export",
+          "Fotoraster und Diashows als Video exportieren"
+        ]
+      }
+    },
+    "sports": "Synchronisieren Sie zwei Golfschwünge. Auf iPhone und iPad können Sie Gelenkwinkel vergleichen und beim Abspielen Markierungen einzeichnen.",
+    "bookmarks": {
+      "ios": "Auf iPhone und iPad können Sie Lesezeichen kostenlos speichern und verwalten. Zum Wiederherstellen eines Arbeitsbereichs benötigen Sie VIP.",
+      "android": "Unter Android benötigen Sie zum Speichern und Wiederherstellen von Lesezeichen Premium."
+    },
+    "pip": {
+      "question": "Kann ich ein Video im Bild-in-Bild-Modus weiter ansehen?",
+      "answer": "Auf iPhone und iPad können Sie ein unterstütztes Video aus „Fotos“ oder „Dateien“ im kleinen Fenster ansehen und die Wiedergabe der Playlist fortsetzen. Webvideos, Livestreams und die Clipwiedergabe sind ausgeschlossen. Auf kompatiblen Geräten ab Android 8.0 können Sie „Bild im Bild“ erlauben und ein einzelnes Video oder das gesamte Standardlayout einblenden, sofern es nur Videos und leere Felder enthält."
+    },
+    "exportAnswer": "Auf iPhone, iPad und Android können Sie ein Video mit geteiltem Bildschirm exportieren. Auf iPhone und iPad können Sie außerdem ganze Playlists exportieren, Tonspuren in einer Audiodatei zusammenführen oder ein Fotoraster oder eine Diashow als Video speichern. Auf dem Mac ist der Export mit geteiltem Bildschirm nicht verfügbar.",
+    "pipColumn": "Nur System-PiP",
+    "pipCapacity": "Je nach App",
+    "controls": {
+      "title": "Gemeinsame Schaltflächen in der unteren Symbolleiste",
+      "note": "Die Zugriffsspalte beschreibt iPhone und iPad Steuerelemente. Verfügbare Schaltflächen und Mitgliedschaftsanforderungen variieren je nach Plattform.",
+      "save": "Speichern Sie das aktuelle Layout, die Medien und die Wiedergabepositionen.",
+      "bookmark": "Durchsuchen und organisieren Sie gespeicherte Layouts. Für die Wiederherstellung ist VIP erforderlich.",
+      "export": "Öffnen Sie die Exporteinstellungen für Splitscreen-Video oder einen Audiomix. Für einige Optionen ist VIP erforderlich."
+    }
+  }
+}

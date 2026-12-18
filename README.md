@@ -7,13 +7,37 @@ The site is built with Astro, React, TypeScript, and Tailwind CSS, then deployed
 ## Current App Store Baseline
 
 - App: Split Screen Player: 36 Videos
-- Version: 1.0.20
-- Updated: August 3, 2026
-- Rating copy: 4.9 / 166 ratings
-- Google Play rating: 4.5 / 23 reviews (displayed separately from App Store ratings)
+- iPhone and iPad version: 1.0.36
+- Updated: December 15, 2026
+- US App Store, December 15, 2026 — 4.7 / 62 ratings
+- US Google Play, December 15, 2026 — 4.6 / 55 reviews
 - Mobile editions: play, compare, sync, and export up to 36 videos with 144 layouts
 - Mac edition: macOS 12 or later, 67 preset layouts, up to 36 videos, keyboard controls, sync and frame comparison. The Mac App Store link uses `?platform=mac`. Split-screen video export is available on mobile.
-- New release highlight: IPTV / Xtream Codes live channel support
+- iPhone and iPad highlights include Free Split and Magazine Split (VIP), pose comparison, annotations, full playlist export, audio mix export, and photo/slideshow video export.
+
+### Advanced walkthroughs
+
+The twelve walkthroughs for iPhone, iPad and Android share the steps, screenshots and demo references defined in `src/i18n/advanced/`. English and Simplified Chinese copy lives alongside those definitions. The other seven complete editions keep their translated walkthroughs, additions to existing guides, and related homepage and feature copy in `src/i18n/guideReleases/{locale}.json`. The catalog puts them after the four introductory guides so the home page keeps its existing cards.
+
+All 39 editions include the homepage platform comparisons and FAQ, toolbar access details, and the demos for playback, comparison, sports and export. The 30 editions with partial guide catalogs translate `src/i18n/featureDemos.ts` through their core dictionaries. Links to tutorials appear only when the current language has the corresponding guide.
+
+Silent H.264 clips and JPEG posters in `public/demos/`
+ship with the static site. They require no separate CDN upload. The layout and
+motion clips are web encodes of NVideo’s FreeSplitGuide, MagazineSplitGuide,
+PoseCompareGuide and VideoAnnotationGuide. The export demos use English and
+Simplified Chinese recordings of the 1.0.36 iPhone simulator with two local
+playlists. Editions other than Simplified Chinese use the English recordings. The subtitle, clip queue and quick selection clips use NVideo’s
+VideoSubtitlesGuide, VideoClipsGuide and PlaylistQuickSelectionGuide.
+The Focus Playback demo uses two local recordings. Android PiP shows both
+single-pane and full-layout playback on an API 35 emulator. The iOS PiP,
+camera and Smart Segments demos cover setup. The export screenshots use
+three preset time ranges to illustrate the batch export UI independently
+of detection. English screenshots live under `public/images/guides/advanced/`
+in separate iOS and Android directories. Only iOS uses the iPhone frame.
+The additions to existing guides are in `src/i18n/guideAdditions.ts` and
+`src/i18n/guideEditions.ts`.
+Update the US snapshots in `src/config/appFacts.ts` and this file
+together. Rating labels use placeholders independently of core translations.
 
 ## Languages
 
@@ -21,7 +45,7 @@ Core pages cover all 39 language editions supported by NVideo. English remains a
 
 The single locale registry is `src/i18n/localeRegistry.json`. It includes native labels, browser-language matching, HTML/SEO language codes and reading direction. `en-US` uses generic English `hreflang="en"`; the Filipino route stays `/fil/` and uses the supported Google language annotation `tl`. Arabic, Persian, Hebrew and Urdu use RTL layouts.
 
-Every edition includes 13 core pages, including its own Mac overview. All 39 overviews link to local editions of both illustrated Mac tutorials. The original nine catalogs contain 65 guides each. The other 30 contain the two Mac tutorials and three mobile tutorials listed below. The site contains 735 guide pages and 1,242 content URLs in the sitemap. The Android redirect and 404 are separate utility pages.
+Every edition includes 13 core pages, including its own Mac overview. All 39 overviews link to local editions of both illustrated Mac tutorials. English, Simplified Chinese, Traditional Chinese, Japanese, Korean, French, German, Spanish and Brazilian Portuguese have 77 guides each. The remaining 30 contain the two Mac tutorials and three mobile tutorials listed below. The site contains 843 guide pages and 1,350 content URLs in the sitemap. The Android redirect and 404 are separate utility pages.
 
 - Playing multiple videos side by side on Mac (`play-multiple-videos-mac`)
 - Synchronizing two videos and comparing frames on Mac (`sync-videos-frame-by-frame-mac`)
@@ -29,7 +53,7 @@ Every edition includes 13 core pages, including its own Mac overview. All 39 ove
 - Playing multiple videos on Android (`play-multiple-videos-android`)
 - Watching two YouTube videos on iPhone / iPad (`watch-two-youtube-videos-iphone-ipad`)
 
-The three mobile tutorials were selected from Search Console on November 5, 2026. Together, these topics contributed 648 of 806 guide-section clicks in the available 28-day report (October 6–November 2), aggregated across language URLs. The remaining 60 tutorial topics retain their existing nine languages.
+The three mobile tutorials were selected from Search Console on November 5, 2026. Together, these topics contributed 648 of 806 guide-section clicks in the available 28-day report (October 6–November 2), aggregated across language URLs. The other 72 tutorial topics are available in the nine complete editions.
 
 Language selection uses crawlable links and an optional suggestion; visiting a URL never automatically redirects to another language. Each translated page has its own canonical URL and reciprocal alternates only for published equivalents.
 
@@ -56,7 +80,7 @@ Omit the language arguments to generate all additional core editions. Existing e
 
 ### Publishing individual guides
 
-`src/i18n/guideAvailability.json` controls publication independently of core language support. `"all"` retains the complete legacy guide catalog; an explicit slug array publishes only those guides. An absent locale publishes no guide detail URLs.
+`src/i18n/guideAvailability.json` controls publication independently of core language support. `"all"` retains the complete legacy guide catalog. An explicit slug array publishes only those guides. An absent locale publishes no guide detail URLs. For the advanced walkthroughs, `src/i18n/guideRollout.json` lists the published languages for each article and takes precedence over `"all"`.
 
 For a new language, add a complete `CatalogGuide` JSON document (including translated `keywords`) at `src/i18n/guideTranslations/{locale}/{slug}.json`, then add its slug to that locale's availability array. Keep the same slug as its English counterpart. Missing files fail the build. Related links must point to published pages; build checks validate them. New core-only editions offer a localized feature overview and an explicitly labeled link to the English guide library.
 

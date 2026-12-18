@@ -91,3 +91,61 @@ html:has(.article-guide-lightbox[open]) { overflow: hidden; }
 .article-platform-links { display: flex; flex-wrap: wrap; gap: 18px 28px; align-items: baseline; }
 .article-illustration-note { color: var(--ink-soft); font-size: .85rem; line-height: 1.7; margin: 22px 0 0; }
 .ssp-guide-article :is(h1, h2, h3) { overflow-wrap: anywhere; }
+
+.article-guide-demo {
+  display: inline-flex;
+  align-items: center;
+  gap: .7rem;
+  padding: .85rem 1.15rem;
+  background: var(--ink);
+  color: var(--paper-strong);
+  border: 1.5px solid var(--ink);
+  border-radius: 100px;
+  font-size: .95rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+.article-guide-demo svg { color: var(--lime); }
+.article-guide-demo:hover { background: var(--lime); color: var(--ink); }
+.article-guide-demo:hover svg { color: currentColor; }
+.article-guide-lightbox-content video {
+  display: block;
+  width: min(100vw - 40px, (100dvh - 100px) * 590 / 1280, 590px);
+  aspect-ratio: 590 / 1280;
+  border-radius: 14px;
+  background: black;
+}
+/* Share the orange device frame across the raw 590 × 1280 screen captures. */
+.article-screenshot-image:has(> img[src^="/images/guides/advanced/ios/"]) {
+  display: block;
+  margin: 5% 4.3%;
+}
+.article-screenshot-image > img[src^="/images/guides/advanced/ios/"] {
+  display: block;
+  border-radius: 14% / 6.45%;
+}
+.article-screenshot-image:has(> img[src^="/images/guides/advanced/ios/"])::after {
+  content: "";
+  position: absolute;
+  inset: -2.4% -4.7%;
+  background: url("/images/guides/advanced/iphone.webp") center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+.article-guide-lightbox-content .article-screenshot-image:has(> img[src^="/images/guides/advanced/"]) {
+  width: fit-content;
+  margin: 1.2rem auto;
+}
+.article-guide-lightbox-content img[src^="/images/guides/advanced/"] {
+  max-width: calc(90vw - 28px);
+  max-height: calc(94dvh - 125px);
+}
+
+.article-screenshot-image > img[src^="/images/guides/advanced/android/"] {
+  display: block;
+  border: 5px solid #1b1b1d;
+  border-radius: 10% / 4.5%;
+}
+.article-guide-lightbox[data-platform="android"] video {
+  aspect-ratio: 540 / 1200;
+  width: min(100vw - 40px, (100dvh - 100px) * 540 / 1200, 540px);
+}

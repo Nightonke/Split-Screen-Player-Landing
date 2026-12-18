@@ -4,7 +4,7 @@
     "description": "ローカルフォルダから複数動画を開き、アクセスを許可し、Split Screen Playerのブックマークで配置を保存します。",
     "summary": "フォルダ内の動画で複数動画のワークスペースを作ります。",
     "answer": "Open Multiple → Filesを開きます。動画を複数選んでOpenを押すか、専用フォルダ内で何も選択せずOpenを押します。例ではゴルフ動画2本を2領域に開きます。",
-    "requirement": "端末上の元ファイルを残してください。ワークスペースのブックマークにはPremiumが必要です。フォルダのアクセス許可と保存は別の操作です。",
+    "requirement": "{bookmarkAccess} 端末に元のファイルを残してください。次回もファイルを開けるよう、フォルダへのアクセスを別途許可します。",
     "steps": [
       {
         "title": "下部ツールバーから開く",
@@ -53,7 +53,7 @@
     "description": "Créez un espace de travail à partir d’un dossier local, autorisez son accès et sauvegardez la disposition avec un signet dans Split Screen Player.",
     "summary": "Ouvrez les clips d’un dossier dans plusieurs zones vidéo.",
     "answer": "Touchez Open Multiple → Files. Sélectionnez plusieurs vidéos puis Open, ou entrez dans un dossier dédié et touchez Open sans sélectionner de fichiers. L’exemple ouvre deux vidéos de golf dans deux zones.",
-    "requirement": "Conservez les fichiers sur l’appareil. Les signets nécessitent Premium ; l’accès au dossier et l’enregistrement du signet sont deux opérations distinctes.",
+    "requirement": "{bookmarkAccess} Gardez les originaux sur l’appareil. Autorisez séparément l’accès au dossier pour que l’app puisse les rouvrir.",
     "steps": [
       {
         "title": "Utiliser Open dans la barre du bas",
@@ -102,7 +102,7 @@
     "description": "Build a split-screen workspace from a local folder, grant access to that folder, and save the arrangement with a bookmark in Split Screen Player.",
     "summary": "Open a folder of local clips as a multi-video workspace.",
     "answer": "Tap Open Multiple → Files. Select individual videos and tap Open, or enter a dedicated video folder and tap Open without selecting files. This example opens two golf clips in two panes.",
-    "requirement": "Keep the source files on the device. Workspace bookmarks require Premium; folder access and bookmarking are separate steps.",
+    "requirement": "{bookmarkAccess} Keep the original files on your device. Grant folder access separately so the app can open them again.",
     "steps": [
       {
         "title": "Use the bottom toolbar's Open",
@@ -151,7 +151,7 @@
     "description": "Crie uma tela dividida a partir de uma pasta local, permita o acesso e salve a disposição com um favorito no Split Screen Player.",
     "summary": "Abra os clipes de uma pasta em várias áreas de vídeo.",
     "answer": "Toque em Open Multiple → Files. Selecione os vídeos e toque em Open, ou entre em uma pasta dedicada e toque em Open sem selecionar arquivos. O exemplo abre dois vídeos de golfe em duas áreas.",
-    "requirement": "Mantenha os arquivos originais no dispositivo. Favoritos do espaço de trabalho requerem Premium; acesso à pasta e salvamento do favorito são etapas distintas.",
+    "requirement": "{bookmarkAccess} Mantenha os originais no dispositivo. Conceda acesso à pasta separadamente para que o app possa abri-los novamente.",
     "steps": [
       {
         "title": "Usar Open na barra inferior",
@@ -200,7 +200,7 @@
     "description": "로컬 폴더에서 여러 영상을 열고 폴더 접근을 허용한 뒤 Split Screen Player 책갈피로 배치를 저장하세요.",
     "summary": "폴더 안의 영상으로 여러 동영상 작업 공간을 만듭니다.",
     "answer": "Open Multiple → Files를 누르세요. 여러 영상을 선택해 Open을 누르거나, 전용 폴더에 들어가 파일을 선택하지 않고 Open을 누릅니다. 예시는 골프 영상 두 개를 두 영역에 엽니다.",
-    "requirement": "기기에 원본 파일을 유지하세요. 작업 공간 책갈피에는 Premium이 필요합니다. 폴더 접근 허용과 책갈피 저장은 별도 과정입니다.",
+    "requirement": "{bookmarkAccess} 기기에 원본 파일을 보관하세요. 앱에서 다시 열 수 있도록 폴더 접근 권한을 별도로 허용하세요.",
     "steps": [
       {
         "title": "하단 도구 모음에서 열기",
@@ -249,7 +249,7 @@
     "description": "Crea un espacio de pantalla dividida desde una carpeta local, permite el acceso y guarda la distribución con un marcador en Split Screen Player.",
     "summary": "Abre los clips de una carpeta en varias zonas de vídeo.",
     "answer": "Toca Open Multiple → Files. Selecciona varios vídeos y pulsa Open, o entra en una carpeta dedicada y pulsa Open sin seleccionar archivos. El ejemplo abre dos vídeos de golf en dos zonas.",
-    "requirement": "Conserva los archivos originales en el dispositivo. Los marcadores requieren Premium; dar acceso a la carpeta y guardar un marcador son pasos distintos.",
+    "requirement": "{bookmarkAccess} Conserva los originales en el dispositivo. Concede acceso a la carpeta por separado para que la app pueda volver a abrirlos.",
     "steps": [
       {
         "title": "Usar Open en la barra inferior",
@@ -298,7 +298,7 @@
     "description": "从本地文件夹导入多个视频，授予目录访问权限，再用分屏播放器书签保存工作区，方便以后重新打开。",
     "summary": "将文件夹中的本地片段打开为多视频工作区。",
     "answer": "点 Open Multiple → Files。可勾选多个视频后点 Open，也可进入专用视频文件夹，不勾选文件直接点 Open。本例把两段高尔夫分别打开到两个区域。",
-    "requirement": "保留手机上的源文件。工作区书签需要 Premium；文件夹访问授权和保存书签是两个不同的步骤。",
+    "requirement": "{bookmarkAccess} 请保留手机上的源文件，并单独授予文件夹访问权限，以便下次打开。",
     "steps": [
       {
         "title": "使用底部工具栏的 Open",
@@ -347,7 +347,7 @@
     "description": "Erstellen Sie aus einem lokalen Ordner einen geteilten Arbeitsbereich, erlauben Sie den Zugriff und speichern Sie die Anordnung als Lesezeichen.",
     "summary": "Öffnen Sie die Clips eines Ordners in mehreren Videobereichen.",
     "answer": "Tippen Sie auf Open Multiple → Files. Wählen Sie Videos und dann Open, oder öffnen Sie einen Videoordner und tippen Sie ohne Dateiauswahl auf Open. Das Beispiel öffnet zwei Golfvideos in zwei Bereichen.",
-    "requirement": "Behalten Sie die Quelldateien auf dem Gerät. Lesezeichen benötigen Premium. Ordnerzugriff und Lesezeichen sind getrennte Schritte.",
+    "requirement": "{bookmarkAccess} Lassen Sie die Originaldateien auf dem Gerät. Erlauben Sie den Ordnerzugriff separat, damit die App die Dateien erneut öffnen kann.",
     "steps": [
       {
         "title": "Open in der unteren Leiste verwenden",
