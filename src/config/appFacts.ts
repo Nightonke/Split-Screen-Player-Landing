@@ -10,16 +10,18 @@ export const appFacts = {
 	googlePlayUrl: "https://play.google.com/store/apps/details?id=com.nightonke.android.splitscreenplayer",
 	maxVideos: 36,
 	layoutCount: 144,
-	// US storefront snapshots (App Store and Google Play).
-	ratingsRegion: "US",
-	ratingsAsOf: "2026-12-15",
+	// App Store Connect (iOS, all territories) and Play Console (default rating).
+	// count includes all ratings. reviewCount counts written reviews only.
+	ratingsAsOf: "2026-12-18",
 	rating: {
-		score: 4.7,
-		count: 62,
+		score: 4.9,
+		count: 215,
+		reviewCount: 115,
 	},
 	googlePlayRating: {
 		score: 4.6,
-		reviewCount: 55,
+		count: 57,
+		reviewCount: 36,
 	},
 	ageRating: "16+",
 	version: "1.0.36",

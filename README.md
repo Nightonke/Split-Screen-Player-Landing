@@ -9,8 +9,8 @@ The site is built with Astro, React, TypeScript, and Tailwind CSS, then deployed
 - App: Split Screen Player: 36 Videos
 - iPhone and iPad version: 1.0.36
 - Updated: December 15, 2026
-- US App Store, December 15, 2026 — 4.7 / 62 ratings
-- US Google Play, December 15, 2026 — 4.6 / 55 reviews
+- App Store Connect (iOS, worldwide), December 18, 2026 — 4.9 / 215 ratings, 115 written reviews
+- Google Play Console (default rating), December 18, 2026 — 4.6 / 57 ratings, 36 written reviews
 - Mobile editions: play, compare, sync, and export up to 36 videos with 144 layouts
 - Mac edition: macOS 12 or later, 67 preset layouts, up to 36 videos, keyboard controls, sync and frame comparison. The Mac App Store link uses `?platform=mac`. Split-screen video export is available on mobile.
 - iPhone and iPad highlights include Free Split and Magazine Split (VIP), pose comparison, annotations, full playlist export, audio mix export, and photo/slideshow video export.
@@ -36,7 +36,7 @@ of detection. English screenshots live under `public/images/guides/advanced/`
 in separate iOS and Android directories. Only iOS uses the iPhone frame.
 The additions to existing guides are in `src/i18n/guideAdditions.ts` and
 `src/i18n/guideEditions.ts`.
-Update the US snapshots in `src/config/appFacts.ts` and this file
+Update the store rating snapshots in `src/config/appFacts.ts` and this file
 together. Rating labels use placeholders independently of core translations.
 
 ## Languages

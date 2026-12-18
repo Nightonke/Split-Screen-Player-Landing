@@ -1,7 +1,7 @@
 import { appFacts } from "@config/appFacts";
 import type { Locale } from "./locales";
 
-const appStoreCopy = {
+const ratingCopy = {
   "en-US": "{score} ★ from {count} ratings",
   "zh-Hans": "{score} ★ · {count} 个评分",
   "zh-Hant": "{score} ★ · {count} 個評分",
@@ -43,57 +43,56 @@ const appStoreCopy = {
   vi: "{score} ★ từ {count} xếp hạng",
 } satisfies Record<Locale, string>;
 
-const googlePlayCopy = {
-  "en-US": "{score} ★ from {count} reviews",
-  "zh-Hans": "{score} ★ · {count} 个评价",
-  "zh-Hant": "{score} ★ · {count} 個評價",
-  ja: "{count}件のレビューで {score} ★",
-  ko: "리뷰 {count}개에서 {score} ★",
-  fr: "{score} ★ sur {count} avis",
-  de: "{score} ★ aus {count} Rezensionen",
-  es: "{score} ★ de {count} reseñas",
-  "pt-BR": "{score} ★ em {count} avaliações",
-  ar: "{score} ★ من {count} مراجعة",
-  bg: "{score} ★ от {count} отзива",
-  bn: "{count}টি রিভিউতে {score} ★",
-  ca: "{score} ★ de {count} ressenyes",
-  cs: "{score} ★ z {count} recenzí",
-  da: "{score} ★ fra {count} anmeldelser",
-  el: "{score} ★ από {count} κριτικές",
-  fa: "{score} ★ از {count} نظر",
-  fi: "{score} ★ · {count} arvostelua",
-  fil: "{score} ★ mula sa {count} review",
-  he: "{score} ★ מתוך {count} ביקורות",
-  hi: "{count} समीक्षाओं से {score} ★",
-  hr: "{score} ★ · {count} recenzije",
-  hu: "{score} ★ · {count} vélemény",
-  id: "{score} ★ dari {count} ulasan",
-  it: "{score} ★ da {count} recensioni",
-  kk: "{score} ★ · {count} пікір",
-  ms: "{score} ★ daripada {count} ulasan",
-  nb: "{score} ★ fra {count} anmeldelser",
-  nl: "{score} ★ uit {count} reviews",
-  pl: "{score} ★ · {count} opinie",
-  "pt-PT": "{score} ★ em {count} avaliações",
-  ro: "{score} ★ din {count} de recenzii",
-  ru: "{score} ★ · {count} отзыва",
-  sv: "{score} ★ från {count} recensioner",
-  th: "{score} ★ จาก {count} รีวิว",
-  tr: "{score} ★ · {count} yorum",
-  uk: "{score} ★ · {count} відгуки",
-  ur: "{count} جائزوں سے {score} ★",
-  vi: "{score} ★ từ {count} bài đánh giá",
+export const ratingsScope = {
+  "en-US": "Worldwide",
+  "zh-Hans": "全球",
+  "zh-Hant": "全球",
+  ja: "全世界",
+  ko: "전 세계",
+  fr: "Monde",
+  de: "Weltweit",
+  es: "Global",
+  "pt-BR": "Global",
+  ar: "عالميًا",
+  bg: "В световен мащаб",
+  bn: "বিশ্বব্যাপী",
+  ca: "Mundial",
+  cs: "Celosvětově",
+  da: "Hele verden",
+  el: "Παγκοσμίως",
+  fa: "سراسر جهان",
+  fi: "Maailmanlaajuisesti",
+  fil: "Buong mundo",
+  he: "כל העולם",
+  hi: "दुनिया भर में",
+  hr: "Cijeli svijet",
+  hu: "Világszerte",
+  id: "Seluruh dunia",
+  it: "Tutto il mondo",
+  kk: "Бүкіл әлем",
+  ms: "Seluruh dunia",
+  nb: "Hele verden",
+  nl: "Wereldwijd",
+  pl: "Cały świat",
+  "pt-PT": "Global",
+  ro: "La nivel global",
+  ru: "Весь мир",
+  sv: "Hela världen",
+  th: "ทั่วโลก",
+  tr: "Dünya geneli",
+  uk: "Увесь світ",
+  ur: "دنیا بھر میں",
+  vi: "Toàn cầu",
 } satisfies Record<Locale, string>;
 
-export function getGooglePlayRatingText(locale: Locale) {
-  const { score, reviewCount } = appFacts.googlePlayRating;
-  return `Google Play · ${googlePlayCopy[locale]
-    .replace("{score}", String(score))
-    .replace("{count}", String(reviewCount))}`;
+function ratingText(locale: Locale, { score, count }: { score: number; count: number }) {
+  return ratingCopy[locale].replace("{score}", String(score)).replace("{count}", String(count));
 }
 
+export function getGooglePlayRatingText(locale: Locale) {
+  return `Google Play · ${ratingText(locale, appFacts.googlePlayRating)}`;
+}
 
 export function getAppStoreRatingText(locale: Locale) {
-  const { score, count } = appFacts.rating;
-  return `App Store · ${appStoreCopy[locale].replace("{score}", String(score)).replace("{count}", String(count))}`;
+  return `App Store · ${ratingText(locale, appFacts.rating)}`;
 }

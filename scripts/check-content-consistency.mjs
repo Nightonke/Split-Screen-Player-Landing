@@ -7,17 +7,24 @@ const factsSource = fs.readFileSync(
 	"utf8",
 );
 
-const readNumber = (name) => {
-	const match = factsSource.match(new RegExp(`${name}:\\s*(\\d+(?:\\.\\d+)?)`));
+const readNumber = (name, source = factsSource) => {
+	const match = source.match(new RegExp(`${name}:\\s*(\\d+(?:\\.\\d+)?)`));
 	if (!match) throw new Error(`Missing ${name} in src/config/appFacts.ts`);
 	return Number(match[1]);
 };
 
 const layoutCount = readNumber("layoutCount");
 const maxVideos = readNumber("maxVideos");
-const ratingScore = readNumber("score");
-const ratingCount = readNumber("count");
-const playScore = factsSource.match(/googlePlayRating:\s*\{\s*score:\s*([\d.]+)/)?.[1];
+const readRating = (key) => {
+	const block = factsSource.match(new RegExp(`\\b${key}:\\s*\\{([^}]+)\\}`))?.[1];
+	if (!block) throw new Error(`Missing ${key} in src/config/appFacts.ts`);
+	const count = readNumber("count", block);
+	const reviews = readNumber("reviewCount", block);
+	if (reviews > count) throw new Error(`${key}: more written reviews than ratings`);
+	return `${readNumber("score", block)} / ${count} ratings, ${reviews} written reviews`;
+};
+const appleRating = readRating("rating");
+const playRating = readRating("googlePlayRating");
 const version = factsSource.match(/version:\s*"([^"]+)"/)?.[1];
 const updated = factsSource.match(/releaseDateLabel:\s*"([^"]+)"/)?.[1];
 
@@ -49,8 +56,8 @@ const readme = fs.readFileSync(path.join(root, "README.md"), "utf8");
 const expectedFacts = [
 	[manifest.description.includes(`${maxVideos} videos`), "manifest max videos"],
 	[manifest.description.includes(`${layoutCount} layouts`), "manifest layouts"],
-	[readme.includes(`${ratingScore} / ${ratingCount} ratings`), "README rating"],
-	[readme.includes(`${playScore} / ${readNumber("reviewCount")} reviews`), "README Google Play rating"],
+	[readme.includes(appleRating), "README rating"],
+	[readme.includes(playRating), "README Google Play rating"],
 	[readme.includes(`iPhone and iPad version: ${version}`), "README iPhone and iPad version"],
 	[readme.includes(`Updated: ${updated}`), "README release date"],
 	[readme.includes(`${maxVideos} videos with ${layoutCount} layouts`), "README product limits"],
@@ -66,5 +73,5 @@ if (inconsistentLayouts.length || missingFacts.length) {
 }
 
 console.log(
-	`Content facts verified: ${maxVideos} videos, ${layoutCount} layouts, ${ratingScore}/${ratingCount}.`,
+	`Content facts verified: ${maxVideos} videos, ${layoutCount} layouts, ${appleRating}, ${playRating}.`,
 );

@@ -9,7 +9,7 @@ import { isGuideLocale, localizedPath } from "@/i18n/locales";
 import { guideLabels } from "@/i18n/guideReleases";
 import { marketingContent } from "@/i18n/marketing";
 import { getEdition } from "@/i18n/featureDemos";
-import { getAppStoreRatingText, getGooglePlayRatingText } from "@/i18n/storeRatings";
+import { getAppStoreRatingText, getGooglePlayRatingText, ratingsScope } from "@/i18n/storeRatings";
 import { getGuides } from "@/i18n/guideCatalog";
 import { appFacts } from "@config/appFacts";
 import { macEntryCopy } from "@/i18n/macEntryCopy";
@@ -118,6 +118,7 @@ const structuredData: Array<Record<string, unknown>> = [
 			"@type": "AggregateRating",
 			ratingValue: content.rating.score,
 			ratingCount: Number(content.rating.count),
+			reviewCount: appFacts.rating.reviewCount,
 			bestRating: 5,
 			worstRating: 1,
 		},
@@ -146,6 +147,7 @@ structuredData.push({
   aggregateRating: {
     "@type": "AggregateRating",
     ratingValue: appFacts.googlePlayRating.score,
+    ratingCount: appFacts.googlePlayRating.count,
     reviewCount: appFacts.googlePlayRating.reviewCount,
     bestRating: 5,
     worstRating: 1,
@@ -216,7 +218,7 @@ structuredData.push({
 							{storeRatingTexts.map(text => (
 								<span class="hero-proof-item"><span>{text.split("★").map((part, index) => <>{index > 0 && <FaStar className="hero-rating-star" aria-hidden="true" />}{part}</>)}</span></span>
 							))}
-							<span class="hero-proof-item"><time datetime={appFacts.ratingsAsOf}>{appFacts.ratingsRegion} · {appFacts.ratingsAsOf}</time></span>
+							<span class="hero-proof-item"><time datetime={appFacts.ratingsAsOf}>{ratingsScope[content.locale]} · {appFacts.ratingsAsOf}</time></span>
 							<span class="hero-proof-item">{marketing.hero.privacyText}</span>
 						</p>
 					</div>
