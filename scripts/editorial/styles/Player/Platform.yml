@@ -1,0 +1,10 @@
+extends: existence
+message: "Check platform or access claim '%s' against the app."
+level: error
+ignorecase: true
+nonword: true
+tokens:
+  - 'Android 6(?:\.0)?\b|iOS 14\b|macOS 11\b'
+  - 'all devices support|works with every (?:video|website)|any YouTube video|所有網站都能|所有网站都能'
+  - 'restore (?:a |your )?(?:workspace|bookmarks?) for free|免費恢復工作區|免费恢复工作区'
+  - 'App App Store|Google Play Store Store|iPhone and Android only'

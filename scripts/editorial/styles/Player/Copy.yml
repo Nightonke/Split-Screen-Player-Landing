@@ -1,0 +1,9 @@
+extends: existence
+message: "Review '%s'. State the action or the visible result."
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - '\b(?:effortlessly|seamlessly|powerful|perfect for|unlock the full|useful details|endless possibilities|take your .+? to the next level)\b'
+  - '只需三步|輕鬆實現|轻松实现|無縫銜接|无缝衔接|讓你盡享|让你尽享|強大的功能|强大的功能'
+  - 'シームレスに|ワークフローを強化|손쉽게 구현|혁신적인|sin esfuerzo|mühelos|en toute simplicité|без лишних усилий'

@@ -2,6 +2,7 @@
 import { appFacts } from "@config/appFacts";
 import SiteFooter from "@/sections/SiteFooter.astro";
 import SiteHeader from "@/sections/SiteHeader.astro";
+import { isIndexablePath } from "@/i18n/searchPaths";
 import { siteConfig } from "@config/site";
 import { landingContent } from "@/i18n/content";
 import { pageChrome } from "@/i18n/chrome";
@@ -69,9 +70,12 @@ const canonicalURL = Astro.site
 const socialImageURL = Astro.site
 	? new URL(ogImage, Astro.site).href
 	: ogImage;
+// The language switcher can include navigation pages excluded from search.
+const indexable = !noindex && isIndexablePath(Astro.url.pathname);
+const searchAlternates = indexable ? alternates.filter(link => isIndexablePath(link.href)) : [];
 const xDefaultHref =
-	alternates.find((alternate) => alternate.locale === defaultLocale)?.href ??
-	alternates[0]?.href ?? "/";
+	searchAlternates.find(link => link.locale === defaultLocale)?.href ??
+	searchAlternates[0]?.href;
 const ogLocaleMap = Object.fromEntries(
 	locales.map((locale) => [locale, localeMeta[locale].ogLocale]),
 ) as Record<Locale, string>;
@@ -88,9 +92,9 @@ const jsonLd = structuredData
 		<meta name="generator" content={Astro.generator} />
 		<meta
 			name="robots"
-			content={noindex
-				? "noindex, nofollow"
-				: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"}
+			content={indexable
+				? "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+				: noindex ? "noindex, nofollow" : "noindex, follow"}
 		/>
 		<meta name="theme-color" content="#f4f1e9" />
 
@@ -98,7 +102,7 @@ const jsonLd = structuredData
 		{description && <meta name="description" content={description} />}
 
 		<link rel="canonical" href={canonicalURL} />
-		{alternates.map((alternate) => (
+		{searchAlternates.map((alternate) => (
 			<link
 				rel="alternate"
 				hreflang={alternate.hrefLang}
@@ -107,11 +111,11 @@ const jsonLd = structuredData
 					: alternate.href}
 			/>
 		))}
-		<link
+		{xDefaultHref && <link
 			rel="alternate"
 			hreflang="x-default"
 			href={Astro.site ? new URL(xDefaultHref, Astro.site).href : xDefaultHref}
-		/>
+		/>}
 
 		<meta property="og:title" content={title} />
 		<meta property="og:url" content={canonicalURL} />

@@ -3,6 +3,7 @@ import { getGuideRelease } from "./guideReleases";
 import { isGuideLocale, isGuidePublished, type Locale } from "./locales";
 import { getGuideAddition } from "./guideAdditions";
 import { getEdition } from "./featureDemos";
+import { platformCopy } from "./platform";
 
 // Edition-specific guidance accompanies the existing illustrated walkthroughs.
 // Keep platform access rules out of shared iOS/Android screenshot captions.
@@ -34,7 +35,14 @@ const updates = {
 export type GuideUpdates = typeof updates["en-US"];
 
 export function getGuideEdition(guide: GuidePage, locale: Locale): GuidePage {
-  if (!isGuideLocale(locale)) return guide;
+  const iosIntro = guide.slug === "play-multiple-videos-iphone-ipad";
+  if (!isGuideLocale(locale)) {
+    if (!iosIntro || !guide.article) return guide;
+    // In the translated introductory template, the final FAQ covers the free tier.
+    const { faq } = guide.article;
+    const answer = `${platformCopy[locale].paid} ${getEdition(locale).bookmarks.ios}`;
+    return { ...guide, article: { ...guide.article, faq: [...faq.slice(0, -1), { ...faq[faq.length - 1], answer }] } };
+  }
   const extra = getGuideAddition(locale, guide.slug);
   if (guide.slug === "multi-camera-review-ipad" && extra) {
     return {
@@ -48,10 +56,8 @@ export function getGuideEdition(guide: GuidePage, locale: Locale): GuidePage {
   const article = { ...guide.article };
   const page = { ...guide, article, demo: extra?.demo ?? guide.demo };
   const addGuide = (title: string, description: string, slug: GuidePage["slug"]) => {
-    if (!isGuidePublished(locale, slug)) return;
-    article.features = [...article.features, { title, description, link: {
-      label: copy.link, path: `guides/${slug}`,
-    } }];
+    const link = isGuidePublished(locale, slug) ? { label: copy.link, path: `guides/${slug}` } : undefined;
+    article.features = [...article.features, { title, description, link }];
   };
   if (extra?.heading) [article.featuresHeading, article.featuresIntro] = extra.heading;
   for (const [title, description, slug] of extra?.sections ?? []) {

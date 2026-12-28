@@ -5,11 +5,13 @@ import {
 	marketingContent,
 	type FeatureSlug,
 } from "@/i18n/marketing";
-import { defaultLocale, getLanguageLinks } from "@/i18n/locales";
+import { defaultLocale, getLanguageLinks, isPagePublished } from "@/i18n/locales";
 import MarketingDetail from "@layouts/MarketingDetail.astro";
 
 export function getStaticPaths() {
-	return featureSlugs.map((slug) => ({ params: { slug } }));
+	return featureSlugs
+		.filter(slug => isPagePublished(defaultLocale, `features/${slug}`))
+		.map((slug) => ({ params: { slug } }));
 }
 
 const { slug } = Astro.params as { slug: FeatureSlug };

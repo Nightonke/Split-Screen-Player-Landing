@@ -1,0 +1,62 @@
+{
+  "en-US": [
+    "/",
+    "features/iptv-streaming",
+    "features/multi-video-player",
+    "guides/play-multiple-videos-android",
+    "guides/play-multiple-videos-iphone-ipad",
+    "guides/watch-two-youtube-videos-iphone-ipad"
+  ],
+  "ja": [
+    "/",
+    "guides/control-all-videos-together-android",
+    "guides/fit-fill-rotate-mirror-videos-android",
+    "guides/listen-to-one-video-at-a-time-iphone-ipad",
+    "guides/play-multiple-videos-android",
+    "guides/play-multiple-videos-iphone-ipad",
+    "guides/play-multiple-videos-mac",
+    "guides/watch-two-youtube-videos-iphone-ipad"
+  ],
+  "zh-Hant": [
+    "/",
+    "guides/browse-two-websites-android",
+    "guides/browse-two-websites-iphone-ipad",
+    "guides/change-multiple-video-speeds-iphone-ipad",
+    "guides/listen-to-one-video-at-a-time-android",
+    "guides/listen-to-one-video-at-a-time-iphone-ipad",
+    "guides/play-multiple-videos-android",
+    "guides/play-multiple-videos-iphone-ipad",
+    "guides/watch-two-youtube-videos-iphone-ipad"
+  ],
+  "ko": [
+    "/",
+    "guides/compare-sports-videos-frame-by-frame-android",
+    "guides/play-multiple-videos-android",
+    "guides/play-multiple-videos-iphone-ipad",
+    "guides/watch-two-youtube-videos-iphone-ipad"
+  ],
+  "es": [
+    "/",
+    "guides/play-multiple-videos-android",
+    "guides/play-multiple-videos-iphone-ipad"
+  ],
+  "zh-Hans": [
+    "/",
+    "guides/listen-to-one-video-at-a-time-iphone-ipad",
+    "guides/play-multiple-videos-android",
+    "guides/play-multiple-videos-iphone-ipad"
+  ],
+  "de": [
+    "features/multi-video-player",
+    "guides/play-multiple-videos-android",
+    "guides/play-multiple-videos-iphone-ipad"
+  ],
+  "fr": [
+    "guides/browse-two-websites-android",
+    "guides/play-multiple-videos-android"
+  ],
+  "ru": [
+    "guides/play-multiple-videos-android",
+    "guides/play-multiple-videos-iphone-ipad"
+  ]
+}

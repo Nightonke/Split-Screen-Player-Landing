@@ -1,0 +1,10 @@
+extends: existence
+message: "Check the translation of '%s' in the video player. Confirm the meaning of views, orientation and playback position."
+scope: heading
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - 'opiniones juntas|Control mundial de los progresos|Comparación de nivel de marco|Retrato y paisaje|Trim de perclip'
+  - '조회수를 함께 표시|초상화와 풍경|글로벌 진행 관리'
+  - 'ポートレートと風景|グローバルな進捗管理|世界的な進歩'

@@ -2,7 +2,7 @@ import type { CatalogGuide } from "./guideCatalog";
 import type { GuidePage, GuideImage } from "./guides";
 import type rollout from "./guideRollout.json";
 import { getGuideRelease, guideLabels } from "./guideReleases";
-import { isGuideLocale, isGuidePublished, type Locale } from "./locales";
+import { isGuideLocale, isGuideAvailable, type Locale } from "./locales";
 import { layoutGuides } from "./advanced/layout";
 import { comparisonGuides } from "./advanced/comparison";
 import { exportGuides } from "./advanced/export";
@@ -52,7 +52,7 @@ export function getAdvancedGuides(locale: Locale): CatalogGuide[] {
   if (!isGuideLocale(locale)) return [];
   const labels = guideLabels[locale];
   const recording = locale === "zh-Hans" ? "zh-Hans" : "en-US";
-  return walkthroughs.filter(item => isGuidePublished(locale, item.slug)).map(item => {
+  return walkthroughs.filter(item => isGuideAvailable(locale, item.slug)).map(item => {
     const copy = locale === "en-US" || locale === "zh-Hans"
       ? item[locale] : getGuideRelease(locale).walkthroughs[item.slug];
     const platform = item.platform ?? "ios";

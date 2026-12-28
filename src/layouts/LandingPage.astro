@@ -2,16 +2,17 @@
 import type { LanguageLink } from "@/types/content";
 import type { landingContent } from "@/i18n/content";
 import { mediaAsset } from "@config/media";
-import { getGuideHub, getGuideEntry } from "@/i18n/guideHub";
+import { getGuideHub } from "@/i18n/guideHub";
 import { getGuideNavigation } from "@/i18n/guideNavigation";
 import { pageChrome } from "@/i18n/chrome";
-import { isGuideLocale, localizedPath } from "@/i18n/locales";
+import { isGuideLocale, isPagePublished, localizedPath } from "@/i18n/locales";
 import { guideLabels } from "@/i18n/guideReleases";
 import { marketingContent } from "@/i18n/marketing";
 import { getEdition } from "@/i18n/featureDemos";
 import { getAppStoreRatingText, getGooglePlayRatingText, ratingsScope } from "@/i18n/storeRatings";
 import { getGuides } from "@/i18n/guideCatalog";
 import { appFacts } from "@config/appFacts";
+import { homeCopy, reviewFaqs } from "@/i18n/editorial/home";
 import { macEntryCopy } from "@/i18n/macEntryCopy";
 import { articleChrome } from "@/i18n/articleChrome";
 import { getMacPageCopy } from "@/i18n/macPage";
@@ -28,20 +29,33 @@ interface Props {
 }
 
 const { content, languageLinks } = Astro.props;
-const marketing = marketingContent[content.locale];
+const source = marketingContent[content.locale];
+const copy = homeCopy[content.locale];
+const exampleText = copy && [copy.sports, copy.angles, copy.study];
+const marketing = copy ? {
+  ...source,
+  hero: { ...source.hero, title: copy.title, description: copy.lead },
+  useCases: {
+    ...source.useCases, title: copy.examples[0], description: copy.examples[1],
+    items: source.useCases.items.map((item, i) => ({ ...item, description: exampleText?.[i] ?? item.description })),
+  },
+} : source;
 const edition = getEdition(content.locale);
 const iosFeatures = Object.values(edition.demos).flatMap(demo => demo.features);
 const storeRatingTexts = [getAppStoreRatingText(content.locale), getGooglePlayRatingText(content.locale)];
 const mac = macEntryCopy[content.locale];
+const lead = copy?.lead ?? mac.description;
 const macEdition = getMacPageCopy(content.locale);
 const mobile = mac.mobilePlatforms;
 const chapters = marketing.chapters.map(chapter => {
-  if (chapter.id !== "play") return { ...chapter, platforms: mobile };
+  const edited = copy && copy.chapters[chapter.id as keyof typeof copy.chapters];
+  const title = edited?.[0] ?? chapter.title;
+  if (chapter.id !== "play") return { ...chapter, title, description: edited?.[1] ?? chapter.description, platforms: mobile };
   const [playback, layouts, orientation, , casting] = chapter.points;
   return {
     ...chapter,
     platforms: `${mobile} / Mac`,
-    description: mac.description,
+    title, description: edited?.[1] ?? mac.description,
     points: [
       playback,
       `Mac · ${appFacts.macLayoutCount} ${articleChrome[content.locale].layouts}`,
@@ -51,7 +65,7 @@ const chapters = marketing.chapters.map(chapter => {
   };
 });
 const [, countFaq, exportFaq, ...mobileFaqs] = content.faqs;
-const faqs = [
+const sourceFaqs = [
   { question: mac.compatibilityQuestion, answer: mac.compatibilityAnswer },
   { question: countFaq.question, answer: `${mobile} — ${countFaq.answer} Mac — ${mac.macSummary}` },
   { question: exportFaq.question, answer: edition.exportAnswer },
@@ -60,14 +74,18 @@ const faqs = [
   macEdition.faq[0],
   { question: macEdition.faq[1].question, answer: `${edition.bookmarks.ios} ${edition.bookmarks.android} Mac — ${macEdition.faq[1].answer}` },
 ];
+const faqs = reviewFaqs(content.locale, sourceFaqs);
 const guides = getGuideHub(content.locale);
 const pages = getGuides(content.locale);
 const pipLabels = isGuideLocale(content.locale) ? guideLabels[content.locale].pip : undefined;
 const pipGuides = pages.filter(guide => guide.slug.startsWith("picture-in-picture-"));
-const guideEntry = pages.length ? undefined : getGuideEntry(content.locale);
+const hasMacGuide = pages.some(guide => guide.platform === "mac");
+const hasIosGuide = pages.some(guide => (guide.platform ?? "ios") === "ios");
+const navigation = getGuideNavigation(content.locale);
+const guideTitle = hasMacGuide ? macEdition.hubTitle : hasIosGuide ? navigation.title : `${guides.labels.guides} · Android`;
 const chrome = pageChrome[content.locale];
 const homeHref = localizedPath(content.locale);
-const macHref = localizedPath(content.locale, "mac");
+const macHref = isPagePublished(content.locale, "mac") ? localizedPath(content.locale, "mac") : undefined;
 const privacyHref = localizedPath(content.locale, "privacy");
 const termsHref = localizedPath(content.locale, "terms");
 const siteURL = Astro.site ?? new URL("https://splitscreenplayer.com");
@@ -99,7 +117,7 @@ const structuredData: Array<Record<string, unknown>> = [
 		"@context": "https://schema.org",
 		"@type": "MobileApplication",
 		name: content.name,
-		description: content.metaDescription,
+		description: copy?.lead ?? content.metaDescription,
 		url: canonicalHome,
 		downloadUrl: storeURL,
 		operatingSystem: "iOS 15.0 or later, iPadOS 15.0 or later",
@@ -140,7 +158,7 @@ structuredData.push({
   "@context": "https://schema.org", "@type": "MobileApplication",
   name: "Split Screen Player — Android", applicationCategory: "MultimediaApplication",
   description: marketing.hero.description,
-  url: canonicalHome, downloadUrl: appFacts.googlePlayUrl, operatingSystem: "Android 6.0 or later",
+  url: canonicalHome, downloadUrl: appFacts.googlePlayUrl, operatingSystem: "Android 7.0 or later",
   image: new URL(content.logo, siteURL).href,
   featureList: marketing.capabilities,
   offers: { "@type": "Offer", price: 0, priceCurrency: "USD", availability: "https://schema.org/InStock" },
@@ -157,7 +175,7 @@ structuredData.push({
   "@context": "https://schema.org", "@type": "SoftwareApplication",
   name: "Split Screen Player for Mac", applicationCategory: "MultimediaApplication",
   description: mac.macSummary, operatingSystem: "macOS 12.0 or later",
-  url: new URL(macHref, siteURL).href, downloadUrl: appFacts.macAppStoreUrl,
+  url: macHref ? new URL(macHref, siteURL).href : canonicalHome, downloadUrl: appFacts.macAppStoreUrl,
   screenshot: new URL("/images/mac/four-videos.webp", siteURL).href,
   offers: { "@type": "Offer", price: 0, priceCurrency: "USD" },
 });
@@ -165,7 +183,7 @@ structuredData.push({
 
 <Layout
 	title={mac.seoTitle}
-	description={mac.description}
+	description={lead}
 	lang={content.htmlLang}
 	alternates={languageLinks}
 	appData={content}
@@ -183,7 +201,7 @@ structuredData.push({
 					<div class="hero-copy">
 						<p class="eyebrow">{mobile} / Mac</p>
 						<h1 class="display-title hero-title">{marketing.hero.title}</h1>
-						<p class="hero-description">{mac.description}</p>
+						<p class="hero-description">{lead}</p>
 					</div>
 
 					<div
@@ -252,13 +270,13 @@ structuredData.push({
 							<ul class="chapter-points">
 								{chapter.points.map((point) => <li>{point}</li>)}
 							</ul>
-							<a
+							{isPagePublished(content.locale, chapter.linkPath) && <a
 								class="text-link chapter-link"
 								href={localizedPath(content.locale, chapter.linkPath)}
 							>
 								{chapter.linkLabel}
-							</a>
-							{chapter.id === "play" && (
+							</a>}
+							{macHref && chapter.id === "play" && (
 								<a class="text-link chapter-mac-link" href={macHref} hreflang={content.htmlLang}>{mac.macGuideLabel}</a>
 							)}
 						</div>
@@ -333,10 +351,13 @@ structuredData.push({
 				</div>
 
 				<div class="use-case-grid">
-					{marketing.useCases.items.map((item, itemIndex) => (
-						<a
+					{marketing.useCases.items.map((item, itemIndex) => {
+						const page = `use-cases/${item.slug}`;
+						const href = isPagePublished(content.locale, page) ? localizedPath(content.locale, page) : undefined;
+						const Card = href ? "a" : "div";
+						return <Card
 							class="use-case-card"
-							href={localizedPath(content.locale, `use-cases/${item.slug}`)}
+							href={href}
 							data-reveal
 						>
 							<div class="use-case-image">
@@ -352,10 +373,10 @@ structuredData.push({
 								<p class="section-kicker">{item.number}</p>
 								<h3>{item.title}</h3>
 								<p>{item.description}</p>
-								<span class="text-link">{item.linkLabel}</span>
+								{href && <span class="text-link">{item.linkLabel}</span>}
 							</div>
-						</a>
-					))}
+						</Card>;
+					})}
 				</div>
 			</div>
 		</section>
@@ -363,8 +384,8 @@ structuredData.push({
 		<section class="home-mac site-shell" aria-labelledby="home-mac-title">
 			<div>
 				<h2 id="home-mac-title">{mac.macTitle}</h2>
-				<p>{mac.macSummary}</p>
-				<a class="text-link" href={macHref} hreflang={content.htmlLang}>{mac.macGuideLabel}</a>
+				<p>{copy?.mac ?? mac.macSummary}</p>
+				{macHref && <a class="text-link" href={macHref} hreflang={content.htmlLang}>{mac.macGuideLabel}</a>}
 			</div>
 			<img src="/images/mac/four-videos.webp" width="1440" height="760" alt={mac.macTitle} loading="lazy" />
 		</section>
@@ -374,22 +395,15 @@ structuredData.push({
 				<div class="section-heading">
 					<div>
 						<p class="section-kicker">{guides.hub.eyebrow}</p>
-						<h2 class="section-title">{macEdition.hubTitle}</h2>
-					</div>
-					<div>
-						<p class="section-lede">{guideEntry?.description ?? getGuideNavigation(content.locale).description}</p>
-						<a class="text-link guides-all-link" href={localizedPath(content.locale, "guides")}>
-							{chrome.viewAllGuides}
-						</a>
+						<h2 class="section-title">{guideTitle}</h2>
 					</div>
 				</div>
-
-				{guideEntry && <a class="text-link" href="/guides/" hreflang="en">{guideEntry.englishGuides} <span lang="en" dir="ltr">(English)</span></a>}
 				<div class="guide-grid guide-grid--preview">
 					{pages.slice(0, 4).map((guide, index) => {
 						return (
 							<a
 								class="guide-card"
+								data-guide-card
 								href={localizedPath(content.locale, `guides/${guide.slug}`)}
 								data-reveal
 							>
@@ -404,6 +418,15 @@ structuredData.push({
 						);
 					})}
 				</div>
+				{pages.length > 4 && (
+					<nav class="more-guide-links" aria-label={guides.labels.moreGuides}>
+						{pages.slice(4).map(guide => (
+							<a class="text-link" data-guide-card href={localizedPath(content.locale, `guides/${guide.slug}`)}>
+								{guide.title}
+							</a>
+						))}
+					</nav>
+				)}
 			</div>
 		</section>
 
@@ -447,7 +470,7 @@ structuredData.push({
 			<div class="site-shell">
 				<p class="section-kicker" style="text-align: center">{content.labels.faq}</p>
 				<h2 class="section-title" style="margin-inline: auto; text-align: center">
-					{chrome.faqHeading.split("\n").map((line, index) => (
+					{(copy?.faqHeading ?? chrome.faqHeading).split("\n").map((line, index) => (
 						<>{index > 0 && <br />}{line}</>
 					))}
 				</h2>
@@ -457,7 +480,7 @@ structuredData.push({
 							<summary>{item.question}</summary>
 							<div class="faq-answer">
 								{item.answer}
-								{pipLabels && item === edition.pip && pipGuides.length > 0 && (
+								{pipLabels && item.question === edition.pip.question && pipGuides.length > 0 && (
 									<div class="faq-guides">
 										{pipGuides.map(guide => (
 											<a class="text-link" href={localizedPath(content.locale, `guides/${guide.slug}`)}>
@@ -475,15 +498,17 @@ structuredData.push({
 
 		<section class="section closing">
 			<div class="site-shell closing-panel" data-reveal>
-				<p class="eyebrow">{marketing.closing.eyebrow}</p>
-				<h2 class="section-title">{marketing.closing.title}</h2>
-				<p class="section-lede">{mac.description}</p>
+				<p class="eyebrow">{content.shortName}</p>
+				<h2 class="section-title">{copy?.close[0] ?? marketing.closing.title}</h2>
+				<p class="section-lede">{copy?.close[1] ?? mac.description}</p>
 				<PlatformDownloads locale={content.locale} homepage />
 			</div>
 		</section>
 	</main>
 </Layout>
 <style>
+  .more-guide-links { display: grid; justify-items: start; gap: 16px; margin-top: 28px; }
+  .more-guide-links a { white-space: normal; }
   .chapter-mac-link { margin-inline-start: .75rem; }
   .landing-main { --mac-section-gap: clamp(28px, 3.5vw, 52px); }
   .home-mac {

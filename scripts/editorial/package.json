@@ -1,0 +1,11 @@
+{
+  "name": "split-screen-player-editorial",
+  "private": true,
+  "type": "module",
+  "scripts": { "check": "cd ../.. && node scripts/editorial/check.mjs" },
+  "devDependencies": {
+    "parse5": "7.3.0",
+    "textlint": "16.2.4",
+    "textlint-rule-preset-ja-technical-writing": "12.1.0"
+  }
+}

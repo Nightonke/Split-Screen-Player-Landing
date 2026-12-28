@@ -1,17 +1,14 @@
 import { readFile, readdir, access } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
+import { loadEnglishGuides } from "./export-guide-source.mjs";
+import { availability, locales, published, registry, rollout, route, translations } from "./publication.mjs";
 
 const root = process.cwd();
-const registry = JSON.parse(await readFile(path.join(root, "src/i18n/localeRegistry.json"), "utf8"));
-const availability = JSON.parse(await readFile(path.join(root, "src/i18n/guideAvailability.json"), "utf8"));
-const locales = Object.keys(availability);
-const rollout = JSON.parse(await readFile("src/i18n/guideRollout.json", "utf8"));
-const published = (locale, slug) => rollout[slug]?.includes(locale) ?? (availability[locale] === "all" || availability[locale]?.includes(slug));
 const dist = path.join(root, "dist");
 const sitemap = (await Promise.all((await readdir(dist)).filter(name => /^sitemap.*\.xml$/.test(name)).map(name => readFile(path.join(dist, name), "utf8")))).join("\n");
 const directory = locale => path.join(dist, locale === "en-US" ? "" : locale, "guides");
-const sourceSlugs = (await readdir(directory("en-US"), { withFileTypes: true })).filter(item => item.isDirectory()).map(item => item.name).sort();
+const sourceSlugs = Object.keys(await loadEnglishGuides()).sort();
 const errors = [];
 const metadata = new Map();
 const attrs = tag => Object.fromEntries([...tag.matchAll(/([\w:-]+)="([^"]*)"/g)].map(match => [match[1], match[2]]));
@@ -36,14 +33,12 @@ for (const locale of locales) {
   const slugs = (await readdir(directory(locale), { withFileTypes: true })).filter(item => item.isDirectory()).map(item => item.name).sort();
   const expectedSlugs = sourceSlugs.filter(slug => published(locale, slug));
   assert(JSON.stringify(slugs) === JSON.stringify(expectedSlugs), `${locale}: guide routes differ from the publication manifest`);
-  const hub = await readFile(path.join(directory(locale), "index.html"), "utf8");
+  const hub = await readFile(path.join(directory(locale), "..", "index.html"), "utf8");
   const cards = [...hub.matchAll(/<a\s[^>]*data-guide-card\b[^>]*>/g)].map(match => attrs(match[0]));
   assert(cards.length === expectedSlugs.length, `${locale}: incorrect number of guide cards`);
-  for (const slug of Object.keys(rollout)) {
-    const matching = cards.filter(card => card.href?.endsWith(`/guides/${slug}/`));
-    assert(matching.length === Number(published(locale, slug)), `${locale}: unexpected catalog entry for ${slug}`);
-    const platform = slug.endsWith("-android") ? "android" : "ios";
-    if (matching.length) assert(matching[0]["data-platform"] === platform && matching[0]["data-search"]?.trim(), `${locale}: platform or search missing for ${slug}`);
+  for (const slug of expectedSlugs) {
+    const href = route(locale, `guides/${slug}`);
+    assert(cards.filter(card => card.href === href).length === 1, `${locale}: missing or duplicate homepage guide ${slug}`);
   }
   for (const slug of slugs) {
     const pagePath = `${locale === "en-US" ? "" : `/${locale}`}/guides/${slug}/`;
@@ -60,10 +55,12 @@ for (const locale of locales) {
     const canonical = links.filter(link => link.rel === "canonical");
     assert(canonical.length === 1 && canonical[0].href === `https://splitscreenplayer.com${pagePath}`, `${pagePath}: invalid canonical`);
     const alternates = links.filter(link => link.rel === "alternate" && link.hreflang);
-    assert(alternates.length === locales.filter(language => published(language, slug)).length + 1, `${pagePath}: incorrect alternate count`);
-    for (const language of [...locales.filter(locale => published(locale, slug)), "x-default"]) {
-      const prefix = language === "en-US" || language === "x-default" ? "" : `/${language}`;
-      assert(alternates.some(link => link.hreflang === (registry[language]?.hrefLang ?? language) && link.href === `https://splitscreenplayer.com${prefix}/guides/${slug}/`), `${pagePath}: missing alternate ${language}`);
+    const peers = translations(`guides/${slug}`);
+    assert(alternates.length === peers.length + 1, `${pagePath}: incorrect alternate count`);
+    for (const language of [...peers, "x-default"]) {
+      const target = language === "x-default" ? peers[0] : language;
+      const href = `https://splitscreenplayer.com${route(target, `guides/${slug}`)}`;
+      assert(alternates.some(link => link.hreflang === (registry[language]?.hrefLang ?? language) && link.href === href), `${pagePath}: missing alternate ${language}`);
     }
     const jsonLD = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].flatMap(match => {
       try { const value = JSON.parse(match[1]); return Array.isArray(value) ? value : [value]; }
@@ -75,10 +72,13 @@ for (const locale of locales) {
       const pricing = faq?.mainEntity?.find(item => item.name === release.updates.pricingQuestion);
       assert(pricing?.acceptedAnswer?.text === `${release.updates.basic} ${release.edition.bookmarks.ios}`, `${pagePath}: outdated bookmark requirements`);
     }
+    if (slug.startsWith("play-multiple-videos-") && !slug.endsWith("-mac")) {
+      assert((html.match(/class="guide-next-card"/g) ?? []).length <= 3, `${pagePath}: too many recommendations`);
+    }
     const addition = release?.additions[slug];
     if (addition) {
       for (const [, , related] of addition.sections) {
-        if (related) assert(html.includes(`href="/${locale}/guides/${related}/"`), `${pagePath}: missing related guide ${related}`);
+        if (related && published(locale, related)) assert(html.includes(`href="/${locale}/guides/${related}/"`), `${pagePath}: missing related guide ${related}`);
       }
       if (addition.demo) assert(html.includes(`href="/demos/${addition.demo.file}.mp4"`), `${pagePath}: missing supplemental demo`);
     }
@@ -99,7 +99,8 @@ for (const locale of locales) {
       assert(howTo?.step?.every(step => step.image?.includes(`/advanced/${platform}/en/`)), `${pagePath}: incorrect platform screenshots`);
       if (slug.startsWith("picture-in-picture-")) {
         const peer = platform === "ios" ? "android" : "iphone-ipad";
-        assert(html.includes(`href="${locale === "en-US" ? "" : `/${locale}`}/guides/picture-in-picture-${peer}/"`), `${pagePath}: missing localized counterpart`);
+        const otherSlug = `picture-in-picture-${peer}`;
+        assert(html.includes(`href="${route(locale, `guides/${otherSlug}`)}"`) === published(locale, otherSlug), `${pagePath}: incorrect localized counterpart`);
       }
       const demo = html.match(/<a\s[^>]*data-guide-video[^>]*>/)?.[0];
       const file = attrs(demo ?? "").href;

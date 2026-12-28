@@ -3,7 +3,7 @@ import { landingContent } from "@/i18n/content";
 import { getGuideHub } from "@/i18n/guideHub";
 import { pageChrome } from "@/i18n/chrome";
 import { type GuidePage, type GuideSlug } from "@/i18n/guides";
-import { localizedPath, type Locale } from "@/i18n/locales";
+import { isPagePublished, localizedPath, type Locale } from "@/i18n/locales";
 import { marketingContent } from "@/i18n/marketing";
 import type { LanguageLink } from "@/types/content";
 import { mediaAsset } from "@config/media";
@@ -25,7 +25,7 @@ const marketing = marketingContent[locale];
 const chrome = pageChrome[locale];
 const guide = getGuide(locale, slug);
 const homeHref = localizedPath(locale);
-const guidesHref = localizedPath(locale, "guides");
+const guidesHref = localizedPath(locale, "#guides");
 const pageHref = localizedPath(locale, `guides/${slug}`);
 const siteURL = Astro.site ?? new URL("https://splitscreenplayer.com");
 const pages = guide.article ? [] : getGuides(locale).filter(page => page.slug !== slug);
@@ -268,18 +268,19 @@ if (guide.article) {
 
 		<section class="detail-section guide-related-section">
 			<div class="site-shell">
-				<p class="section-kicker">{guides.labels.relatedFeature}</p>
-				<div class="guide-feature-link">
-					<div>
-						<h2>{feature.title}</h2>
-						<p>{feature.metaDescription}</p>
+				{isPagePublished(locale, `features/${guide.relatedFeature}`) && <>
+					<p class="section-kicker">{guides.labels.relatedFeature}</p>
+					<div class="guide-feature-link">
+						<div>
+							<h2>{feature.title}</h2>
+							<p>{feature.metaDescription}</p>
+						</div>
+						<a class="text-link" href={localizedPath(locale, `features/${guide.relatedFeature}`)}>
+							{feature.kindLabel}
+						</a>
 					</div>
-					<a class="text-link" href={localizedPath(locale, `features/${guide.relatedFeature}`)}>
-						{feature.kindLabel}
-					</a>
-				</div>
-
-				<p class="section-kicker guide-more-label">{guides.labels.moreGuides}</p>
+				</>}
+				{relatedGuides.length > 0 && <p class="section-kicker guide-more-label">{guides.labels.moreGuides}</p>}
 				<div class="detail-related">
 					{relatedGuides.map((related) => (
 						<a href={localizedPath(locale, `guides/${related.slug}`)}>

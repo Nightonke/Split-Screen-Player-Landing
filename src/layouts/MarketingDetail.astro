@@ -1,6 +1,7 @@
 ---
 import { landingContent } from "@/i18n/content";
 import { pageChrome } from "@/i18n/chrome";
+import { editDemo, editPage, editSections, featureReview } from "@/i18n/editorial/features";
 import { featureDetails } from "@/i18n/featureDetails";
 import { getGuides } from "@/i18n/guideCatalog";
 import { platformCopy } from "@/i18n/platform";
@@ -14,7 +15,7 @@ import {
 	type UseCaseSlug,
 	useCaseSlugs,
 } from "@/i18n/marketing";
-import { isGuideLocale, localizedPath, type Locale } from "@/i18n/locales";
+import { isGuideLocale, isPagePublished, localizedPath, type Locale } from "@/i18n/locales";
 import { guideLabels } from "@/i18n/guideReleases";
 import type { LanguageLink } from "@/types/content";
 import PlatformDownloads from "../components/guides/PlatformDownloads.astro";
@@ -30,11 +31,14 @@ interface Props {
 	languageLinks: LanguageLink[];
 }
 
-const { locale, category, slug, page, languageLinks } = Astro.props;
+const { locale, category, slug, languageLinks } = Astro.props;
+const review = featureReview(locale, slug);
+const page = review ? editPage(Astro.props.page, review) : Astro.props.page;
 const content = landingContent[locale];
 const edition = getEdition(locale);
-const demo = getDemo(edition, slug);
-const summary = slug === "sports-motion-analysis" ? edition.sports : demo?.summary;
+const sourceDemo = getDemo(edition, slug);
+const demo = sourceDemo && review ? editDemo(sourceDemo, review) : sourceDemo;
+const summary = review?.lead ?? (slug === "sports-motion-analysis" ? edition.sports : demo?.summary);
 const chrome = pageChrome[locale];
 const marketing = marketingContent[locale];
 const platform = platformCopy[locale];
@@ -44,8 +48,8 @@ const pageHref = localizedPath(locale, pagePath);
 const categoryLabel =
 	category === "features" ? marketing.nav.features : marketing.nav.useCases;
 const siteURL = Astro.site ?? new URL("https://splitscreenplayer.com");
-const relatedFeatureSlugs = featureSlugs.filter((item) => item !== slug);
-const relatedUseCaseSlugs = useCaseSlugs.filter((item) => item !== slug).slice(0, 3);
+const relatedFeatureSlugs = featureSlugs.filter(item => item !== slug && isPagePublished(locale, `features/${item}`));
+const relatedUseCaseSlugs = useCaseSlugs.filter(item => item !== slug && isPagePublished(locale, `use-cases/${item}`)).slice(0, 3);
 const matchingGuides = getGuides(locale).filter(guide =>
   category === "features" ? guide.relatedFeature === slug : guide.relatedUseCase === slug,
 );
@@ -54,10 +58,11 @@ const walkthroughs = matchingGuides.filter(guide => guide.walkthrough === "featu
 const relatedGuides = matchingGuides.filter(guide => !guide.walkthrough)
   .slice(0, slug === "sports-motion-analysis" ? 4 : 3)
   .concat(matchingGuides.filter(guide => guide.walkthrough === "related"));
-const richPage =
+const originalPage =
 	category === "features"
 		? featureDetails[locale][slug as FeatureSlug]
 		: undefined;
+const richPage = originalPage && review ? editSections(originalPage, review) : originalPage;
 const controls = edition.controls;
 const useCaseHeroImages: Record<UseCaseSlug, string> = {
 	"sports-motion-analysis": mediaAsset("use-cases/sports-multi-view.jpg"),
@@ -97,7 +102,7 @@ const structuredData = [
 			downloadUrl: content.storeLinks.apple,
 		}, {
       "@type": "MobileApplication", name: content.name,
-      operatingSystem: "Android 6.0 or later", applicationCategory: "MultimediaApplication",
+      operatingSystem: "Android 7.0 or later", applicationCategory: "MultimediaApplication",
       downloadUrl: appFacts.googlePlayUrl,
     }],
 	},
@@ -157,7 +162,7 @@ const structuredData = [
 					<h1 class="display-title">{page.title}</h1>
 					<p class="detail-intro">{summary ?? page.intro}</p>
 					{!summary && <p class="detail-promise">{page.promise}</p>}
-          <p class="platform-support">{slug === "iptv-streaming" ? platform.streams : platform.compatibilityAnswer}</p>
+          <p class="platform-support">{review?.scope ?? (slug === "iptv-streaming" ? platform.streams : platform.compatibilityAnswer)}</p>
 					<div class="hero-actions">
 						<PlatformDownloads locale={locale} />
 						<a class="text-link" href={homeHref}>{marketing.detailLabels.backHome}</a>
@@ -399,11 +404,11 @@ const structuredData = [
 
 		<section class="detail-section">
 			<div class="site-shell">
-				<p class="section-kicker">{marketing.detailLabels.exploreMore}</p>
+				{(relatedFeatureSlugs.length + relatedUseCaseSlugs.length + relatedGuides.length > 0) && <p class="section-kicker">{marketing.detailLabels.exploreMore}</p>}
 				<div class="detail-related">
 					{relatedFeatureSlugs.map((relatedSlug) => (
 						<a href={localizedPath(locale, `features/${relatedSlug}`)}>
-							{marketing.details.features[relatedSlug].kindLabel}
+							{featureReview(locale, relatedSlug)?.kindLabel ?? marketing.details.features[relatedSlug].kindLabel}
 						</a>
 					))}
 					{relatedUseCaseSlugs.map((relatedSlug) => (

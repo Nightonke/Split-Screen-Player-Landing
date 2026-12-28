@@ -2,15 +2,12 @@ import { readFile, readdir, access } from "node:fs/promises";
 import path from "node:path";
 import { createServer } from "vite";
 
+import { availability, indexable, locales, pages, published, registry, route, translations } from "./publication.mjs";
+
 const root = process.cwd();
 const dist = path.join(root, "dist");
-const registry = JSON.parse(await readFile("src/i18n/localeRegistry.json", "utf8"));
-const availability = JSON.parse(await readFile("src/i18n/guideAvailability.json", "utf8"));
-const locales = Object.keys(registry);
 const site = "https://splitscreenplayer.com";
-const route = (locale, page = "") => `${locale === "en-US" ? "/" : `/${locale}/`}${page ? `${page}/` : ""}`;
-const directories = async name => (await readdir(path.join(dist, name), { withFileTypes: true })).filter(item => item.isDirectory()).map(item => `${name}/${item.name}`);
-const corePages = ["", "mac", "privacy", "terms", "guides", ...await directories("features"), ...await directories("use-cases")];
+const corePages = new Set(locales.flatMap(pages).filter(page => !page.startsWith("guides/")));
 const sitemap = (await Promise.all((await readdir(dist)).filter(name => /^sitemap.*\.xml$/.test(name)).map(name => readFile(path.join(dist, name), "utf8")))).join("\n");
 const attrs = tag => Object.fromEntries([...tag.matchAll(/([\w:-]+)="([^"]*)"/g)].map(match => [match[1], match[2]]));
 const errors = [];
@@ -32,9 +29,29 @@ try {
 } finally {
   await server.close();
 }
-const rollout = JSON.parse(await readFile("src/i18n/guideRollout.json", "utf8"));
-const published = (locale, slug) => rollout[slug]?.includes(locale) ??
-  (availability[locale] === "all" || availability[locale]?.includes(slug));
+// Check the exact output, including withdrawn editions and stale build artifacts.
+const expected = new Set(locales.flatMap(locale => pages(locale).filter(page => indexable(locale, page)).map(page => route(locale, page))));
+const locations = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => new URL(match[1]))
+  .filter(url => !url.pathname.endsWith(".xml"));
+assert(locations.length === expected.size, "Incorrect sitemap size");
+for (const url of locations) {
+  assert(url.origin === site && expected.delete(url.pathname), `Unexpected sitemap entry: ${url}`);
+}
+for (const pathname of expected) assert(false, `Not in sitemap: ${pathname}`);
+const files = await readdir(dist, { recursive: true });
+const generated = new Set(files.filter(name => path.basename(name) === "index.html"));
+// The Play Store redirect is a utility endpoint outside the content catalog.
+const android = await readPage("/android/");
+assert(generated.delete("android/index.html") && android?.includes('content="noindex"') &&
+  android.includes("https://play.google.com/store/apps/details"), "Missing Android store redirect");
+for (const locale of locales) {
+  for (const page of pages(locale)) {
+    const filename = path.join(route(locale, page).slice(1), "index.html");
+    assert(generated.delete(filename), `Missing output: ${filename}`);
+  }
+}
+for (const filename of generated) assert(false, `Unexpected output: ${filename}`);
+let checked = 0;
 const featureGuides = {
   "features/split-screen-export": ["export-split-screen-video", "export-split-screen-video-android"],
   "features/video-sync-comparison": ["sync-videos-different-start-times", "sync-videos-different-start-times-android"],
@@ -51,10 +68,19 @@ for (const locale of locales) {
     "features/split-screen-export": [locale === "zh-Hans" ? "export-zh" : "export-en"],
   };
   for (const page of corePages) {
+    if (!pages(locale).includes(page)) continue;
+    checked++;
     const pathname = route(locale, page);
     const html = await readPage(pathname);
     assert(html, `${pathname}: missing core page`);
     if (!html) continue;
+    assert(!html.includes("Android 6"), `${pathname}: obsolete Android requirement`);
+    if (page === "") {
+      const ios = await readPage(route(locale, "guides/play-multiple-videos-iphone-ipad"));
+      if (published(locale, "play-multiple-videos-iphone-ipad")) {
+        assert(ios?.includes(edition.bookmarks.ios), `${pathname}: inaccurate iOS bookmark terms`);
+      }
+    }
     const document = attrs(html.match(/<html\s[^>]*>/)?.[0] ?? "");
     assert(document.lang === meta.htmlLang && document.dir === meta.direction, `${pathname}: incorrect language or direction`);
     assert((html.match(/<h1(?:\s|>)/g) ?? []).length === 1, `${pathname}: expected one main heading`);
@@ -74,6 +100,7 @@ for (const locale of locales) {
     }
     if (availability[locale] === "all") {
       for (const slug of featureGuides[page] ?? []) {
+        if (!published(locale, slug)) continue;
         assert(html.includes(`href="${route(locale, `guides/${slug}`)}"`), `${pathname}: missing guide ${slug}`);
       }
     }
@@ -87,10 +114,11 @@ for (const locale of locales) {
             const guide = route(locale, `guides/${slug}`);
             assert(faq.includes(`href="${guide}"`) === published(locale, slug), `${pathname}: incorrect PiP link for ${platform}`);
           }
-          assert((html.match(/class="guide-card"/g) ?? []).length === 4, `${pathname}: expected four introductory guides`);
+          const previewCount = Math.min(4, pages(locale).filter(page => page.startsWith("guides/")).length);
+          assert((html.match(/class="guide-card"/g) ?? []).length === previewCount, `${pathname}: expected ${previewCount} introductory guides`);
         }
         const overview = route(locale, "mac");
-        assert(html.includes(`href="${overview}"`), `${pathname}: missing Mac overview link`);
+        assert(html.includes(`href="${overview}"`) === pages(locale).includes("mac"), `${pathname}: incorrect Mac overview link`);
       } else {
         assert(html.includes('macOS 12') && html.includes("67"), `${pathname}: missing Mac requirements or layouts`);
         for (const slug of ["play-multiple-videos-mac", "sync-videos-frame-by-frame-mac"]) {
@@ -107,16 +135,20 @@ for (const locale of locales) {
     }
     assert(!/window\.location\.replace|location\.assign/.test(html), `${pathname}: automatic language redirect`);
     assert(!/ZXQ\d|XQZ|>undefined<|>\[object Object\]</.test(html), `${pathname}: unresolved copy`);
-    assert(sitemap.includes(`<loc>${site}${pathname}</loc>`), `${pathname}: missing sitemap entry`);
+    const inSearch = indexable(locale, page);
+    const robots = [...html.matchAll(/<meta\s[^>]+>/g)].map(match => attrs(match[0])).find(tag => tag.name === "robots");
+    assert(inSearch ? robots?.content?.startsWith("index, follow") : robots?.content === "noindex, follow",
+      `${pathname}: robots directive differs from the publication plan`);
     const links = [...html.matchAll(/<link\s[^>]+>/g)].map(match => attrs(match[0]));
     const canonical = links.filter(link => link.rel === "canonical");
     assert(canonical.length === 1 && canonical[0].href === `${site}${pathname}`, `${pathname}: invalid canonical`);
     const alternates = links.filter(link => link.rel === "alternate" && link.hreflang);
-    assert(alternates.length === locales.length + 1, `${pathname}: incorrect alternate count`);
-    for (const target of locales) {
+    const peers = inSearch ? translations(page) : [];
+    assert(alternates.length === (inSearch ? peers.length + 1 : 0), `${pathname}: incorrect alternate count`);
+    for (const target of peers) {
       assert(alternates.some(link => link.hreflang === registry[target].hrefLang && link.href === `${site}${route(target, page)}`), `${pathname}: missing reciprocal alternate ${target}`);
     }
-    assert(alternates.some(link => link.hreflang === "x-default" && link.href === `${site}${route("en-US", page)}`), `${pathname}: invalid x-default`);
+    if (inSearch) assert(alternates.some(link => link.hreflang === "x-default" && link.href === `${site}${route(peers[0], page)}`), `${pathname}: invalid x-default`);
     for (const match of html.matchAll(/<a\s[^>]+>/g)) {
       const { href } = attrs(match[0]);
       if (!href) continue;
@@ -156,7 +188,7 @@ for (const locale of locales) {
     }
   }
   if (!Object.hasOwn(availability, locale)) {
-    const guides = await directories(`${locale}/guides`);
+    const guides = pages(locale).filter(page => page.startsWith("guides/"));
     assert(guides.length === 0, `${locale}: untranslated guide routes were generated`);
     const landing = await readPage(route(locale));
     const english = await readPage("/");
@@ -164,4 +196,4 @@ for (const locale of locales) {
   }
 }
 if (errors.length) throw new Error(errors.join("\n"));
-console.log(`Core checks passed: ${corePages.length * locales.length} pages across ${locales.length} locales, canonicals, alternates, directions and internal links.`);
+console.log(`Core checks passed: ${checked} pages across ${locales.length} locales, canonicals, alternates, directions and internal links.`);

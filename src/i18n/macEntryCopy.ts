@@ -21,7 +21,7 @@ export const macEntryCopy = {
     macSummary: "Choose from 67 layouts. Pause or adjust a single video, or control all videos together.",
     macGuideLabel: "Explore the Mac version",
     compatibilityQuestion: "Which devices can run Split Screen Player?",
-    compatibilityAnswer: "The minimum versions are macOS 12 on Mac, iOS 15 on iPhone, iPadOS 15 on iPad, and Android 6 on Android phones and tablets.",
+    compatibilityAnswer: "The minimum versions are macOS 12 on Mac, iOS 15 on iPhone, iPadOS 15 on iPad, and Android 7 on Android phones and tablets.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "zh-Hans": {
@@ -32,7 +32,7 @@ export const macEntryCopy = {
     macSummary: "从 67 种布局中选一种。你可以单独暂停或调整某个视频，也可以同时控制所有视频。",
     macGuideLabel: "了解 Mac 版",
     compatibilityQuestion: "哪些设备可以使用分屏播放器？",
-    compatibilityAnswer: "Mac 需要 macOS 12 或更高版本，iPhone 和 iPad 分别需要 iOS 15 和 iPadOS 15 或更高版本，安卓手机和平板需要 Android 6 或更高版本。",
+    compatibilityAnswer: "Mac 需要 macOS 12 或更高版本，iPhone 和 iPad 分别需要 iOS 15 和 iPadOS 15 或更高版本，安卓手机和平板需要 Android 7 或更高版本。",
     mobilePlatforms: "iPhone / iPad / 安卓",
   },
   "zh-Hant": {
@@ -43,7 +43,7 @@ export const macEntryCopy = {
     macSummary: "從 67 種版面配置中挑選一種。你可以個別暫停或調整某部影片，也可以同時控制所有影片。",
     macGuideLabel: "認識 Mac 版",
     compatibilityQuestion: "哪些裝置可以使用分割畫面播放器？",
-    compatibilityAnswer: "Mac 需要 macOS 12 或以上版本，iPhone 和 iPad 分別需要 iOS 15 和 iPadOS 15 或以上版本，Android 手機和平板則需要 Android 6 或以上版本。",
+    compatibilityAnswer: "Mac 需要 macOS 12 或以上版本，iPhone 和 iPad 分別需要 iOS 15 和 iPadOS 15 或以上版本，Android 手機和平板則需要 Android 7 或以上版本。",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "ja": {
@@ -54,7 +54,7 @@ export const macEntryCopy = {
     macSummary: "67種類のレイアウトから選べます。動画ごとに一時停止や調整ができ、すべての動画をまとめて操作することもできます。",
     macGuideLabel: "Mac版を見る",
     compatibilityQuestion: "どのデバイスで使えますか？",
-    compatibilityAnswer: "MacはmacOS 12以降、iPhoneはiOS 15以降、iPadはiPadOS 15以降、AndroidのスマートフォンとタブレットはAndroid 6以降に対応しています。",
+    compatibilityAnswer: "MacではmacOS 12以降、iPhoneではiOS 15以降、iPadではiPadOS 15以降が必要です。AndroidのスマートフォンとタブレットではAndroid 7以降に対応しています。",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "ko": {
@@ -65,7 +65,7 @@ export const macEntryCopy = {
     macSummary: "67가지 레이아웃 중 하나를 선택하세요. 영상 하나만 일시 정지하거나 조절할 수 있고, 모든 영상을 한꺼번에 제어할 수도 있습니다.",
     macGuideLabel: "Mac 버전 살펴보기",
     compatibilityQuestion: "어떤 기기에서 사용할 수 있나요?",
-    compatibilityAnswer: "Mac은 macOS 12 이상, iPhone은 iOS 15 이상, iPad는 iPadOS 15 이상, Android 휴대전화와 태블릿은 Android 6 이상에서 사용할 수 있습니다.",
+    compatibilityAnswer: "Mac은 macOS 12 이상, iPhone은 iOS 15 이상, iPad는 iPadOS 15 이상, Android 휴대전화와 태블릿은 Android 7 이상에서 사용할 수 있습니다.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "fr": {
@@ -76,7 +76,7 @@ export const macEntryCopy = {
     macSummary: "Choisissez parmi 67 dispositions. Mettez une seule vidéo en pause, ajustez sa lecture ou pilotez toutes les vidéos ensemble.",
     macGuideLabel: "Découvrir la version Mac",
     compatibilityQuestion: "Quels appareils sont compatibles ?",
-    compatibilityAnswer: "Les versions minimales sont macOS 12 sur Mac, iOS 15 sur iPhone, iPadOS 15 sur iPad et Android 6 sur les téléphones et tablettes Android.",
+    compatibilityAnswer: "Les versions minimales sont macOS 12 sur Mac, iOS 15 sur iPhone, iPadOS 15 sur iPad et Android 7 sur les téléphones et tablettes Android.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "de": {
@@ -87,7 +87,7 @@ export const macEntryCopy = {
     macSummary: "Wähle aus 67 Layouts. Du kannst ein einzelnes Video pausieren oder anpassen und alle Videos gemeinsam steuern.",
     macGuideLabel: "Mac-Version ansehen",
     compatibilityQuestion: "Welche Geräte werden unterstützt?",
-    compatibilityAnswer: "Voraussetzung ist mindestens macOS 12 auf dem Mac, iOS 15 auf dem iPhone, iPadOS 15 auf dem iPad oder Android 6 auf einem Android-Smartphone oder -Tablet.",
+    compatibilityAnswer: "Voraussetzung ist mindestens macOS 12 auf dem Mac, iOS 15 auf dem iPhone, iPadOS 15 auf dem iPad oder Android 7 auf einem Android-Smartphone oder -Tablet.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "es": {
@@ -98,7 +98,7 @@ export const macEntryCopy = {
     macSummary: "Elige entre 67 diseños. Puedes pausar o ajustar un solo vídeo y también controlar todos a la vez.",
     macGuideLabel: "Ver la versión para Mac",
     compatibilityQuestion: "¿Qué dispositivos son compatibles?",
-    compatibilityAnswer: "Las versiones mínimas son macOS 12 en el Mac, iOS 15 en el iPhone, iPadOS 15 en el iPad y Android 6 en los teléfonos y tabletas Android.",
+    compatibilityAnswer: "Las versiones mínimas son macOS 12 en el Mac, iOS 15 en el iPhone, iPadOS 15 en el iPad y Android 7 en los teléfonos y tabletas Android.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "pt-BR": {
@@ -109,7 +109,7 @@ export const macEntryCopy = {
     macSummary: "Escolha entre 67 layouts. Pause ou ajuste um vídeo individualmente ou controle todos ao mesmo tempo.",
     macGuideLabel: "Conheça a versão para Mac",
     compatibilityQuestion: "Quais dispositivos são compatíveis?",
-    compatibilityAnswer: "As versões mínimas são macOS 12 no Mac, iOS 15 no iPhone, iPadOS 15 no iPad e Android 6 em celulares e tablets Android.",
+    compatibilityAnswer: "As versões mínimas são macOS 12 no Mac, iOS 15 no iPhone, iPadOS 15 no iPad e Android 7 em celulares e tablets Android.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "ar": {
@@ -120,7 +120,7 @@ export const macEntryCopy = {
     macSummary: "اختر من بين 67 تخطيطًا. يمكنك إيقاف فيديو واحد مؤقتًا أو ضبطه، أو التحكم في جميع الفيديوهات معًا.",
     macGuideLabel: "استكشف إصدار Mac",
     compatibilityQuestion: "ما الأجهزة التي يدعمها المشغّل؟",
-    compatibilityAnswer: "الحد الأدنى هو macOS 12 على Mac وiOS 15 على iPhone وiPadOS 15 على iPad وAndroid 6 على الهواتف والأجهزة اللوحية التي تعمل بنظام Android.",
+    compatibilityAnswer: "الحد الأدنى هو macOS 12 على Mac وiOS 15 على iPhone وiPadOS 15 على iPad وAndroid 7 على الهواتف والأجهزة اللوحية التي تعمل بنظام Android.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "bg": {
@@ -131,7 +131,7 @@ export const macEntryCopy = {
     macSummary: "Изберете едно от 67 оформления. Можете да поставите на пауза или да настроите отделен клип, както и да управлявате всички заедно.",
     macGuideLabel: "Разгледайте версията за Mac",
     compatibilityQuestion: "Кои устройства се поддържат?",
-    compatibilityAnswer: "Минималните версии са macOS 12 за Mac, iOS 15 за iPhone, iPadOS 15 за iPad и Android 6 за телефони и таблети с Android.",
+    compatibilityAnswer: "Минималните версии са macOS 12 за Mac, iOS 15 за iPhone, iPadOS 15 за iPad и Android 7 за телефони и таблети с Android.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "bn": {
@@ -142,7 +142,7 @@ export const macEntryCopy = {
     macSummary: "67টি লেআউট থেকে বেছে নিন। একটি ভিডিও আলাদা করে থামাতে বা সেটির সেটিংস বদলাতে পারেন, আবার সব ভিডিও একসঙ্গেও নিয়ন্ত্রণ করতে পারেন।",
     macGuideLabel: "Mac সংস্করণ দেখুন",
     compatibilityQuestion: "কোন ডিভাইসে প্লেয়ারটি চালানো যাবে?",
-    compatibilityAnswer: "Mac-এ অন্তত macOS 12, iPhone-এ iOS 15, iPad-এ iPadOS 15 এবং Android ফোন বা ট্যাবলেটে Android 6 থাকতে হবে।",
+    compatibilityAnswer: "Mac-এ অন্তত macOS 12, iPhone-এ iOS 15, iPad-এ iPadOS 15 এবং Android ফোন বা ট্যাবলেটে Android 7 থাকতে হবে।",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "ca": {
@@ -153,7 +153,7 @@ export const macEntryCopy = {
     macSummary: "Tria entre 67 disposicions. Pots posar en pausa o ajustar un sol vídeo, o bé controlar-los tots alhora.",
     macGuideLabel: "Descobreix la versió per a Mac",
     compatibilityQuestion: "Quins dispositius són compatibles?",
-    compatibilityAnswer: "Les versions mínimes són macOS 12 al Mac, iOS 15 a l’iPhone, iPadOS 15 a l’iPad i Android 6 als telèfons i tauletes Android.",
+    compatibilityAnswer: "Les versions mínimes són macOS 12 al Mac, iOS 15 a l’iPhone, iPadOS 15 a l’iPad i Android 7 als telèfons i tauletes Android.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "cs": {
@@ -164,7 +164,7 @@ export const macEntryCopy = {
     macSummary: "Vyberte si ze 67 rozvržení. Jedno video můžete pozastavit nebo upravit jeho přehrávání, případně ovládat všechna videa najednou.",
     macGuideLabel: "Prohlédnout verzi pro Mac",
     compatibilityQuestion: "Která zařízení jsou podporována?",
-    compatibilityAnswer: "Na Macu potřebujete alespoň macOS 12, na iPhonu iOS 15, na iPadu iPadOS 15 a na telefonech a tabletech s Androidem Android 6.",
+    compatibilityAnswer: "Na Macu potřebujete alespoň macOS 12, na iPhonu iOS 15, na iPadu iPadOS 15 a na telefonech a tabletech s Androidem Android 7.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "da": {
@@ -175,7 +175,7 @@ export const macEntryCopy = {
     macSummary: "Vælg mellem 67 layout. Sæt en enkelt video på pause, juster afspilningen, eller styr alle videoer på én gang.",
     macGuideLabel: "Se Mac-versionen",
     compatibilityQuestion: "Hvilke enheder understøttes?",
-    compatibilityAnswer: "Du skal mindst have macOS 12 på Mac, iOS 15 på iPhone, iPadOS 15 på iPad eller Android 6 på en Android-telefon eller -tablet.",
+    compatibilityAnswer: "Du skal mindst have macOS 12 på Mac, iOS 15 på iPhone, iPadOS 15 på iPad eller Android 7 på en Android-telefon eller -tablet.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "el": {
@@ -186,7 +186,7 @@ export const macEntryCopy = {
     macSummary: "Επιλέξτε ανάμεσα σε 67 διατάξεις. Μπορείτε να βάλετε σε παύση ή να ρυθμίσετε ένα βίντεο ξεχωριστά, ή να ελέγξετε όλα τα βίντεο μαζί.",
     macGuideLabel: "Δείτε την έκδοση για Mac",
     compatibilityQuestion: "Ποιες συσκευές υποστηρίζονται;",
-    compatibilityAnswer: "Οι ελάχιστες εκδόσεις είναι macOS 12 για Mac, iOS 15 για iPhone, iPadOS 15 για iPad και Android 6 για τηλέφωνα και tablet Android.",
+    compatibilityAnswer: "Οι ελάχιστες εκδόσεις είναι macOS 12 για Mac, iOS 15 για iPhone, iPadOS 15 για iPad και Android 7 για τηλέφωνα και tablet Android.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "fa": {
@@ -197,7 +197,7 @@ export const macEntryCopy = {
     macSummary: "از بین 67 چیدمان انتخاب کنید. می‌توانید پخش یک ویدیو را جداگانه متوقف یا تنظیم کنید، یا همهٔ ویدیوها را با هم کنترل کنید.",
     macGuideLabel: "مشاهدهٔ نسخهٔ Mac",
     compatibilityQuestion: "چه دستگاه‌هایی پشتیبانی می‌شوند؟",
-    compatibilityAnswer: "حداقل نسخهٔ موردنیاز برای Mac سیستم‌عامل macOS 12، برای iPhone سیستم‌عامل iOS 15، برای iPad سیستم‌عامل iPadOS 15 و برای گوشی‌ها و تبلت‌های اندرویدی Android 6 است.",
+    compatibilityAnswer: "حداقل نسخهٔ موردنیاز برای Mac سیستم‌عامل macOS 12، برای iPhone سیستم‌عامل iOS 15، برای iPad سیستم‌عامل iPadOS 15 و برای گوشی‌ها و تبلت‌های اندرویدی Android 7 است.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "fi": {
@@ -208,7 +208,7 @@ export const macEntryCopy = {
     macSummary: "Valittavana on 67 asettelua. Voit keskeyttää yksittäisen videon, säätää sen toistoa tai ohjata kaikkia videoita kerralla.",
     macGuideLabel: "Tutustu Mac-versioon",
     compatibilityQuestion: "Millä laitteilla soitin toimii?",
-    compatibilityAnswer: "Vähimmäisversiot ovat Macilla macOS 12, iPhonella iOS 15, iPadilla iPadOS 15 ja Android-puhelimilla ja -tableteilla Android 6.",
+    compatibilityAnswer: "Vähimmäisversiot ovat Macilla macOS 12, iPhonella iOS 15, iPadilla iPadOS 15 ja Android-puhelimilla ja -tableteilla Android 7.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "fil": {
@@ -219,7 +219,7 @@ export const macEntryCopy = {
     macSummary: "Pumili sa 67 layout. I-pause o ayusin ang isang video nang hiwalay, o kontrolin ang lahat nang sabay-sabay.",
     macGuideLabel: "Tingnan ang bersyon para sa Mac",
     compatibilityQuestion: "Saang mga device gumagana ang player?",
-    compatibilityAnswer: "Kailangan ng macOS 12 o mas bago sa Mac, iOS 15 o mas bago sa iPhone, iPadOS 15 o mas bago sa iPad, at Android 6 o mas bago sa mga Android phone at tablet.",
+    compatibilityAnswer: "Kailangan ng macOS 12 o mas bago sa Mac, iOS 15 o mas bago sa iPhone, iPadOS 15 o mas bago sa iPad, at Android 7 o mas bago sa mga Android phone at tablet.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "he": {
@@ -230,7 +230,7 @@ export const macEntryCopy = {
     macSummary: "אפשר לבחור מבין 67 פריסות, להשהות סרטון בודד או לשנות את הגדרות ההפעלה שלו, וגם לשלוט בכל הסרטונים יחד.",
     macGuideLabel: "לגרסת Mac",
     compatibilityQuestion: "אילו מכשירים נתמכים?",
-    compatibilityAnswer: "גרסאות המינימום הן macOS 12 ב-Mac,‏ iOS 15 ב-iPhone,‏ iPadOS 15 ב-iPad ו-Android 6 בטלפונים ובטאבלטים עם Android.",
+    compatibilityAnswer: "גרסאות המינימום הן macOS 12 ב-Mac,‏ iOS 15 ב-iPhone,‏ iPadOS 15 ב-iPad ו-Android 7 בטלפונים ובטאבלטים עם Android.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "hi": {
@@ -241,7 +241,7 @@ export const macEntryCopy = {
     macSummary: "67 लेआउट में से चुनें। किसी एक वीडियो को रोकें या उसकी सेटिंग बदलें, या सभी वीडियो को एक साथ नियंत्रित करें।",
     macGuideLabel: "Mac संस्करण देखें",
     compatibilityQuestion: "यह प्लेयर किन डिवाइस पर चलता है?",
-    compatibilityAnswer: "Mac पर कम से कम macOS 12, iPhone पर iOS 15, iPad पर iPadOS 15 और Android फ़ोन या टैबलेट पर Android 6 होना चाहिए।",
+    compatibilityAnswer: "Mac पर कम से कम macOS 12, iPhone पर iOS 15, iPad पर iPadOS 15 और Android फ़ोन या टैबलेट पर Android 7 होना चाहिए।",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "hr": {
@@ -252,7 +252,7 @@ export const macEntryCopy = {
     macSummary: "Odaberite jedan od 67 rasporeda. Možete pauzirati ili prilagoditi pojedini videozapis ili upravljati svima odjednom.",
     macGuideLabel: "Pogledajte izdanje za Mac",
     compatibilityQuestion: "Koji su uređaji podržani?",
-    compatibilityAnswer: "Najniže podržane verzije su macOS 12 za Mac, iOS 15 za iPhone, iPadOS 15 za iPad i Android 6 za Android telefone i tablete.",
+    compatibilityAnswer: "Najniže podržane verzije su macOS 12 za Mac, iOS 15 za iPhone, iPadOS 15 za iPad i Android 7 za Android telefone i tablete.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "hu": {
@@ -263,7 +263,7 @@ export const macEntryCopy = {
     macSummary: "Válassz 67 elrendezés közül. Az egyes videókat külön is szüneteltetheted vagy beállíthatod, de egyszerre is vezérelheted őket.",
     macGuideLabel: "A Mac-verzió megtekintése",
     compatibilityQuestion: "Mely eszközökön használható a lejátszó?",
-    compatibilityAnswer: "A szükséges legkorábbi verzió Macen macOS 12, iPhone-on iOS 15, iPaden iPadOS 15, Android-telefonokon és -táblagépeken pedig Android 6.",
+    compatibilityAnswer: "A szükséges legkorábbi verzió Macen macOS 12, iPhone-on iOS 15, iPaden iPadOS 15, Android-telefonokon és -táblagépeken pedig Android 7.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "id": {
@@ -274,7 +274,7 @@ export const macEntryCopy = {
     macSummary: "Pilih dari 67 tata letak. Jeda atau atur satu video secara terpisah, atau kendalikan semuanya sekaligus.",
     macGuideLabel: "Lihat versi Mac",
     compatibilityQuestion: "Perangkat apa saja yang didukung?",
-    compatibilityAnswer: "Versi minimum yang diperlukan adalah macOS 12 untuk Mac, iOS 15 untuk iPhone, iPadOS 15 untuk iPad, dan Android 6 untuk ponsel serta tablet Android.",
+    compatibilityAnswer: "Versi minimum yang diperlukan adalah macOS 12 untuk Mac, iOS 15 untuk iPhone, iPadOS 15 untuk iPad, dan Android 7 untuk ponsel serta tablet Android.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "it": {
@@ -285,7 +285,7 @@ export const macEntryCopy = {
     macSummary: "Scegli tra 67 layout. Puoi mettere in pausa o regolare un singolo video, oppure controllarli tutti insieme.",
     macGuideLabel: "Scopri la versione per Mac",
     compatibilityQuestion: "Quali dispositivi sono compatibili?",
-    compatibilityAnswer: "Le versioni minime sono macOS 12 su Mac, iOS 15 su iPhone, iPadOS 15 su iPad e Android 6 su telefoni e tablet Android.",
+    compatibilityAnswer: "Le versioni minime sono macOS 12 su Mac, iOS 15 su iPhone, iPadOS 15 su iPad e Android 7 su telefoni e tablet Android.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "kk": {
@@ -296,7 +296,7 @@ export const macEntryCopy = {
     macSummary: "67 орналасу үлгісінің бірін таңдаңыз. Бір бейнені кідіртуге немесе оның ойнатылуын реттеуге, сондай-ақ барлық бейнені бірге басқаруға болады.",
     macGuideLabel: "Mac нұсқасын көру",
     compatibilityQuestion: "Ойнатқыш қандай құрылғыларда жұмыс істейді?",
-    compatibilityAnswer: "Ең төменгі нұсқалар — Mac үшін macOS 12, iPhone үшін iOS 15, iPad үшін iPadOS 15 және Android телефондары мен планшеттері үшін Android 6.",
+    compatibilityAnswer: "Ең төменгі нұсқалар — Mac үшін macOS 12, iPhone үшін iOS 15, iPad үшін iPadOS 15 және Android телефондары мен планшеттері үшін Android 7.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "ms": {
@@ -307,7 +307,7 @@ export const macEntryCopy = {
     macSummary: "Pilih daripada 67 susun atur. Jedakan atau laraskan satu video secara berasingan, atau kawal semua video serentak.",
     macGuideLabel: "Terokai versi Mac",
     compatibilityQuestion: "Apakah peranti yang disokong?",
-    compatibilityAnswer: "Versi minimum yang diperlukan ialah macOS 12 pada Mac, iOS 15 pada iPhone, iPadOS 15 pada iPad dan Android 6 pada telefon serta tablet Android.",
+    compatibilityAnswer: "Versi minimum yang diperlukan ialah macOS 12 pada Mac, iOS 15 pada iPhone, iPadOS 15 pada iPad dan Android 7 pada telefon serta tablet Android.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "nb": {
@@ -318,7 +318,7 @@ export const macEntryCopy = {
     macSummary: "Velg blant 67 oppsett. Sett én video på pause eller juster avspillingen, eller styr alle videoene samtidig.",
     macGuideLabel: "Se Mac-versjonen",
     compatibilityQuestion: "Hvilke enheter støttes?",
-    compatibilityAnswer: "Du trenger minst macOS 12 på Mac, iOS 15 på iPhone, iPadOS 15 på iPad eller Android 6 på en Android-telefon eller et Android-nettbrett.",
+    compatibilityAnswer: "Du trenger minst macOS 12 på Mac, iOS 15 på iPhone, iPadOS 15 på iPad eller Android 7 på en Android-telefon eller et Android-nettbrett.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "nl": {
@@ -329,7 +329,7 @@ export const macEntryCopy = {
     macSummary: "Kies uit 67 indelingen. Pauzeer één video, pas de weergave ervan aan of bedien alle video's tegelijk.",
     macGuideLabel: "Bekijk de Mac-versie",
     compatibilityQuestion: "Welke apparaten worden ondersteund?",
-    compatibilityAnswer: "Je hebt minimaal macOS 12 op een Mac, iOS 15 op een iPhone, iPadOS 15 op een iPad of Android 6 op een Android-telefoon of -tablet nodig.",
+    compatibilityAnswer: "Je hebt minimaal macOS 12 op een Mac, iOS 15 op een iPhone, iPadOS 15 op een iPad of Android 7 op een Android-telefoon of -tablet nodig.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "pl": {
@@ -340,7 +340,7 @@ export const macEntryCopy = {
     macSummary: "Wybierz jeden z 67 układów. Możesz wstrzymać lub dostosować odtwarzanie pojedynczego filmu albo sterować wszystkimi naraz.",
     macGuideLabel: "Zobacz wersję na Maca",
     compatibilityQuestion: "Które urządzenia są obsługiwane?",
-    compatibilityAnswer: "Minimalne wersje to macOS 12 na Macu, iOS 15 na iPhonie, iPadOS 15 na iPadzie i Android 6 na telefonach i tabletach z Androidem.",
+    compatibilityAnswer: "Minimalne wersje to macOS 12 na Macu, iOS 15 na iPhonie, iPadOS 15 na iPadzie i Android 7 na telefonach i tabletach z Androidem.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "pt-PT": {
@@ -351,7 +351,7 @@ export const macEntryCopy = {
     macSummary: "Escolha entre 67 disposições. Pode colocar um vídeo em pausa ou ajustar a sua reprodução, ou controlar todos os vídeos em simultâneo.",
     macGuideLabel: "Conheça a versão para Mac",
     compatibilityQuestion: "Quais são os dispositivos compatíveis?",
-    compatibilityAnswer: "As versões mínimas são o macOS 12 no Mac, o iOS 15 no iPhone, o iPadOS 15 no iPad e o Android 6 em telemóveis e tablets Android.",
+    compatibilityAnswer: "As versões mínimas são o macOS 12 no Mac, o iOS 15 no iPhone, o iPadOS 15 no iPad e o Android 7 em telemóveis e tablets Android.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "ro": {
@@ -362,7 +362,7 @@ export const macEntryCopy = {
     macSummary: "Alege dintre 67 de aranjamente. Poți pune pe pauză sau regla un singur videoclip ori le poți controla pe toate simultan.",
     macGuideLabel: "Descoperă versiunea pentru Mac",
     compatibilityQuestion: "Ce dispozitive sunt compatibile?",
-    compatibilityAnswer: "Versiunile minime sunt macOS 12 pe Mac, iOS 15 pe iPhone, iPadOS 15 pe iPad și Android 6 pe telefoanele și tabletele cu Android.",
+    compatibilityAnswer: "Versiunile minime sunt macOS 12 pe Mac, iOS 15 pe iPhone, iPadOS 15 pe iPad și Android 7 pe telefoanele și tabletele cu Android.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "ru": {
@@ -373,7 +373,7 @@ export const macEntryCopy = {
     macSummary: "Выберите один из 67 вариантов расположения. Можно поставить на паузу или настроить отдельное видео, а можно управлять всеми сразу.",
     macGuideLabel: "Посмотреть версию для Mac",
     compatibilityQuestion: "Какие устройства поддерживаются?",
-    compatibilityAnswer: "Минимальные версии — macOS 12 для Mac, iOS 15 для iPhone, iPadOS 15 для iPad и Android 6 для телефонов и планшетов на Android.",
+    compatibilityAnswer: "Минимальные версии — macOS 12 для Mac, iOS 15 для iPhone, iPadOS 15 для iPad и Android 7 для телефонов и планшетов на Android.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "sv": {
@@ -384,7 +384,7 @@ export const macEntryCopy = {
     macSummary: "Välj bland 67 layouter. Pausa eller justera uppspelningen av en enskild video, eller styr alla videor samtidigt.",
     macGuideLabel: "Utforska Mac-versionen",
     compatibilityQuestion: "Vilka enheter stöds?",
-    compatibilityAnswer: "Du behöver minst macOS 12 på Mac, iOS 15 på iPhone, iPadOS 15 på iPad eller Android 6 på en Android-telefon eller surfplatta.",
+    compatibilityAnswer: "Du behöver minst macOS 12 på Mac, iOS 15 på iPhone, iPadOS 15 på iPad eller Android 7 på en Android-telefon eller surfplatta.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "th": {
@@ -395,7 +395,7 @@ export const macEntryCopy = {
     macSummary: "เลือกรูปแบบการจัดวางได้ 67 แบบ จะหยุดชั่วคราวหรือปรับวิดีโอทีละรายการ หรือควบคุมทั้งหมดพร้อมกันก็ได้",
     macGuideLabel: "ดูเวอร์ชัน Mac",
     compatibilityQuestion: "ใช้งานกับอุปกรณ์ใดได้บ้าง",
-    compatibilityAnswer: "เวอร์ชันขั้นต่ำคือ macOS 12 สำหรับ Mac, iOS 15 สำหรับ iPhone, iPadOS 15 สำหรับ iPad และ Android 6 สำหรับโทรศัพท์และแท็บเล็ต Android",
+    compatibilityAnswer: "เวอร์ชันขั้นต่ำคือ macOS 12 สำหรับ Mac, iOS 15 สำหรับ iPhone, iPadOS 15 สำหรับ iPad และ Android 7 สำหรับโทรศัพท์และแท็บเล็ต Android",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "tr": {
@@ -406,7 +406,7 @@ export const macEntryCopy = {
     macSummary: "67 düzen arasından seçim yapın. Tek bir videoyu duraklatabilir, oynatma ayarlarını değiştirebilir veya tüm videoları birlikte kontrol edebilirsiniz.",
     macGuideLabel: "Mac sürümünü inceleyin",
     compatibilityQuestion: "Hangi cihazlar destekleniyor?",
-    compatibilityAnswer: "Gereken en düşük sürüm Mac için macOS 12, iPhone için iOS 15, iPad için iPadOS 15, Android telefon ve tabletler için ise Android 6’dır.",
+    compatibilityAnswer: "Gereken en düşük sürüm Mac için macOS 12, iPhone için iOS 15, iPad için iPadOS 15, Android telefon ve tabletler için ise Android 7’dır.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "uk": {
@@ -417,7 +417,7 @@ export const macEntryCopy = {
     macSummary: "Виберіть один із 67 варіантів розташування. Можна призупинити чи налаштувати окреме відео або керувати всіма відео одночасно.",
     macGuideLabel: "Переглянути версію для Mac",
     compatibilityQuestion: "Які пристрої підтримуються?",
-    compatibilityAnswer: "Мінімальні версії — macOS 12 для Mac, iOS 15 для iPhone, iPadOS 15 для iPad та Android 6 для телефонів і планшетів на Android.",
+    compatibilityAnswer: "Мінімальні версії — macOS 12 для Mac, iOS 15 для iPhone, iPadOS 15 для iPad та Android 7 для телефонів і планшетів на Android.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "ur": {
@@ -428,7 +428,7 @@ export const macEntryCopy = {
     macSummary: "67 لے آؤٹس میں سے انتخاب کریں۔ کسی ایک ویڈیو کو روکیں یا اس کی پلے بیک سیٹنگز بدلیں، یا تمام ویڈیوز کو ایک ساتھ کنٹرول کریں۔",
     macGuideLabel: "Mac کا ورژن دیکھیں",
     compatibilityQuestion: "یہ پلیئر کن ڈیوائسز پر چلتا ہے؟",
-    compatibilityAnswer: "Mac پر کم از کم macOS 12، iPhone پر iOS 15، iPad پر iPadOS 15 اور Android فون یا ٹیبلٹ پر Android 6 درکار ہے۔",
+    compatibilityAnswer: "Mac پر کم از کم macOS 12، iPhone پر iOS 15، iPad پر iPadOS 15 اور Android فون یا ٹیبلٹ پر Android 7 درکار ہے۔",
     mobilePlatforms: "iPhone / iPad / Android",
   },
   "vi": {
@@ -439,7 +439,7 @@ export const macEntryCopy = {
     macSummary: "Chọn trong 67 bố cục. Bạn có thể tạm dừng hoặc điều chỉnh riêng từng video, hay điều khiển tất cả cùng lúc.",
     macGuideLabel: "Xem phiên bản cho Mac",
     compatibilityQuestion: "Những thiết bị nào được hỗ trợ?",
-    compatibilityAnswer: "Phiên bản tối thiểu là macOS 12 trên Mac, iOS 15 trên iPhone, iPadOS 15 trên iPad và Android 6 trên điện thoại hoặc máy tính bảng Android.",
+    compatibilityAnswer: "Phiên bản tối thiểu là macOS 12 trên Mac, iOS 15 trên iPhone, iPadOS 15 trên iPad và Android 7 trên điện thoại hoặc máy tính bảng Android.",
     mobilePlatforms: "iPhone / iPad / Android",
   },
 } satisfies Record<Locale, MacEntryCopy>;

@@ -17,9 +17,9 @@ The site is built with Astro, React, TypeScript, and Tailwind CSS, then deployed
 
 ### Advanced walkthroughs
 
-The twelve walkthroughs for iPhone, iPad and Android share the steps, screenshots and demo references defined in `src/i18n/advanced/`. English and Simplified Chinese copy lives alongside those definitions. The other seven complete editions keep their translated walkthroughs, additions to existing guides, and related homepage and feature copy in `src/i18n/guideReleases/{locale}.json`. The catalog puts them after the four introductory guides so the home page keeps its existing cards.
+The twelve walkthroughs share steps, screenshots and demo references in `src/i18n/advanced/`. English and Simplified Chinese copy lives alongside those definitions. Seven other editions keep translated walkthroughs, additions to existing guides and related homepage and feature copy in `src/i18n/guideReleases/{locale}.json`. Publication is selected separately for each route.
 
-All 39 editions include the homepage platform comparisons and FAQ, toolbar access details, and the demos for playback, comparison, sports and export. The 30 editions with partial guide catalogs translate `src/i18n/featureDemos.ts` through their core dictionaries. Links to tutorials appear only when the current language has the corresponding guide.
+The homepage includes platform comparisons and FAQs. The 30 editions with partial translation catalogs use core dictionaries for `src/i18n/featureDemos.ts`. Demos and tutorial links appear where the corresponding page is available.
 
 Silent H.264 clips and JPEG posters in `public/demos/`
 ship with the static site. They require no separate CDN upload. The layout and
@@ -41,11 +41,15 @@ together. Rating labels use placeholders independently of core translations.
 
 ## Languages
 
-Core pages cover all 39 language editions supported by NVideo. English remains at `/`; other editions use `/{locale}/`.
+Translation sources cover 39 languages. English uses `/` and other active editions use `/{locale}/`. The keys in `src/i18n/publication.json` select the live editions.
 
-The single locale registry is `src/i18n/localeRegistry.json`. It includes native labels, browser-language matching, HTML/SEO language codes and reading direction. `en-US` uses generic English `hreflang="en"`; the Filipino route stays `/fil/` and uses the supported Google language annotation `tl`. Arabic, Persian, Hebrew and Urdu use RTL layouts.
+The locale registry in `src/i18n/localeRegistry.json` supplies native labels, language matching, HTML codes, hreflang and reading direction. The English edition uses `hreflang="en"`.
 
-Every edition includes 13 core pages, including its own Mac overview. All 39 overviews link to local editions of both illustrated Mac tutorials. English, Simplified Chinese, Traditional Chinese, Japanese, Korean, French, German, Spanish and Brazilian Portuguese have 77 guides each. The remaining 30 contain the two Mac tutorials and three mobile tutorials listed below. The site contains 843 guide pages and 1,350 content URLs in the sitemap. The Android redirect and 404 are separate utility pages.
+The December 28 plan uses the nine editions with the most clicks from June 18 through December 26, 2026. Each indexed URL had at least 10 clicks of its own. The sitemap contains 42 URLs across English, Japanese, Traditional Chinese, Korean, Spanish, Simplified Chinese, German, French and Russian. Its 33 guides, six homepages and three feature pages retain their original paths. Each language lists its guides at the homepage's `#guides` anchor.
+
+The German, French and Russian homepages remain available for navigation. They and all 18 privacy and terms pages use `noindex, follow` and are excluded from the sitemap and search alternates. This makes 63 HTML content pages in total. The Play Store redirect and 404 page are separate utilities.
+
+Source translations for the following five tutorials exist in all 39 languages.
 
 - Playing multiple videos side by side on Mac (`play-multiple-videos-mac`)
 - Synchronizing two videos and comparing frames on Mac (`sync-videos-frame-by-frame-mac`)
@@ -53,9 +57,9 @@ Every edition includes 13 core pages, including its own Mac overview. All 39 ove
 - Playing multiple videos on Android (`play-multiple-videos-android`)
 - Watching two YouTube videos on iPhone / iPad (`watch-two-youtube-videos-iphone-ipad`)
 
-The three mobile tutorials were selected from Search Console on November 5, 2026. Together, these topics contributed 648 of 806 guide-section clicks in the available 28-day report (October 6–November 2), aggregated across language URLs. The other 72 tutorial topics are available in the nine complete editions.
+The publication plan is a reviewed snapshot. A build never changes it in response to traffic. Each entry lists indexable paths relative to the language root. A slash (`/`) includes that edition’s homepage in search. Removing the slash keeps the homepage available for visitors with `noindex, follow`.
 
-Language selection uses crawlable links and an optional suggestion; visiting a URL never automatically redirects to another language. Each translated page has its own canonical URL and reciprocal alternates only for published equivalents.
+Visitors can switch between available translations without automatic redirects. Each page has a self-referencing canonical URL. Search alternates include only indexable translations. The x-default points to English when available and otherwise to the first eligible translation in registry order.
 
 Language suggestions prioritize a saved manual choice over browser language preferences. The message, switch action and close control use the recommended language, with their own HTML language and text direction. Copy lives in `src/i18n/languageSuggestion.ts`. Dismissing a suggestion hides further suggestions for that browsing session; a page only offers translations that have been published.
 
@@ -80,9 +84,11 @@ Omit the language arguments to generate all additional core editions. Existing e
 
 ### Publishing individual guides
 
-`src/i18n/guideAvailability.json` controls publication independently of core language support. `"all"` retains the complete legacy guide catalog. An explicit slug array publishes only those guides. An absent locale publishes no guide detail URLs. For the advanced walkthroughs, `src/i18n/guideRollout.json` lists the published languages for each article and takes precedence over `"all"`.
+`src/i18n/guideAvailability.json` describes translation inventory. An `"all"` value enables the legacy source catalog. Other languages list available slugs. For advanced walkthroughs, `src/i18n/guideRollout.json` specifies the languages with complete sources for each article. A guide needs both a completed translation and a `guides/{slug}` entry in the language's `src/i18n/publication.json` list.
 
-For a new language, add a complete `CatalogGuide` JSON document (including translated `keywords`) at `src/i18n/guideTranslations/{locale}/{slug}.json`, then add its slug to that locale's availability array. Keep the same slug as its English counterpart. Missing files fail the build. Related links must point to published pages; build checks validate them. New core-only editions offer a localized feature overview and an explicitly labeled link to the English guide library.
+To pause a detail page, remove its relative path from the list. To pause a language, remove its key. Keep translations for later restoration at their original paths. A local guide can remain live when its English original is paused. Build checks compare the exact HTML and sitemap inventories against this plan. See [the editorial checklist](docs/guide-editing.md) before adding a page.
+
+For a new language, add a complete `CatalogGuide` JSON document with translated keywords at `src/i18n/guideTranslations/{locale}/{slug}.json`. Use the original English slug. Register it in the availability array and select its path in the publication plan once reviewed. Missing files fail the build.
 
 To author additional guide translations:
 
@@ -94,17 +100,17 @@ python3 scripts/generate-guide-translations.py /tmp/ssp-guide-source.json it ar
 
 Omit locale arguments for all 30 additional editions. The generator preserves existing pages and does not change publication availability. It translates complete articles, including metadata, FAQ, screenshot captions, alt text and keywords; filenames, slugs, platform identifiers, credits and image geometry remain intact. `scripts/guide-translation-context.json` clarifies ambiguous English phrases before translation. Each document's `_translation.sourceDigest` records the English source version; source changes fail validation so existing translations can be reviewed deliberately. Keep manual corrections when refreshing a page. Translation drafts are machine-assisted and have not had native editorial review in every language. Screenshots retain the English app interface.
 
-Partially translated guide libraries show their available tutorials plus a labeled link to the English library. Article links to unpublished tutorials lead to the corresponding localized feature overview; related tutorial cards and language menus only include published pages.
+The homepage lists every published guide in its language. Article links, recommendations and the language menu follow the published selection. If a related guide is paused, preserve useful instructions as plain text.
 
 `npm run build` verifies translation completeness, source freshness, facts and placeholders, generated guide routes, core and guide metadata, reciprocal alternates, page direction, sitemap coverage and internal links. `npm run check:localization` reruns these checks against an existing build.
 
 ## Related app recommendation
 
-Homepages recommend ClipDock after the main feature chapters. The copy in
-`src/i18n/clipDock.ts` covers all 39 site languages; links match ClipDock's nine
+Homepages recommend ClipDock after the main feature chapters.
+`src/i18n/clipDock.ts` covers all 39 source languages. Its links match ClipDock’s nine
 published languages and otherwise lead to its English homepage. The iOS local-file
 and display-transform tutorials also contain contextual links to ClipDock's
-transcode and resize articles, across their nine published translations. Both apps
+transcode and resize articles, where those tutorials are published. Both apps
 are used separately: users save prepared files, then import them into Split Screen
 Player. Recommendations are static HTML links and do not change indexing metadata.
 

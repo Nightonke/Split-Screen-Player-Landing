@@ -10,8 +10,8 @@ export async function loadEnglishGuides() {
     appType: "custom",
   });
   try {
-    const { getGuides } = await server.ssrLoadModule("/src/i18n/guideCatalog.ts");
-    return Object.fromEntries(getGuides("en-US").map(guide => [guide.slug, guide]));
+    const { getGuideSources } = await server.ssrLoadModule("/src/i18n/guideCatalog.ts");
+    return Object.fromEntries(getGuideSources("en-US").map(guide => [guide.slug, guide]));
   } finally {
     await server.close();
   }

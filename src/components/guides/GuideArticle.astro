@@ -6,7 +6,7 @@ import { getMultiVideoRecommendations } from "@/i18n/multiVideoRecommendations";
 import { guideLabels } from "@/i18n/guideReleases";
 import { articleChrome } from "@/i18n/articleChrome";
 import { pageChrome } from "@/i18n/chrome";
-import { localizedPath, isGuideLocale, type Locale } from "@/i18n/locales";
+import { localizedPath, isGuideLocale, isPagePublished, type Locale } from "@/i18n/locales";
 import { appFacts } from "@config/appFacts";
 import { getClipDockGuide } from "@/i18n/clipDock";
 import PlatformDownloads from "./PlatformDownloads.astro";
@@ -25,20 +25,10 @@ const isAndroid = guide.platform === "android";
 const isMac = guide.platform === "mac";
 const recommendations = isGuideLocale(locale) && (guide.slug === "play-multiple-videos-iphone-ipad" || guide.slug === "play-multiple-videos-android")
   ? getMultiVideoRecommendations(locale, pages, isAndroid ? "android" : "ios") : null;
-// A partially translated catalog can link to the translated feature overview
-// until the more detailed guide is available in this language.
-function publishedFeatureLink(link: { label: string; path: string } | undefined) {
-  if (!link?.path.startsWith("guides/")) return link;
-  const slug = link.path.slice(7).split("#")[0];
-  if (pages.some(page => page.slug === slug)) return link;
-  const source = getGuides("en-US").find(page => page.slug === slug);
-  const feature = source?.relatedFeature;
-  return feature ? { ...link, path: `features/${feature}` } : undefined;
-}
-const features = article.features.map((feature, index) => ({
-  ...feature,
-  link: publishedFeatureLink(feature.link ?? recommendations?.featureLinks[index]),
-}));
+const features = article.features.map((feature, index) => {
+  const link = feature.link ?? recommendations?.featureLinks[index];
+  return { ...feature, link: link && isPagePublished(locale, link.path) ? link : undefined };
+});
 const primaryStore = isMac ? appFacts.macAppStoreUrl : isAndroid ? appFacts.googlePlayUrl : appFacts.appStoreUrl;
 const storeName = isMac ? "Mac App Store" : isAndroid ? "Google Play" : "App Store";
 const otherPlatform = pages.find(page => page.slug === guide.otherPlatformSlug);
@@ -52,7 +42,7 @@ const related = [...preferred, ...pages].filter((page, index, all) =>
 <main id="main-content" class="ssp-guide-article site-shell">
   <nav class="detail-breadcrumb" aria-label={chrome.breadcrumbLabel}>
     <a href={localizedPath(locale)}>{chrome.homeLabel}</a>
-    <a href={localizedPath(locale, "guides")}>{getGuideHub(locale).labels.guides}</a>
+    <a href={localizedPath(locale, "#guides")}>{getGuideHub(locale).labels.guides}</a>
     <span aria-current="page">{guide.eyebrow}</span>
   </nav>
   <header class="article-guide-hero">
@@ -68,7 +58,7 @@ const related = [...preferred, ...pages].filter((page, index, all) =>
         </a>
       )}
       <a class="text-link" href={primaryStore} target="_blank" rel="noopener noreferrer">{chrome.downloadFree} · {storeName}</a>
-      {isMac && <a class="text-link" href={localizedPath(locale, "mac")}>Split Screen Player · Mac</a>}
+      {isMac && isPagePublished(locale, "mac") && <a class="text-link" href={localizedPath(locale, "mac")}>Split Screen Player · Mac</a>}
       {otherPlatform && <a class="text-link" href={localizedPath(locale, `guides/${otherPlatform.slug}`)}>{isAndroid ? copy.iosGuide : copy.androidGuide}</a>}
     </div>
     {guide.note && <p class="article-illustration-note">{guide.note}</p>}
@@ -100,7 +90,7 @@ const related = [...preferred, ...pages].filter((page, index, all) =>
         <p class="eyebrow">{copy.more}</p>
         <h2>{article.featuresHeading}</h2>
         <p>{article.featuresIntro}</p>
-        {!guide.demo && <div class="article-guide-facts" aria-label={copy.more}>
+        {guide.slug.startsWith("play-multiple-videos-") && <div class="article-guide-facts" aria-label={copy.more}>
           <div><strong>{isMac ? appFacts.macLayoutCount : appFacts.layoutCount}</strong><span>{copy.layouts}</span></div>
           <div><strong>{appFacts.maxVideos}</strong><span>{copy.videos}</span></div>
           <div><strong>{copy.customize}</strong><span>{copy.geometry}</span></div>
@@ -120,9 +110,7 @@ const related = [...preferred, ...pages].filter((page, index, all) =>
       </section>
       {recommendations && <GuideNextSteps locale={locale} recommendations={recommendations} />}
       <section class="article-guide-cta" aria-labelledby="article-download-title">
-        <p class="eyebrow">Split Screen Player</p>
-        <h2 id="article-download-title">{article.closingTitle}</h2>
-        <p>{article.closingDescription}</p>
+        <h2 id="article-download-title">Split Screen Player · {isMac ? "Mac" : isAndroid ? "Android" : "iPhone / iPad"}</h2>
         {isMac || guide.demo ? <a class="button button-dark" href={primaryStore}>{chrome.downloadFree} · {storeName}</a> : <PlatformDownloads locale={locale} primary={guide.platform ?? "ios"} />}
       </section>
     </article>
@@ -130,7 +118,7 @@ const related = [...preferred, ...pages].filter((page, index, all) =>
   {!recommendations && related.length > 0 && <section class="article-guide-related" aria-labelledby="related-guides-title">
     <h2 id="related-guides-title">{copy.related}</h2>
     <div>{related.map(page => <a href={localizedPath(locale, `guides/${page.slug}`)}><span>{page.eyebrow}</span><h3>{page.title}</h3><span>{copy.read} →</span></a>)}</div>
-    <a class="text-link" href={localizedPath(locale, "guides")}>{chrome.viewAllGuides}</a>
+    <a class="text-link" href={localizedPath(locale, "#guides")}>{chrome.viewAllGuides}</a>
   </section>}
 </main>
 <dialog class="article-guide-lightbox" data-platform={guide.platform} aria-label={copy.enlarge}>

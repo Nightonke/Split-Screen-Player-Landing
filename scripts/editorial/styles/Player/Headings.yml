@@ -1,0 +1,10 @@
+extends: existence
+message: "Replace '%s' with the task or the outcome of this section."
+scope: heading
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - 'Try this with your own media|Useful details|Unlock more possibilities'
+  - '自分の素材で試しましょう|用自己的素材試一試|用自己的素材试一试|내 미디어로 사용해 보세요'
+  - 'Probieren Sie es mit Ihren eigenen Medien|Prueba con tus propios archivos|Essayez avec vos propres médias|Попробуйте на своих материалах'

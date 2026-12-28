@@ -30,7 +30,7 @@ interface Props {
 const { name, logo, homeHref, storeHref, googlePlayHref, languageLinks, labels, nav } = Astro.props;
 const homeAnchor = (anchor: string) =>
 	homeHref === "/" ? `/${anchor}` : `${homeHref}${anchor}`;
-const guidesHref = homeHref === "/" ? "/guides/" : `${homeHref}guides/`;
+const guidesHref = homeAnchor("#guides");
 ---
 
 <div class="site-header-wrap">
@@ -48,7 +48,7 @@ const guidesHref = homeHref === "/" ? "/guides/" : `${homeHref}guides/`;
 		</nav>
 
 		<div class="header-actions">
-			<LanguagePicker languageLinks={languageLinks} />
+			{languageLinks.length > 1 && <LanguagePicker languageLinks={languageLinks} />}
 
 			{googlePlayHref ? <details class="platform-store-menu" name="mobile-header-menu">
 				<summary class="button button-dark button-small header-icon-control" aria-label={nav.getApp}><FaDownload aria-hidden="true" /><span>{nav.getApp}</span></summary>

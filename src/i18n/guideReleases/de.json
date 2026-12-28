@@ -1141,8 +1141,8 @@
     },
     "sports": "Synchronisieren Sie zwei Golfschwünge. Auf iPhone und iPad können Sie Gelenkwinkel vergleichen und beim Abspielen Markierungen einzeichnen.",
     "bookmarks": {
-      "ios": "Auf iPhone und iPad können Sie Lesezeichen kostenlos speichern und verwalten. Zum Wiederherstellen eines Arbeitsbereichs benötigen Sie VIP.",
-      "android": "Unter Android benötigen Sie zum Speichern und Wiederherstellen von Lesezeichen Premium."
+      "ios": "Auf dem iPhone und iPad kannst du Lesezeichen kostenlos speichern und verwalten. Um den Arbeitsbereich wiederherzustellen, brauchst du VIP.",
+      "android": "Unter Android brauchst du Premium, um Lesezeichen zu speichern und wieder zu öffnen."
     },
     "pip": {
       "question": "Kann ich ein Video im Bild-in-Bild-Modus weiter ansehen?",

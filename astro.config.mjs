@@ -2,6 +2,7 @@ import react from "@astrojs/react";
 import sitemap from "@astrojs/sitemap";
 import tailwind from "@astrojs/tailwind";
 import { defineConfig } from "astro/config";
+import { isIndexablePath } from "./src/i18n/searchPaths.ts";
 import { appFacts } from "./src/config/appFacts.ts";
 
 export default defineConfig({
@@ -11,7 +12,11 @@ export default defineConfig({
   redirects: {
     "/android": appFacts.googlePlayUrl,
   },
-  integrations: [react(), tailwind(), sitemap()],
+  integrations: [
+    react(),
+    tailwind(),
+    sitemap({ filter: url => isIndexablePath(new URL(url).pathname) }),
+  ],
   output: "static", // optional
   vite: {
     build: {

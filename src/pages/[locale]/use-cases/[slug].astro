@@ -7,6 +7,7 @@ import {
 import {
 	defaultLocale,
 	getLanguageLinks,
+	isPagePublished,
 	locales,
 	type Locale,
 } from "@/i18n/locales";
@@ -16,7 +17,9 @@ export function getStaticPaths() {
 	return locales
 		.filter((locale) => locale !== defaultLocale)
 		.flatMap((locale) =>
-			useCaseSlugs.map((slug) => ({ params: { locale, slug } })),
+			useCaseSlugs
+				.filter(slug => isPagePublished(locale, `use-cases/${slug}`))
+				.map((slug) => ({ params: { locale, slug } })),
 		);
 }
 

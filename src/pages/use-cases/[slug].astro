@@ -4,11 +4,13 @@ import {
 	type UseCaseSlug,
 	useCaseSlugs,
 } from "@/i18n/marketing";
-import { defaultLocale, getLanguageLinks } from "@/i18n/locales";
+import { defaultLocale, getLanguageLinks, isPagePublished } from "@/i18n/locales";
 import MarketingDetail from "@layouts/MarketingDetail.astro";
 
 export function getStaticPaths() {
-	return useCaseSlugs.map((slug) => ({ params: { slug } }));
+	return useCaseSlugs
+		.filter(slug => isPagePublished(defaultLocale, `use-cases/${slug}`))
+		.map((slug) => ({ params: { slug } }));
 }
 
 const { slug } = Astro.params as { slug: UseCaseSlug };
